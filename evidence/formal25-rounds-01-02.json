@@ -1,0 +1,506 @@
+{
+  "cohort_size": 25,
+  "plan_sha256": "d6da02f86d0326202afb42a771dedaecb98c02514f75702093c1f2e227ed6e0c",
+  "tasks": [
+    {
+      "task": "cardgame-inscription-dark",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "e4b4e5c8081e46e4e7099d608d510fe6d508adf9b666f6f585472913badbdb2d",
+          "retained": "7e6eaf8261bf8c10a21af02a5e267f604e100ebd67c89faad2eefa078663502f",
+          "total": 5.583333333333333,
+          "score_sha256": "61942bec38cebeef908be69038804728fc2f2af5c202d7ae7a75e755ae264940",
+          "rubric_sha256": "98e4d650d9acfbf8eddfe9d30b13a851c8cbad8533958973efd4b32d14dd39a9"
+        },
+        {
+          "parent": "7e6eaf8261bf8c10a21af02a5e267f604e100ebd67c89faad2eefa078663502f",
+          "retained": "7e6eaf8261bf8c10a21af02a5e267f604e100ebd67c89faad2eefa078663502f",
+          "total": 5.0,
+          "score_sha256": "0cb3170e476d7374419e1acbcf4c0f3118c2edaf5fb61319ad7a58a3be8ca6fe",
+          "rubric_sha256": "98e4d650d9acfbf8eddfe9d30b13a851c8cbad8533958973efd4b32d14dd39a9"
+        }
+      ]
+    },
+    {
+      "task": "horror-lighthouse",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "dd0d129e1753b16f99fd12521898706cf9354b20abd65803d0400a2121ea2faa",
+          "retained": "657ee0932e929dd8dd55fa49acc0dea75d1e33d9f0b9284ee231675664a943cd",
+          "total": 11.374999999999998,
+          "score_sha256": "12f2a78c5abd046a765559ca5ddc33434879e54a059ef6bfc4dfa5dd5bbffda7",
+          "rubric_sha256": "7626fd21f653a1af0a69fc699921ef362f0858bc28814ff3452acb4113158a95"
+        },
+        {
+          "parent": "657ee0932e929dd8dd55fa49acc0dea75d1e33d9f0b9284ee231675664a943cd",
+          "retained": "21b67aa847704a97d127262ed5f41caa58cc4a0785e80189335d4599937ded75",
+          "total": 10.9375,
+          "score_sha256": "0ae9e6c354d7fdbb89d0489827c0365f440c00e70be012503e3bef48f29363b8",
+          "rubric_sha256": "7626fd21f653a1af0a69fc699921ef362f0858bc28814ff3452acb4113158a95"
+        }
+      ]
+    },
+    {
+      "task": "idle-dungeon-guild",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "2c072af3a34c0c83904530bd6cf7d4f90d8a08722225abbef7314763e8dc484c",
+          "retained": "aeb71308fc1cd31a8bbf6173a659a60ca780ac88310c18f71a8986546b3b225f",
+          "total": 31.229166666666664,
+          "score_sha256": "1c1ec575819c1c23f23c1acfc5a669f80352a7e5ef0738d4cff011327bde2297",
+          "rubric_sha256": "cec8e91875186c597758180f2acf91844b5a5a5af2df6c5d7841795f2e45433c"
+        },
+        {
+          "parent": "aeb71308fc1cd31a8bbf6173a659a60ca780ac88310c18f71a8986546b3b225f",
+          "retained": "aeb71308fc1cd31a8bbf6173a659a60ca780ac88310c18f71a8986546b3b225f",
+          "total": 34.14583333333333,
+          "score_sha256": "7a00275adfc77454a53a971292141225046c27676494a25919c5d1bd3653efaa",
+          "rubric_sha256": "cec8e91875186c597758180f2acf91844b5a5a5af2df6c5d7841795f2e45433c"
+        }
+      ]
+    },
+    {
+      "task": "idle-factory-planet",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "62807061f5515325f2d858863e08da9f5b84caa0c848e5895e57ffd17cf8b4e5",
+          "retained": "62807061f5515325f2d858863e08da9f5b84caa0c848e5895e57ffd17cf8b4e5",
+          "total": 30.312499999999996,
+          "score_sha256": "851f31873dbdc318ca793315092e3a2caefaf4e88c098994bf1a543218da2a97",
+          "rubric_sha256": "1f142f1ac890cc5f20cd2127aebe77fd2b3b7638ca0ca6006adcc95b5dcd4ede"
+        },
+        {
+          "parent": "62807061f5515325f2d858863e08da9f5b84caa0c848e5895e57ffd17cf8b4e5",
+          "retained": "903dab320359eda126a16a2301476e0b421521715386eae5698a6f24a85f7828",
+          "total": 32.08333333333333,
+          "score_sha256": "67234c933887909a459267f67b9634057b80d89f362028e44e0bdad3794fcbd6",
+          "rubric_sha256": "1f142f1ac890cc5f20cd2127aebe77fd2b3b7638ca0ca6006adcc95b5dcd4ede"
+        }
+      ]
+    },
+    {
+      "task": "openworld-necromancer",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "5e7869e410a4ca8914330d396ecc774007477e6c9ce4d0a2728cdb7510c18f88",
+          "retained": "5e7869e410a4ca8914330d396ecc774007477e6c9ce4d0a2728cdb7510c18f88",
+          "total": 10.687499999999998,
+          "score_sha256": "d6d5a20ee6427473d91dec601ee1e187c9cf767a7cb9774470bddf4e2fc439db",
+          "rubric_sha256": "ddfd33d6c6a1da32b42be3ed3826d16cb0db1a0c9ca29588967717a2f3343b75"
+        },
+        {
+          "parent": "5e7869e410a4ca8914330d396ecc774007477e6c9ce4d0a2728cdb7510c18f88",
+          "retained": "57857bb4aa36e27c30c058e1ea70a4368a538c63d2ad4d179ae6f1d092ea424a",
+          "total": 9.729166666666666,
+          "score_sha256": "c8c4a7d5c01aeed4aad2093367dfef605d3fe8185b8d4e680d8f98118ae728a4",
+          "rubric_sha256": "ddfd33d6c6a1da32b42be3ed3826d16cb0db1a0c9ca29588967717a2f3343b75"
+        }
+      ]
+    },
+    {
+      "task": "openworld-sky-islands",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "2b23d64853ebd2d890317d5a39a8ed7b1312f5866acdd26fff499d417ab51cda",
+          "retained": null,
+          "total": null,
+          "score_sha256": null,
+          "rubric_sha256": null
+        },
+        {
+          "parent": "2b23d64853ebd2d890317d5a39a8ed7b1312f5866acdd26fff499d417ab51cda",
+          "retained": null,
+          "total": null,
+          "score_sha256": null,
+          "rubric_sha256": null
+        }
+      ]
+    },
+    {
+      "task": "platformer-echo-climb",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "bbcb22e49544c95a663ee634c5dde0b06291764f750e6206514f80192dce761d",
+          "retained": "bbcb22e49544c95a663ee634c5dde0b06291764f750e6206514f80192dce761d",
+          "total": 27.279166666666665,
+          "score_sha256": "a757745159ef5b164c76ff2c28b3ce7a5e050a1c9d74581c074aaea6f5cc17f0",
+          "rubric_sha256": "be99d84d3349a99864367405122ead1a4c5d1e63b84b8be0908d16d2e4dd4400"
+        },
+        {
+          "parent": "bbcb22e49544c95a663ee634c5dde0b06291764f750e6206514f80192dce761d",
+          "retained": "7c13a3df02dd2377cb590c6c9c64a98e8ede1f4f84b205b97de1e011910b43e1",
+          "total": 29.783333333333335,
+          "score_sha256": "7a23c517214f4bccc7d6e51c71900d1d9b706cbaa5027070c0720c694821639f",
+          "rubric_sha256": "be99d84d3349a99864367405122ead1a4c5d1e63b84b8be0908d16d2e4dd4400"
+        }
+      ]
+    },
+    {
+      "task": "platformer-iron-vanguard",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "cc7ce56fc652e5fcded043e6a4a6a82a08b50a1cadaf5d3b657339a777782a39",
+          "retained": "13a6429516c004cbe783c4a3b33908983fa87632d96ad4674d6a637357fdbe69",
+          "total": 20.808333333333334,
+          "score_sha256": "4c1472b71f7cac384bb1fd5556aeb8eb2b1d2a499b3f4673cb7c3a5941272802",
+          "rubric_sha256": "d81e2510a7c925bb7152218adfd1a8e0c4065ec8e12473af7ea6ff0445607cdb"
+        },
+        {
+          "parent": "13a6429516c004cbe783c4a3b33908983fa87632d96ad4674d6a637357fdbe69",
+          "retained": "13a6429516c004cbe783c4a3b33908983fa87632d96ad4674d6a637357fdbe69",
+          "total": 20.558333333333334,
+          "score_sha256": "8776e1f52ffb7b2cecfdd0824f271bd8addf70dc5ff9e8fbae6835b8826614a3",
+          "rubric_sha256": "d81e2510a7c925bb7152218adfd1a8e0c4065ec8e12473af7ea6ff0445607cdb"
+        }
+      ]
+    },
+    {
+      "task": "puzzle-circuit-wizard",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "fdb29cc79d94041c7d9d42eb18058e37d4bc7aeb946ec479a18df25be87bd4c3",
+          "retained": "fdb29cc79d94041c7d9d42eb18058e37d4bc7aeb946ec479a18df25be87bd4c3",
+          "total": 14.458333333333332,
+          "score_sha256": "a1d46c2c7ea226bbf2a583372696ce13739b1c99da6a3fbeb39e41b77db8fe93",
+          "rubric_sha256": "956abcee72f878c1cebf867eb83d84fb852249744aebfb485c3391695644b2c7"
+        },
+        {
+          "parent": "fdb29cc79d94041c7d9d42eb18058e37d4bc7aeb946ec479a18df25be87bd4c3",
+          "retained": "37a0ebd2eea38d213c3bc2a8ac58a29ed317b6cfdab55a325eb4ec24babcc10e",
+          "total": 12.291666666666664,
+          "score_sha256": "2f11aaebbafead6e96aa128ebb21e8d8740408c4f9c1b9971050970c77dc7774",
+          "rubric_sha256": "956abcee72f878c1cebf867eb83d84fb852249744aebfb485c3391695644b2c7"
+        }
+      ]
+    },
+    {
+      "task": "puzzle-rule-rewrite",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "5bd46722dd7bb44200476409fb2331748d71aab2b5b2e8a20c582b5d9d176d5f",
+          "retained": "5bd46722dd7bb44200476409fb2331748d71aab2b5b2e8a20c582b5d9d176d5f",
+          "total": 10.444444444444443,
+          "score_sha256": "61394e84959162f9e40543fe05c24e07cb517306dae77313d4d34087da5fa582",
+          "rubric_sha256": "933addb574b0644a281bad196c5fb857ca2a3bce9cbafed83119e01b8b68a531"
+        },
+        {
+          "parent": "5bd46722dd7bb44200476409fb2331748d71aab2b5b2e8a20c582b5d9d176d5f",
+          "retained": "5bd46722dd7bb44200476409fb2331748d71aab2b5b2e8a20c582b5d9d176d5f",
+          "total": 10.770833333333332,
+          "score_sha256": "3b4c758416edea3b6afead29b06319ca5e333e8a4a7f57e79b5490b65257f5ed",
+          "rubric_sha256": "933addb574b0644a281bad196c5fb857ca2a3bce9cbafed83119e01b8b68a531"
+        }
+      ]
+    },
+    {
+      "task": "racing-rocket-trials",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "2f72110935c55202f7e82be1032bb9b044c6d7d4065158267fdec0835fdb15c8",
+          "retained": "2f72110935c55202f7e82be1032bb9b044c6d7d4065158267fdec0835fdb15c8",
+          "total": 12.354166666666666,
+          "score_sha256": "4440fd90bfc4d26c3ace86d36738fc542c52f191c0dbed205a194170f98601db",
+          "rubric_sha256": "f9b6af4074d2b2fd9895a055183def17517b200c8881ac888fe51da432cd8dfa"
+        },
+        {
+          "parent": "2f72110935c55202f7e82be1032bb9b044c6d7d4065158267fdec0835fdb15c8",
+          "retained": "5460fc9ae36e4cc0fa32d8a8ead97b007915d100d6855c8374487c3cb0c53bf1",
+          "total": 9.187499999999998,
+          "score_sha256": "bc0218dde16ea0549e0256ae348986db0a0d0cfa60800c98a3647403a33b32ba",
+          "rubric_sha256": "f9b6af4074d2b2fd9895a055183def17517b200c8881ac888fe51da432cd8dfa"
+        }
+      ]
+    },
+    {
+      "task": "racing-terrain-climb",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "dc720a334d8ca21d5e0d59ff89e1a165c78712a98ec18e57c256b65ab218d27a",
+          "retained": "dc720a334d8ca21d5e0d59ff89e1a165c78712a98ec18e57c256b65ab218d27a",
+          "total": 20.125,
+          "score_sha256": "99aff3ae1b08240f04ddf0a44684102e48fe30f61e30bb41a1a0d447da831c7e",
+          "rubric_sha256": "5cd8a64da4586061fcfe6510c9599ce1defa0823afe97cf29b2ab292a99807ea"
+        },
+        {
+          "parent": "dc720a334d8ca21d5e0d59ff89e1a165c78712a98ec18e57c256b65ab218d27a",
+          "retained": "83c898795f5268fee7dbc2285d73cc75067e396d54cc3950150168a8e0218b7b",
+          "total": 19.25,
+          "score_sha256": "96c3dc08cd028e4b71fcc604ad299dc7a931ed3116656779e36f4df30a5a5ca0",
+          "rubric_sha256": "5cd8a64da4586061fcfe6510c9599ce1defa0823afe97cf29b2ab292a99807ea"
+        }
+      ]
+    },
+    {
+      "task": "rhythm-dj-arena",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "9a813fb4c16b60bcee9472a4a59b5ed55a5892397c65afda6c618f3bd44a0c3c",
+          "retained": "a1102f98fee27fe3634966b3a248a53ee7dde7b415c7e870d207e98930bbc66a",
+          "total": 16.270833333333332,
+          "score_sha256": "fe99a20bdd5e412e158dd94db44dc03cda4da2fe087b6235c856d2c015763098",
+          "rubric_sha256": "8203ef664257c78164265fe5e4bdad15ddf9e5ebb6e43bc5f70ed3504f9df68a"
+        },
+        {
+          "parent": "a1102f98fee27fe3634966b3a248a53ee7dde7b415c7e870d207e98930bbc66a",
+          "retained": "a1102f98fee27fe3634966b3a248a53ee7dde7b415c7e870d207e98930bbc66a",
+          "total": 14.750000000000002,
+          "score_sha256": "7c09526205079f65b80c5273c0e9143e3fe176705422ee14e20b62fbe6b231f8",
+          "rubric_sha256": "8203ef664257c78164265fe5e4bdad15ddf9e5ebb6e43bc5f70ed3504f9df68a"
+        }
+      ]
+    },
+    {
+      "task": "rhythm-note-highway",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "2eb1f39ec291027efdf584576135316e3beceb5046a90af5298ff3749648b458",
+          "retained": "a4366cd07e6591aa5687a0c295eb775dd637656a54243cadb214ebcf06b03b55",
+          "total": 19.45833333333333,
+          "score_sha256": "d5d9a2795ace0cb48bb43e5703db4f9134f8faae53b7d0777ed5db3fe465a9a6",
+          "rubric_sha256": "bc7d7767ea83c34de97f7693aef66e6f9db916f3ceb9ed1987382d90301d9515"
+        },
+        {
+          "parent": "a4366cd07e6591aa5687a0c295eb775dd637656a54243cadb214ebcf06b03b55",
+          "retained": "0fffa5312b55bee772fea80aa06c65e8929e88c5ef31b37cb7cf259751f4cb27",
+          "total": 19.458333333333332,
+          "score_sha256": "1bb66e4987f946b5d8d0b01e2581cbacb9a774f0b4fdf53942e45f0e5fb78bd3",
+          "rubric_sha256": "bc7d7767ea83c34de97f7693aef66e6f9db916f3ceb9ed1987382d90301d9515"
+        }
+      ]
+    },
+    {
+      "task": "roguelike-dice-throne",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "d303f212c6d33f269f3fa799d9355fbe273e8951b31c13dfcdaa827844857b53",
+          "retained": null,
+          "total": null,
+          "score_sha256": null,
+          "rubric_sha256": null
+        },
+        {
+          "parent": "d303f212c6d33f269f3fa799d9355fbe273e8951b31c13dfcdaa827844857b53",
+          "retained": null,
+          "total": null,
+          "score_sha256": null,
+          "rubric_sha256": null
+        }
+      ]
+    },
+    {
+      "task": "roguelike-ftl-voyage",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "646a4b7a1e15fba44d71b23917ab164c43e0c2b013195b38c67bf04103ff0bfb",
+          "retained": "05a162dcd1b118c1e9461a793aca598f74e715f596bff4edacab2118f5e7830c",
+          "total": 15.320833333333333,
+          "score_sha256": "23e5d7c22aaffe835e937f8119234d4fb7ac14ed1a383a54f7515470c5573c37",
+          "rubric_sha256": "af65b4f1118dd6c9d34a4eea74526391ab4e45623677ea4172701af3ef5fbee4"
+        },
+        {
+          "parent": "05a162dcd1b118c1e9461a793aca598f74e715f596bff4edacab2118f5e7830c",
+          "retained": "05a162dcd1b118c1e9461a793aca598f74e715f596bff4edacab2118f5e7830c",
+          "total": 15.462500000000002,
+          "score_sha256": "b4221252a1dfae7c16bc7a2afefbdee90cdf75df4b0c70e7685803047da9b14f",
+          "rubric_sha256": "af65b4f1118dd6c9d34a4eea74526391ab4e45623677ea4172701af3ef5fbee4"
+        }
+      ]
+    },
+    {
+      "task": "shooter-sky-duel",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "4d0e7428d3a1d03460e357a5dff2f6dc2289a5179de2b58d2061ce84a171cd0e",
+          "retained": "00df613a55cd7c6164afeb2b7480047ac8ef724be10274b14f48573626e95d6c",
+          "total": 27.591666666666665,
+          "score_sha256": "56fa614094eef7a3ee0dd30bc47ca33808f7d29d4289245face4dfe34e9fe483",
+          "rubric_sha256": "b2e521f6c873f543018e77a6e6a7ede97ee5776b6ac1692e245720e718ceef5c"
+        },
+        {
+          "parent": "00df613a55cd7c6164afeb2b7480047ac8ef724be10274b14f48573626e95d6c",
+          "retained": "00df613a55cd7c6164afeb2b7480047ac8ef724be10274b14f48573626e95d6c",
+          "total": 26.345833333333328,
+          "score_sha256": "f8e63b3211953954681b953ef041929af42a89227bee9b74b7bc8f539e663d38",
+          "rubric_sha256": "b2e521f6c873f543018e77a6e6a7ede97ee5776b6ac1692e245720e718ceef5c"
+        }
+      ]
+    },
+    {
+      "task": "shooter-wave-commander",
+      "split": "heldout",
+      "rounds": [
+        {
+          "parent": "00e7d46480348183058d04d2b4efe2ad374e4a63205bd37c3249dbb093651a9c",
+          "retained": "b6264de65f6a118fd7929c72e26c2e8b1a7b506acce82309945ef8cbbe9b5a53",
+          "total": 38.30833333333333,
+          "score_sha256": "eecfab89c77c4760640668816307fc94a7476f8a5b1db5201cf6f5321223b80c",
+          "rubric_sha256": "6a107dc7889f387a6465547bb67c82bfd30fc571cd1298d82c38e2d0bc480880"
+        },
+        {
+          "parent": "b6264de65f6a118fd7929c72e26c2e8b1a7b506acce82309945ef8cbbe9b5a53",
+          "retained": "d86df34b4385f52d2b00a1a92b13bf207a761a0a7aceb98d63c2c563333f7fa1",
+          "total": 30.912499999999998,
+          "score_sha256": "d75988e2dc08c761b08b5bbadeff6d8af334798455b7f6854e1a22141c2217b5",
+          "rubric_sha256": "6a107dc7889f387a6465547bb67c82bfd30fc571cd1298d82c38e2d0bc480880"
+        }
+      ]
+    },
+    {
+      "task": "simulation-air-control",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "3a4c88656e1274242bb70e22f665daa6d4fb18d823b98809515378b2cc3f1d9b",
+          "retained": "3a4c88656e1274242bb70e22f665daa6d4fb18d823b98809515378b2cc3f1d9b",
+          "total": 29.76666666666667,
+          "score_sha256": "9888535e848e0e6802168adb3411168fb455eabeb32297d185c7a6f9343bee35",
+          "rubric_sha256": "f10ff76ce321880a8b6a07cd54a29a918378029e710a8f6a0db71d629dd28ce1"
+        },
+        {
+          "parent": "3a4c88656e1274242bb70e22f665daa6d4fb18d823b98809515378b2cc3f1d9b",
+          "retained": "3a4c88656e1274242bb70e22f665daa6d4fb18d823b98809515378b2cc3f1d9b",
+          "total": 32.03333333333333,
+          "score_sha256": "ff18a48e7d3590b23c13898c2cd2369be4451c634572f94645cbb5772c2a56d3",
+          "rubric_sha256": "f10ff76ce321880a8b6a07cd54a29a918378029e710a8f6a0db71d629dd28ce1"
+        }
+      ]
+    },
+    {
+      "task": "simulation-news-editor",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "f2a57378d7228c80442b9646a7ac4ba9b7b81ff0a1460b842b1197bee41134ab",
+          "retained": "c2046ebb8d38aba502f9e15414676544acd738b129d5ad905d2b9107f86119f5",
+          "total": 32.87083333333333,
+          "score_sha256": "149e17fab68cf390ff4e1d153483b50af1ef4d2491f6204647bbad07fdfcb276",
+          "rubric_sha256": "c72f8b583146ea389a4181c9e34ec7abe800c440ae1cff8cc56daf5068fdf731"
+        },
+        {
+          "parent": "c2046ebb8d38aba502f9e15414676544acd738b129d5ad905d2b9107f86119f5",
+          "retained": "e58da3a802195b96b1ee4aa15e22125ff7d286e2ca971d353017f503bce7e044",
+          "total": 33.65833333333333,
+          "score_sha256": "2652873e746d6ecf0bfb6b5b75a2d27bb587b093ffb99188f4633059db3ecaa8",
+          "rubric_sha256": "c72f8b583146ea389a4181c9e34ec7abe800c440ae1cff8cc56daf5068fdf731"
+        }
+      ]
+    },
+    {
+      "task": "sports-skateboard-park",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "ecaea7ba3ba3b63caa13e3f9fe64cd9e11811e4324b5a17b70b33e9e8330619a",
+          "retained": "4e0d792168ec74cfb8425869296ae31f705b7cffc388bf3c53cc8321a6c95f6a",
+          "total": 27.749999999999996,
+          "score_sha256": "df0d22c017cabb54b5c99591cbe3552ba04893129a944d46cb82c5bcac3b4b2e",
+          "rubric_sha256": "c865cf756feb59e58727e50ab47195095abea7103452a607c13164e608f887c9"
+        },
+        {
+          "parent": "4e0d792168ec74cfb8425869296ae31f705b7cffc388bf3c53cc8321a6c95f6a",
+          "retained": "ad060d67146cc5df1e83720c5e614f9a198c4e50a48b48c541dff6e625ee50b6",
+          "total": 26.999999999999996,
+          "score_sha256": "2f79343f50b10f4e9f109c0d75c2da531933092b65f50ec00e93c927e711d726",
+          "rubric_sha256": "c865cf756feb59e58727e50ab47195095abea7103452a607c13164e608f887c9"
+        }
+      ]
+    },
+    {
+      "task": "strategy-spell-tactics",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "2c1170c47721a12fbef6e390f7a8627b9885e0baa5e2f98d39393e81334606be",
+          "retained": "2c1170c47721a12fbef6e390f7a8627b9885e0baa5e2f98d39393e81334606be",
+          "total": 30.65,
+          "score_sha256": "99ee24b4fe75b0349d150f080cb8c8ff8569f7cc1d2f76ec0a957738f16acaff",
+          "rubric_sha256": "483002e5d17e747056ca15c6820ccb31cbb717d76a5e49225f12035dd6733a2c"
+        },
+        {
+          "parent": "2c1170c47721a12fbef6e390f7a8627b9885e0baa5e2f98d39393e81334606be",
+          "retained": "1b94894350bffee9af55621a05757d48157f5b0f2445953d85571f79a6ab0c4d",
+          "total": 30.099999999999998,
+          "score_sha256": "233b314be1fdcc346b9388468fedce25c17e790160d9a45e25d836cfc168e1cb",
+          "rubric_sha256": "483002e5d17e747056ca15c6820ccb31cbb717d76a5e49225f12035dd6733a2c"
+        }
+      ]
+    },
+    {
+      "task": "tycoon-pirate-port",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "9c4d531d063aa644e0f37605c5a919326b425191be61c5db6c07678b7fbf3087",
+          "retained": "9c4d531d063aa644e0f37605c5a919326b425191be61c5db6c07678b7fbf3087",
+          "total": 40.63333333333333,
+          "score_sha256": "41df633a394a80af48f17f4c9c7c607ba04a61b1d74f1807c8c965bef647d759",
+          "rubric_sha256": "5694e086d49f4307e70e3dcc067764cf05d5d06ca9f354331a24450e48658eb3"
+        },
+        {
+          "parent": "9c4d531d063aa644e0f37605c5a919326b425191be61c5db6c07678b7fbf3087",
+          "retained": "9c4d531d063aa644e0f37605c5a919326b425191be61c5db6c07678b7fbf3087",
+          "total": 42.43333333333334,
+          "score_sha256": "ba2c01052b753d1c7ceaf0302a4fbf911dcd792d27f8cb16e8874622e6a60e94",
+          "rubric_sha256": "5694e086d49f4307e70e3dcc067764cf05d5d06ca9f354331a24450e48658eb3"
+        }
+      ]
+    },
+    {
+      "task": "visualnovel-detective-noir",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "8b49161d43f657de1143c449fef8481899669fd30fef32431ef45ead8b7bff32",
+          "retained": "d196b1dbe2b3bf2d834e6ea4e021442286445f6449192fc5d94d0143ca0b4863",
+          "total": 17.3875,
+          "score_sha256": "d4f65dc8484dbf57543426c350e51dae295ffd986e34e456f01df788272b2b5a",
+          "rubric_sha256": "b03707c8f76c97079d91c1104e919c9ff0ef516973d06f89abc5ad086c609a11"
+        },
+        {
+          "parent": "d196b1dbe2b3bf2d834e6ea4e021442286445f6449192fc5d94d0143ca0b4863",
+          "retained": "cf8cc2898ec439ec67897e2d559364ffbebec2f7565bb7108b3a0de8bb3e6cfb",
+          "total": 16.108333333333334,
+          "score_sha256": "8981413836690505fe2802595e4e04e8d980b6c506e59de8d7b2ecda1e8cf7f1",
+          "rubric_sha256": "b03707c8f76c97079d91c1104e919c9ff0ef516973d06f89abc5ad086c609a11"
+        }
+      ]
+    },
+    {
+      "task": "visualnovel-time-paradox",
+      "split": "train",
+      "rounds": [
+        {
+          "parent": "62c45b6777900ed9bfc4399d8a6882ac67815bee4b7cf7394a0966daeb3d47bb",
+          "retained": "662b7bb428d8f090cf0606d0bcc34c39464514d137eb50713234fb9a4ee31dbe",
+          "total": 22.625,
+          "score_sha256": "da93a9c8957e86c04f242e68af80304bc6e6667e291209c2f5d7e76803c394d1",
+          "rubric_sha256": "c68d7aa41368c5ba2968449ede6570022c5f069d7301554bb32f39b3aaa0e725"
+        },
+        {
+          "parent": "662b7bb428d8f090cf0606d0bcc34c39464514d137eb50713234fb9a4ee31dbe",
+          "retained": "83f0886c28727187562702eda53a29205c2107467c98c135fa3e2e8ecb258775",
+          "total": 24.387499999999996,
+          "score_sha256": "21df94194a734a3eccaeb138f02e91bf87ec2ae9c8bba220b168ddbcf3fc7e9b",
+          "rubric_sha256": "c68d7aa41368c5ba2968449ede6570022c5f069d7301554bb32f39b3aaa0e725"
+        }
+      ]
+    }
+  ]
+}

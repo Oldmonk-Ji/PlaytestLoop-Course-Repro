@@ -1,0 +1,13 @@
+{
+  "run_root": "C:/local-output/rsi100-r2/run",
+  "previous_run": "C:/verified-archive/rsi100-r1/run",
+  "stage_root": "C:/stage",
+  "short_code": "C:/verified-runtime/short/code",
+  "route_code": "F:/verified-runtime/replay-route",
+  "seeta_remote_root": "/approved/workspace/rsi100-r2-live",
+  "infini_host": "verified-ssh-alias",
+  "infini_remote_root": "/approved/workspace/rsi100-r2",
+  "infini_runtime": "/approved/pinned/runtime",
+  "infini_existing_tools": "/approved/pinned/execution",
+  "infini_first_cpu": 0
+}
