@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0420"/>
+<stop offset="0.5" stop-color="#1a0a3a"/>
+<stop offset="1" stop-color="#2a0a4a"/>
+</linearGradient>
+<radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ff2a8a" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ff2a8a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#2af0ff" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#2af0ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glow3" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffe02a" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ffe02a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<g opacity="0.5">
+<circle cx="200" cy="120" r="180" fill="url(#glow1)"/>
+<circle cx="1080" cy="120" r="180" fill="url(#glow2)"/>
+<circle cx="640" cy="80" r="220" fill="url(#glow3)"/>
+</g>
+<g stroke="#ff2a8a" stroke-width="6" opacity="0.7">
+<line x1="120" y1="0" x2="240" y2="360"/>
+<line x1="1160" y1="0" x2="1040" y2="360"/>
+</g>
+<g stroke="#2af0ff" stroke-width="6" opacity="0.7">
+<line x1="320" y1="0" x2="380" y2="360"/>
+<line x1="960" y1="0" x2="900" y2="360"/>
+</g>
+<g stroke="#ffe02a" stroke-width="6" opacity="0.7">
+<line x1="640" y1="0" x2="640" y2="360"/>
+</g>
+<rect x="0" y="360" width="1280" height="360" fill="#0a0218"/>
+<g opacity="0.6">
+<rect x="0" y="360" width="1280" height="8" fill="#ff2a8a"/>
+<rect x="0" y="380" width="1280" height="4" fill="#2af0ff"/>
+</g>
+<g fill="#1a0a2a" stroke="#ff2a8a" stroke-width="3">
+<rect x="80" y="420" width="120" height="200" rx="8"/>
+<rect x="1080" y="420" width="120" height="200" rx="8"/>
+</g>
+<g fill="#2af0ff" opacity="0.8">
+<circle cx="140" cy="460" r="10"/>
+<circle cx="140" cy="500" r="10"/>
+<circle cx="140" cy="540" r="10"/>
+<circle cx="1140" cy="460" r="10"/>
+<circle cx="1140" cy="500" r="10"/>
+<circle cx="1140" cy="540" r="10"/>
+</g>
+<g fill="#ffe02a" opacity="0.9">
+<circle cx="640" cy="200" r="40"/>
+<circle cx="640" cy="200" r="60" fill="none" stroke="#ffe02a" stroke-width="4"/>
+</g>
+</svg>
