@@ -1,4 +1,4 @@
-# RSI4Game course reproduction
+# PlaytestLoop course reproduction
 
 The default grading workflow uses Python 3.10 or later and the standard
 library. It requires no model account, GPU, or environment installation
