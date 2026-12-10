@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-rule-rewrite",
+  "files": {
+    "assets/authored/flag_goal.svg": "d492fbbbd818b93e86b714c9b81290f0a36ea487fe275d44c1e671b7b52e649c",
+    "assets/authored/flag_goal.svg.import": "94e99547942284250804345665d0bf88086bc59be7c22eed4ba0c47620c17baf",
+    "assets/authored/hero_block.svg": "67bf4c8df4eca3b82ccf35067048f3751b946f3b86006ee4bb638598c4272899",
+    "assets/authored/hero_block.svg.import": "c6654b0a18cc4fea1d0124e40ba8911b8ef998e7950d7a7957a93d15b2f0ceb8",
+    "assets/authored/skull_hazard.svg": "eadf1035aef6166f4eaeadb35ec96490264aef4b78c4933727759b32740e82d0",
+    "assets/authored/skull_hazard.svg.import": "c65aa3f6cac38a15aeb9485c7d9f852e87b414943da7fc72d0269aec24531278",
+    "assets/authored/title_banner.svg": "313b1368a9279e517755d971d6313d38857a2f3b4930f5e31f22694b2c5b9e37",
+    "assets/authored/title_banner.svg.import": "510b47037bbbbc74acbc0c91a51f6937d661e45bea580e11cc0836a2a70d12c3",
+    "assets/authored/wall_block.svg": "f98d3c00eee4fffe168a78a26a04b411eb99a8116e93a71098f9a5aadd07d029",
+    "assets/authored/wall_block.svg.import": "500f96a6b390dcf54c88c2f1f6be37b10aa76cf2b5a7fb2f2b4ff93fbf291fdd",
+    "demo_outputs/title_to_level1.json": "b8fc81ef0b0bb5d492a318b9f26e578b951440e98f434b7cf263010f1014569e",
+    "demo_outputs/undo_and_break.json": "288c30449ba21bbed70d711f48499fe075c122a43bbbb588f6aa3103aff93e32",
+    "demo_outputs/you_reassign.json": "b7849edfbbd669f678f4729d849e996a353bbb90c952793d5498a5b971a0a4ed",
+    "Main.gd": "1c66cf34d54696255640ca6d2ec1dcd7ee6fe87f733705cddce146dc3036580e",
+    "Main.gd.uid": "24441f010043a9de005e99bd65dcb965b0f0326233b0c85df5f0567f9592e126",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "0c61f9d2d63bba2af6906f120d54fa9ac0bb91ea89eb233f98d263cfd151fa19"
+  },
+  "traces": [
+    "title_to_level1.json",
+    "undo_and_break.json",
+    "you_reassign.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "title_to_level1.json",
+      "undo_and_break.json",
+      "you_reassign.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100">
+<defs>
+<radialGradient id="heal" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#a0ffd0"/>
+<stop offset="1" stop-color="#2a8a5a"/>
+</radialGradient>
+<radialGradient id="hurt" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffb0a0"/>
+<stop offset="1" stop-color="#8a2a2a"/>
+</radialGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8a8a96"/>
+<stop offset="1" stop-color="#4a4a56"/>
+</linearGradient>
+</defs>
+<rect x="10" y="10" width="80" height="80" rx="10" fill="url(#heal)" stroke="#e0fff0" stroke-width="3"/>
+<path d="M50 30 L50 70 M30 50 L70 50" stroke="#e0fff0" stroke-width="8" stroke-linecap="round"/>
+<rect x="110" y="10" width="80" height="80" rx="10" fill="url(#hurt)" stroke="#ffd0c0" stroke-width="3"/>
+<path d="M130 30 L170 70 M170 30 L130 70" stroke="#ffd0c0" stroke-width="8" stroke-linecap="round"/>
+<rect x="210" y="10" width="80" height="80" rx="10" fill="url(#wall)" stroke="#c0c0cc" stroke-width="3"/>
+<path d="M220 40 L280 40 M220 60 L280 60 M240 20 L240 80 M260 20 L260 80" stroke="#2a2a34" stroke-width="4"/>
+</svg>

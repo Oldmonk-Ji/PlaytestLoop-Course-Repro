@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<rect width="40" height="40" fill="#1a1428"/>
+<path d="M40 0 L0 0 0 40" fill="none" stroke="#2a2040" stroke-width="2"/>
+</pattern>
+</defs>
+<rect width="1280" height="720" fill="url(#grid)"/>
+<g stroke="#4a3a6a" stroke-width="6" fill="#241a38">
+<rect x="80" y="80" width="320" height="240" rx="8"/>
+<rect x="440" y="80" width="360" height="240" rx="8"/>
+<rect x="840" y="80" width="360" height="240" rx="8"/>
+<rect x="80" y="360" width="320" height="280" rx="8"/>
+<rect x="440" y="360" width="360" height="280" rx="8"/>
+<rect x="840" y="360" width="360" height="280" rx="8"/>
+</g>
+<g fill="#ffd166" opacity="0.5">
+<rect x="220" y="320" width="40" height="40"/>
+<rect x="600" y="320" width="40" height="40"/>
+<rect x="1000" y="320" width="40" height="40"/>
+<rect x="220" y="340" width="40" height="20"/>
+<rect x="600" y="340" width="40" height="20"/>
+<rect x="1000" y="340" width="40" height="20"/>
+</g>
+<g fill="#e63946">
+<circle cx="200" cy="180" r="16"/>
+<circle cx="600" cy="180" r="16"/>
+<circle cx="1000" cy="180" r="16"/>
+<circle cx="200" cy="480" r="16"/>
+<circle cx="600" cy="480" r="16"/>
+<circle cx="1000" cy="480" r="16"/>
+</g>
+<g fill="#06d6a0">
+<circle cx="120" cy="640" r="20"/>
+</g>
+</svg>

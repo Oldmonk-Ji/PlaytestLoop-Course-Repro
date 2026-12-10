@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340">
+<defs>
+<linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a4a44"/>
+<stop offset="1" stop-color="#23231f"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1d3a2c"/>
+<stop offset="0.5" stop-color="#0d1f18"/>
+<stop offset="1" stop-color="#050b08"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.6">
+<stop offset="0" stop-color="#7dffb0" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#7dffb0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="10" y="10" width="400" height="300" rx="22" fill="url(#case)" stroke="#0c0c0a" stroke-width="6"/>
+<rect x="34" y="34" width="352" height="230" rx="16" fill="#0a0a08"/>
+<rect x="44" y="44" width="332" height="210" rx="12" fill="url(#glass)"/>
+<rect x="44" y="44" width="332" height="210" rx="12" fill="url(#glow)"/>
+<g stroke="#7dffb0" stroke-opacity="0.18" stroke-width="3">
+<line x1="44" y1="90" x2="376" y2="90"/>
+<line x1="44" y1="140" x2="376" y2="140"/>
+<line x1="44" y1="190" x2="376" y2="190"/>
+</g>
+<rect x="60" y="60" width="120" height="14" rx="4" fill="#7dffb0" fill-opacity="0.5"/>
+<rect x="60" y="82" width="70" height="10" rx="3" fill="#7dffb0" fill-opacity="0.3"/>
+<circle cx="330" cy="70" r="9" fill="#ff4d4d"/>
+<circle cx="330" cy="70" r="16" fill="#ff4d4d" fill-opacity="0.25"/>
+<rect x="60" y="230" width="300" height="8" rx="4" fill="#7dffb0" fill-opacity="0.25"/>
+<rect x="60" y="230" width="150" height="8" rx="4" fill="#7dffb0" fill-opacity="0.7"/>
+<rect x="34" y="278" width="352" height="20" rx="8" fill="#151512"/>
+<circle cx="70" cy="288" r="6" fill="#5a5a50"/>
+<circle cx="96" cy="288" r="6" fill="#5a5a50"/>
+<rect x="300" y="282" width="70" height="12" rx="4" fill="#3a3a32"/>
+</svg>

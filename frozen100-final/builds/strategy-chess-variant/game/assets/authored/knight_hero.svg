@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+<defs>
+<linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8eef8"/>
+<stop offset="0.5" stop-color="#9fb0c8"/>
+<stop offset="1" stop-color="#5a6a82"/>
+</linearGradient>
+<linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a7fd0"/>
+<stop offset="1" stop-color="#1a3a6a"/>
+</linearGradient>
+</defs>
+<path d="M60 90 Q40 160 50 220 L150 220 Q160 160 140 90 Z" fill="url(#cape)"/>
+<path d="M100 30 Q140 30 150 70 L150 110 Q150 150 100 160 Q50 150 50 110 L50 70 Q60 30 100 30 Z" fill="url(#armor)" stroke="#2a3a52" stroke-width="4"/>
+<path d="M70 70 Q100 55 130 70 L130 90 Q100 80 70 90 Z" fill="#2a3a52"/>
+<circle cx="82" cy="100" r="7" fill="#7fe0c0"/>
+<circle cx="118" cy="100" r="7" fill="#7fe0c0"/>
+<path d="M85 130 Q100 140 115 130" stroke="#2a3a52" stroke-width="4" fill="none"/>
+<path d="M100 30 L100 10 L120 20 L100 30" fill="#c9a24a"/>
+<path d="M40 120 L20 100 L30 140 Z" fill="url(#armor)"/>
+<path d="M160 120 L180 100 L170 140 Z" fill="url(#armor)"/>
+<rect x="70" y="170" width="60" height="40" rx="6" fill="#c9a24a"/>
+<path d="M100 175 L100 205 M85 190 L115 190" stroke="#5a3a10" stroke-width="4"/>
+</svg>

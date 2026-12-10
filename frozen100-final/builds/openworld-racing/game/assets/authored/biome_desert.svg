@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<defs>
+<linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffb347"/>
+<stop offset="1" stop-color="#ff7b54"/>
+</linearGradient>
+<linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f4a259"/>
+<stop offset="1" stop-color="#c96f2e"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#dsky)"/>
+<circle cx="320" cy="70" r="40" fill="#fff3c4"/>
+<path d="M0 200 Q100 140 200 200 Q300 260 400 190 L400 300 L0 300 Z" fill="url(#dune)"/>
+<path d="M0 250 Q120 210 240 260 Q320 290 400 250 L400 300 L0 300 Z" fill="#a8551f"/>
+<g fill="#8a3b1f">
+<path d="M40 200 L60 140 L80 200 Z"/>
+<path d="M300 210 L320 150 L340 210 Z"/>
+</g>
+<g fill="#2b7a4b">
+<rect x="180" y="200" width="14" height="60" rx="6"/>
+<path d="M187 200 q-30 -10 -40 -40 q30 6 40 40 Z"/>
+<path d="M187 200 q30 -10 40 -40 q-30 6 -40 40 Z"/>
+</g>
+<g transform="translate(120 250)">
+<path d="M-40 10 L-30 -10 L-10 -18 L10 -18 L30 -10 L40 10 Z" fill="#2ec4b6"/>
+<circle cx="-24" cy="12" r="8" fill="#1c1a2b"/>
+<circle cx="24" cy="12" r="8" fill="#1c1a2b"/>
+</g>
+</svg>

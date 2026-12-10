@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200">
+<defs>
+<linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ff5a3c"/>
+<stop offset="1" stop-color="#c22a1a"/>
+</linearGradient>
+<linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2ee6c8"/>
+<stop offset="1" stop-color="#159c88"/>
+</linearGradient>
+</defs>
+<g>
+<ellipse cx="80" cy="188" rx="52" ry="8" fill="#000" opacity="0.25"/>
+<rect x="30" y="150" width="100" height="16" rx="8" fill="url(#deck)"/>
+<circle cx="46" cy="172" r="12" fill="#1b1b22"/>
+<circle cx="46" cy="172" r="5" fill="#ffd23f"/>
+<circle cx="114" cy="172" r="12" fill="#1b1b22"/>
+<circle cx="114" cy="172" r="5" fill="#ffd23f"/>
+<rect x="66" y="96" width="28" height="58" rx="12" fill="url(#shirt)"/>
+<rect x="60" y="104" width="12" height="40" rx="6" fill="#159c88"/>
+<rect x="88" y="104" width="12" height="40" rx="6" fill="#159c88"/>
+<circle cx="80" cy="72" r="24" fill="#f2c49b"/>
+<path d="M56 66 Q80 40 104 66 L104 58 Q80 34 56 58 Z" fill="#ffd23f"/>
+<rect x="58" y="60" width="44" height="10" rx="5" fill="#1b1b22"/>
+<rect x="62" y="62" width="16" height="6" rx="3" fill="#2ee6c8"/>
+<rect x="82" y="62" width="16" height="6" rx="3" fill="#2ee6c8"/>
+<rect x="52" y="140" width="20" height="14" rx="6" fill="#1b1b22"/>
+<rect x="88" y="140" width="20" height="14" rx="6" fill="#1b1b22"/>
+</g>
+</svg>

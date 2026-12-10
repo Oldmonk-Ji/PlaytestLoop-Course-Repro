@@ -1,0 +1,35 @@
+{
+  "scenario": "upgrade",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

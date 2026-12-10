@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-potion-shop",
+  "files": {
+    "assets/authored/customer_child.svg": "e6aafedab098aad3b45d52ab70faed7249f4a008551d9f1219edce1c6410cf0c",
+    "assets/authored/customer_child.svg.import": "0d12791f236405350781876932ed317e65f2c4ece382d7dbcb6e89431f78c4fe",
+    "assets/authored/customer_knight.svg": "b73251ac3e0b4bcc97e42126168f29a2df9f134d41df4424eda1326bb91b5898",
+    "assets/authored/customer_knight.svg.import": "dc315b489c00ae40490a4034391be75e87eaecac00f36621ae1973f9ad8095d7",
+    "assets/authored/customer_merchant.svg": "e8c3852be320aeb5012fb68c7e78933cc01799cf12dff6ca2b444dd3fd63abf0",
+    "assets/authored/customer_merchant.svg.import": "db92ab5eeb44ad2f4ba18ca590850bc838fc25f2193235158a88179e6709373d",
+    "assets/authored/potion_icons.svg": "269d9f5227aa3f8f6b9ea8963bf443df7e279d8e67b7475a4153ca72e3adb307",
+    "assets/authored/potion_icons.svg.import": "d067e2d634130b59621fa959973f7524652d9309928e3b6e51c2a2a7b7ef6ad6",
+    "assets/authored/shop_backdrop.svg": "8f5858d20c3131eb20df750f7ff12cef46e5cc7fbe01fbf2c9bd5afbd17e5142",
+    "assets/authored/shop_backdrop.svg.import": "5d684f545ddee15cf44de4410279f7acb0f39fe917d0a9ee756a9ed2f3d84f35",
+    "demo_outputs/brew_and_sell.json": "1cae0dd3ac0ca1d69b1b7579f28e5b32a14b5e72e25693d96398623bba9b1592",
+    "demo_outputs/result_screen.json": "70ce30f8ca1854fda5004b21ce69ebabbf18e0b558c2065a34123d79d40b1555",
+    "demo_outputs/title_flow.json": "90c03a46a46bdc8d67210eae9a43e5976fd891e963f41a2fbba8564854bd77e1",
+    "Main.gd": "6d0f7e55ddff6abce5b16cb65241b4f2889907ae2136d3c91b9dfbb0b6779119",
+    "Main.gd.uid": "917ed8b775f824b593819bdb7f9ed7b9657b76d0ac0ec0f546656d8569d4886e",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "a283661466651ac1fdd65d3408ae38022b442ed08fee5419a81b1065b30fce86"
+  },
+  "traces": [
+    "brew_and_sell.json",
+    "result_screen.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "brew_and_sell.json",
+      "result_screen.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

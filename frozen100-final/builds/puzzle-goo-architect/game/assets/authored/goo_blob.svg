@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<defs>
+<radialGradient id="blobG" cx="0.4" cy="0.35" r="0.6">
+<stop offset="0" stop-color="#b9ffd6"/>
+<stop offset="0.5" stop-color="#4ddb8a"/>
+<stop offset="1" stop-color="#1a8a4a"/>
+</radialGradient>
+</defs>
+<ellipse cx="60" cy="105" rx="40" ry="10" fill="#0a2a1a" opacity="0.4"/>
+<path d="M60,15 Q90,15 100,45 Q110,75 95,90 Q80,105 60,105 Q40,105 25,90 Q10,75 20,45 Q30,15 60,15 Z" fill="url(#blobG)" stroke="#0d5a2a" stroke-width="3"/>
+<ellipse cx="45" cy="45" rx="10" ry="12" fill="#fff"/>
+<ellipse cx="75" cy="45" rx="10" ry="12" fill="#fff"/>
+<circle cx="47" cy="47" r="5" fill="#0a2a1a"/>
+<circle cx="77" cy="47" r="5" fill="#0a2a1a"/>
+<circle cx="48" cy="45" r="2" fill="#fff"/>
+<circle cx="78" cy="45" r="2" fill="#fff"/>
+<path d="M48,70 Q60,82 72,70" stroke="#0d5a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="35" cy="65" rx="8" ry="5" fill="#ffb3d9" opacity="0.5"/>
+<ellipse cx="85" cy="65" rx="8" ry="5" fill="#ffb3d9" opacity="0.5"/>
+</svg>

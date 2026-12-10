@@ -1,0 +1,35 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-siege-engineer",
+  "files": {
+    "assets/authored/banner.svg": "e8c0d4fa5a54a4b81ed7630a000c3f5007c87525c77aade3e681dd47b805c1da",
+    "assets/authored/banner.svg.import": "291aca67158e5fa3ffd7afbdb3894883fda47a33c48b678f01cd15fd2602cc8e",
+    "assets/authored/castle.svg": "5316f204a8a487cb698447a5b02dcfc6c45ccb0eb0802c5781c161de2c1c22aa",
+    "assets/authored/castle.svg.import": "14189b1d3fc7a768b176b03b5edec8e702c5d8c49400d467331d9b910196cc0b",
+    "assets/authored/trebuchet.svg": "4df6d3a9519aaf301d5e9e17f5fb328f85e0128a4707d678866bb348b8709a3f",
+    "assets/authored/trebuchet.svg.import": "9e9b7619f21b1893f1488b6a1a263d3eb42d398dddd2b16eb2c465a736f8cd54",
+    "demo_outputs/drag_aim_and_fire.json": "f89ee035e2166ec4c1240004691577848f6228b93b0312911bc7ac0ad1367199",
+    "demo_outputs/level2_wind_and_armor.json": "cddb66dbefa6157f8804a90e720bae56a4cb648647e75f170aa313045f91ca75",
+    "demo_outputs/title_to_first_shot.json": "c5659644303d4091218fed0032df4a5350c93e88c528c79e35c125b9c87f5090",
+    "Main.gd": "76184a876a4ae38cf4e12c63478181c9fde3ba5ec44d9164224529c990d4a4d6",
+    "Main.gd.uid": "babe365fcab2232a6ae6ec5aec2985aa73bedbecc0eec2f92f6fde07c073530c",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "3d381b7f7824d4ea96f5ff95e254b2f7e54b0fd99a228236c133911a662ab94f"
+  },
+  "traces": [
+    "drag_aim_and_fire.json",
+    "level2_wind_and_armor.json",
+    "title_to_first_shot.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "drag_aim_and_fire.json",
+      "level2_wind_and_armor.json",
+      "title_to_first_shot.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

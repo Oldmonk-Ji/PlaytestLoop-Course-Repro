@@ -1,0 +1,59 @@
+{
+  "scenario": "near_victory",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 20,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "frame": 40,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 80,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 500,
+      "y": 300
+    },
+    {
+      "frame": 100,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 140,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 260,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 320,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 440,
+      "type": "wait"
+    }
+  ]
+}

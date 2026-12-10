@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140">
+<defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c8873a"/>
+<stop offset="1" stop-color="#7a4a1a"/>
+</linearGradient>
+<linearGradient id="balloon" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8c87a"/>
+<stop offset="1" stop-color="#b8883a"/>
+</linearGradient>
+</defs>
+<ellipse cx="100" cy="45" rx="80" ry="38" fill="url(#balloon)" stroke="#5a3a1a" stroke-width="3"/>
+<path d="M40 45 Q100 10 160 45" fill="none" stroke="#5a3a1a" stroke-width="2" opacity="0.5"/>
+<path d="M40 45 Q100 80 160 45" fill="none" stroke="#5a3a1a" stroke-width="2" opacity="0.5"/>
+<line x1="60" y1="75" x2="70" y2="95" stroke="#5a3a1a" stroke-width="3"/>
+<line x1="140" y1="75" x2="130" y2="95" stroke="#5a3a1a" stroke-width="3"/>
+<path d="M50 95 L150 95 L140 120 L60 120 Z" fill="url(#hull)" stroke="#5a3a1a" stroke-width="3"/>
+<rect x="70" y="100" width="20" height="14" fill="#3a5a8a" stroke="#5a3a1a" stroke-width="2"/>
+<rect x="110" y="100" width="20" height="14" fill="#3a5a8a" stroke="#5a3a1a" stroke-width="2"/>
+<path d="M150 100 L175 108 L150 116 Z" fill="#c8873a" stroke="#5a3a1a" stroke-width="2"/>
+<circle cx="100" cy="45" r="8" fill="#5a3a1a"/>
+</svg>

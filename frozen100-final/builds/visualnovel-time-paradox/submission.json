@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-time-paradox",
+  "files": {
+    "assets/authored/device.svg": "33696789ebf231cf1f38c7026ab81858098a611653bfd99f104927fb5f7f27f1",
+    "assets/authored/device.svg.import": "e45d61681ca944ba0a115c72992bd730b4406705739bac522c808c409a00b35c",
+    "assets/authored/past_room.svg": "ebb58bca04f9ebdd9b548da943b5bebc407a26abc0dcd4d262cc4aceabda10ae",
+    "assets/authored/past_room.svg.import": "5e5cb7107783d82de279eab741f850e3b16445ae5bfe6628827755c992d9309c",
+    "assets/authored/present_room.svg": "029e98bc425d7dc728ef3d62b078ede66331c1cb52240e48d2ca79b35f5cda27",
+    "assets/authored/present_room.svg.import": "e2e80c7f998a6dfc6cb61bdf2baaeca6fae3f87ba8cb81e6a23ab425751b4575",
+    "assets/authored/title_bg.svg": "af3a71fc23239675336fa571a8a23547a67747ac53f601224a3b4ee4594315c5",
+    "assets/authored/title_bg.svg.import": "df4ba513bf0f1e8a0b827d89c1444887abddbe10c7419f9b59909ddeaa027eed",
+    "demo_outputs/paradox_run.json": "9333fb2fc3c030fcca989ed54344baaa5f0d231d531598f18531650786158dec",
+    "demo_outputs/stable_ending.json": "78b6ce96ce41a491dce30e84152fc169c65e9fbb95d8b38184931ab9dab8876b",
+    "demo_outputs/title_flow.json": "1bc0cf03ed33937c9252b32eed99c50ed067a254167b3de149211659d67dd2ae",
+    "Main.gd": "c018a0b601b461048f524be645605efe75138b49df6b4ccfbe157da1600850c5",
+    "Main.gd.uid": "c6589e3c043618b22e77b8d2df1f3efa40059bf2ef3a25ed2a8698cf2166ee30",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c1455d6e564e0b7ce269b44756de3198b56d9cff933678ac8b5472630d0d55e5"
+  },
+  "traces": [
+    "paradox_run.json",
+    "stable_ending.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "paradox_run.json",
+      "stable_ending.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

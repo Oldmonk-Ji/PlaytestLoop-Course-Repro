@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="150" viewBox="0 0 100 150">
+<defs>
+<linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d8d8e8"/>
+<stop offset="1" stop-color="#8a8aa8"/>
+</linearGradient>
+<linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c8a838"/>
+<stop offset="1" stop-color="#8a6a18"/>
+</linearGradient>
+</defs>
+<ellipse cx="50" cy="142" rx="32" ry="7" fill="#0a0812" opacity="0.5"/>
+<path d="M25 140 L20 70 Q20 40 50 35 Q80 40 80 70 L75 140 Z" fill="url(#cape)"/>
+<path d="M32 140 L30 80 Q30 55 50 52 Q70 55 70 80 L68 140 Z" fill="url(#armor)"/>
+<path d="M38 55 Q38 30 50 25 Q62 30 62 55 Q62 68 50 70 Q38 68 38 55 Z" fill="#e8e8f0"/>
+<rect x="42" y="48" width="16" height="4" fill="#1a1028"/>
+<circle cx="50" cy="20" r="8" fill="#c8a838"/>
+<path d="M50 12 L50 4 L54 4 L54 12 Z" fill="#c8a838"/>
+<path d="M30 80 L15 95 L18 100 L33 88 Z" fill="url(#armor)"/>
+<path d="M70 80 L85 95 L82 100 L67 88 Z" fill="url(#armor)"/>
+<path d="M85 95 L95 60 L100 62 L90 98 Z" fill="#d8d8e8"/>
+<path d="M95 60 L100 62 L98 55 Z" fill="#c8a838"/>
+<path d="M15 95 L5 60 L0 62 L10 98 Z" fill="#d8d8e8"/>
+<path d="M5 60 L0 62 L2 55 Z" fill="#c8a838"/>
+<path d="M40 90 L50 100 L60 90" stroke="#c8a838" stroke-width="3" fill="none"/>
+<circle cx="50" cy="95" r="4" fill="#c8a838"/>
+</svg>

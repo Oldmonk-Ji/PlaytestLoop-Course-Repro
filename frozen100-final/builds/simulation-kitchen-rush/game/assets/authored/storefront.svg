@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a3e"/><stop offset="1" stop-color="#5a2a4a"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a5a"/><stop offset="1" stop-color="#8a5a3a"/></linearGradient>
+<linearGradient id="awning" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e85a4a"/><stop offset="1" stop-color="#b83a2a"/></linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="1080" cy="120" r="60" fill="#f5e6a8" opacity="0.9"/>
+<circle cx="1060" cy="110" r="60" fill="#2a1a3e" opacity="0.6"/>
+<rect x="0" y="480" width="1280" height="240" fill="#3a2a2a"/>
+<rect x="140" y="180" width="1000" height="360" fill="url(#wall)" rx="8"/>
+<rect x="140" y="180" width="1000" height="360" fill="none" stroke="#5a3a2a" stroke-width="8" rx="8"/>
+<rect x="160" y="200" width="960" height="120" fill="#3a2a3a" rx="4"/>
+<rect x="200" y="220" width="200" height="80" fill="#f5e6a8" opacity="0.7" rx="4"/>
+<rect x="440" y="220" width="200" height="80" fill="#f5e6a8" opacity="0.5" rx="4"/>
+<rect x="680" y="220" width="200" height="80" fill="#f5e6a8" opacity="0.6" rx="4"/>
+<rect x="920" y="220" width="160" height="80" fill="#f5e6a8" opacity="0.4" rx="4"/>
+<rect x="140" y="340" width="1000" height="60" fill="url(#awning)"/>
+<path d="M140 340 L240 400 L340 340 L440 400 L540 340 L640 400 L740 340 L840 400 L940 340 L1040 400 L1140 340 L1140 400 L140 400 Z" fill="#e85a4a"/>
+<rect x="480" y="400" width="320" height="140" fill="#5a3a2a" rx="6"/>
+<rect x="500" y="420" width="280" height="100" fill="#f5e6a8" opacity="0.8" rx="4"/>
+<text x="640" y="480" font-family="sans-serif" font-size="36" font-weight="bold" fill="#8a2a1a" text-anchor="middle">OPEN</text>
+<rect x="200" y="420" width="120" height="120" fill="#3a2a3a" rx="4"/>
+<rect x="960" y="420" width="120" height="120" fill="#3a2a3a" rx="4"/>
+<circle cx="260" cy="480" r="30" fill="#f5e6a8" opacity="0.6"/>
+<circle cx="1020" cy="480" r="30" fill="#f5e6a8" opacity="0.6"/>
+</svg>

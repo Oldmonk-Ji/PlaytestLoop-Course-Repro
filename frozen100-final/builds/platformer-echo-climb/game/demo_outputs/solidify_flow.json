@@ -1,0 +1,50 @@
+{
+  "scenario": "solidify",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 180,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 220,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 230,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "R"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 450,
+      "type": "wait"
+    }
+  ]
+}

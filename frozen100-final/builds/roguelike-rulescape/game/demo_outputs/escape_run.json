@@ -1,0 +1,70 @@
+{
+  "scenario": "escape_run",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "D"
+    },
+    {
+      "frame": 90,
+      "type": "key_up",
+      "keycode": "D"
+    },
+    {
+      "frame": 110,
+      "type": "key_down",
+      "keycode": "S"
+    },
+    {
+      "frame": 170,
+      "type": "key_up",
+      "keycode": "S"
+    },
+    {
+      "frame": 190,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 240,
+      "type": "key_down",
+      "keycode": "A"
+    },
+    {
+      "frame": 300,
+      "type": "key_up",
+      "keycode": "A"
+    },
+    {
+      "frame": 320,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 380,
+      "type": "key_down",
+      "keycode": "W"
+    },
+    {
+      "frame": 440,
+      "type": "key_up",
+      "keycode": "W"
+    },
+    {
+      "frame": 460,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 520,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 580,
+      "type": "wait"
+    }
+  ]
+}

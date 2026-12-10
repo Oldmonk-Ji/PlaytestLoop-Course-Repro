@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200">
+  <defs>
+    <linearGradient id="robe2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fd8ff"/>
+      <stop offset="100%" stop-color="#1f4fa8"/>
+    </linearGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eaffff"/>
+      <stop offset="60%" stop-color="#7fe0ff"/>
+      <stop offset="100%" stop-color="#2a8fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="52" ry="10" fill="#000" opacity="0.35"/>
+  <path d="M80 40 L128 176 L32 176 Z" fill="url(#robe2)" stroke="#0d2a5c" stroke-width="4"/>
+  <path d="M80 40 L104 176 L56 176 Z" fill="#bfefff" opacity="0.5"/>
+  <circle cx="80" cy="46" r="26" fill="#e6f4ff" stroke="#0d2a5c" stroke-width="4"/>
+  <path d="M54 40 Q80 -6 106 40 Q80 22 54 40 Z" fill="#123a6b"/>
+  <path d="M80 8 L92 34 L68 34 Z" fill="#bff0ff"/>
+  <circle cx="70" cy="46" r="4" fill="#0a1c33"/>
+  <circle cx="90" cy="46" r="4" fill="#0a1c33"/>
+  <circle cx="128" cy="120" r="26" fill="url(#orb2)"/>
+  <circle cx="128" cy="120" r="10" fill="#ffffff"/>
+  <path d="M40 120 Q20 100 30 80" stroke="#7fe0ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

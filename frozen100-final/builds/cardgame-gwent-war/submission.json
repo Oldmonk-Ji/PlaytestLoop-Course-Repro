@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "cardgame-gwent-war",
+  "files": {
+    "assets/authored/banner.svg": "1a25c41508fff00efb710c298f728b3a16384b49a82a962105887c573aeb9a98",
+    "assets/authored/banner.svg.import": "cb0e53802e3da682a784a3a184195f5433c7676bc15c4bd63f7741e7b99976c9",
+    "assets/authored/card_frame.svg": "48808baa8756c7085d62bdd712ab443760edeab7d82d9be8419ab3f9f8e9a356",
+    "assets/authored/card_frame.svg.import": "52ba2d6b5743c4a4551461a118146b6ec6619df408a8d84e98b966f6d0bc2919",
+    "assets/authored/row_icon.svg": "fec173876734e3d74dfb5047ca27e563c8b7f3bec49735c03b4ce2c69b59de9d",
+    "assets/authored/row_icon.svg.import": "bb33e4876570aa10d9a61cafdea3d5442c20fc47110d83c7dcef446870c7f082",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "bb7a6372cfeed36448c51ca0faacb837d0011d5e5aa1d5963249112840f4e265",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "b8828aa2293f6a4633dd6a20573f616366df34c2392a2b058fee2a3c0dbafa4a",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "178e0ca629b839700ae3a2e051a1dbaada9519f7208aa7ee723949f2955f7ff9",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "88a843c163c999610939e9e2bd670751b2b3c4be7b356fd8b3b413226f2d2034",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "e60293ff3728d7270cfa50180ea334a1c19e621077292654d01a49675ba7b984",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "28bf7bc026da859b3f1e605b6f66c371c374a90df50297a82484eef9a25a9d2e",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "c639c4146a1480c2bea83163423657527e44d1706f62d2e509c96a4a82985c8e",
+    "assets/authored/war_table.svg": "82e3e4efce1504fc75aa7a64c7737b8dd60a6e593a7333e6acfff5acfc0b91b1",
+    "assets/authored/war_table.svg.import": "0be6333c96c5675ca011fcb9aac8a5288737cfbd4371e67fa7beae4b49574824",
+    "demo_outputs/battle_play.json": "9caa2bf712bb4c2f8901cc63be50615184988aadcf8d6d510d5cfe5f7e37feaf",
+    "demo_outputs/campaign_map.json": "8b65ac674c73261974d29294bfdc5c70ba3e1e176762684e86fc1a4f4be34013",
+    "demo_outputs/title_to_battle.json": "5c73a9c70e00c93fc9915c446dcec935b35f21defb008f297a2af24b27981d35",
+    "Main.gd": "1878eb92e7e65ee4fc43fe31bdb02ce737df238ac9425ff63b652559f78bb8b2",
+    "Main.gd.uid": "2df19d947001a2557d83e6c92b1bd94ea023f763238af4447fab82453b709ecf",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "35c59bd04241605573008ee71db6d18333147dce133b7714d74b46b74b952219",
+    "RenderKit.gd": "e0c05a250939c07991edcebf527258817d73c49ed2102b19ce72aa7620a68ed0",
+    "RenderKit.gd.uid": "767698e792432f22ea6676ea0f3180596e4f0b74265471ce4e037fa1a63deac4"
+  },
+  "traces": [
+    "battle_play.json",
+    "campaign_map.json",
+    "title_to_battle.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_play.json",
+      "campaign_map.json",
+      "title_to_battle.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

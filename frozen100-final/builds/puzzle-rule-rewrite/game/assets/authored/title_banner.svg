@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1b1030"/>
+<stop offset="1" stop-color="#3a1f5c"/>
+</linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6e7c1"/>
+<stop offset="1" stop-color="#d9b877"/>
+</linearGradient>
+<linearGradient id="tile2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffd27a"/>
+<stop offset="1" stop-color="#e08a2c"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="900" height="260" rx="24" fill="url(#bg)"/>
+<g opacity="0.35">
+<rect x="40" y="40" width="60" height="60" rx="10" fill="#5a3a8a"/>
+<rect x="120" y="40" width="60" height="60" rx="10" fill="#5a3a8a"/>
+<rect x="200" y="40" width="60" height="60" rx="10" fill="#5a3a8a"/>
+<rect x="640" y="160" width="60" height="60" rx="10" fill="#5a3a8a"/>
+<rect x="720" y="160" width="60" height="60" rx="10" fill="#5a3a8a"/>
+<rect x="800" y="160" width="60" height="60" rx="10" fill="#5a3a8a"/>
+</g>
+<g transform="translate(70,70)">
+<rect x="0" y="0" width="120" height="120" rx="16" fill="url(#tile)" stroke="#8a5a1a" stroke-width="6"/>
+<text x="60" y="82" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#3a1f0a" text-anchor="middle">RULE</text>
+</g>
+<g transform="translate(210,70)">
+<rect x="0" y="0" width="120" height="120" rx="16" fill="url(#tile2)" stroke="#8a4a0a" stroke-width="6"/>
+<text x="60" y="82" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#3a1f0a" text-anchor="middle">IS</text>
+</g>
+<g transform="translate(350,70)">
+<rect x="0" y="0" width="120" height="120" rx="16" fill="url(#tile)" stroke="#8a5a1a" stroke-width="6"/>
+<text x="60" y="82" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#3a1f0a" text-anchor="middle">WIN</text>
+</g>
+<g transform="translate(560,60)">
+<circle cx="60" cy="60" r="58" fill="#ffcf5a" stroke="#8a5a1a" stroke-width="6"/>
+<path d="M60 20 L72 52 L106 52 L78 72 L88 104 L60 84 L32 104 L42 72 L14 52 L48 52 Z" fill="#fff3c4" stroke="#8a5a1a" stroke-width="4"/>
+</g>
+<text x="450" y="240" font-family="Georgia,serif" font-size="26" fill="#e8d4ff" text-anchor="middle" letter-spacing="6">A WORD-BLOCK PUZZLE</text>
+</svg>

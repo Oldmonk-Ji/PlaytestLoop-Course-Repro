@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-funfair",
+  "files": {
+    "assets/authored/guest.svg": "e25da0ee40610a95ae33b5397625d69db80c979d6c1c01f3de0d35d8773c24bc",
+    "assets/authored/guest.svg.import": "15acc806905599d1cefe380efac6629ad523771e57f9ef5f65ff2889e1957d44",
+    "assets/authored/ride_carousel.svg": "719f46ffd198d6443bf78acd8c1e216cdd10763cb83e1acedc3c0e6dbe4c27c5",
+    "assets/authored/ride_carousel.svg.import": "48b9a02c3ab39cfb918b4c07f0f694fb3341ba759c6a3e000e8a6836b2aa8dae",
+    "assets/authored/ride_coaster.svg": "3d3becbf46d5494dffa0af1ce796b752efecc95d3c5adfeb8c1b197008d46af2",
+    "assets/authored/ride_coaster.svg.import": "9f9f9879447fc24b1793d9376b68cb2d7279aa185c163bbb62d8950457e6ac6d",
+    "assets/authored/stall_food.svg": "7501ce98b33017841b8aec928d17ed85903a36b90321a195146854a8d1b34eaf",
+    "assets/authored/stall_food.svg.import": "6c8b71d04d783c54dfd3dfd72b5452d6d062462b2ad68b008fa20230bcba39fd",
+    "assets/authored/title_bg.svg": "4131eb3c24fb69dd843b9423ae938be2ac030c1f74b2ef064ee32de60451230a",
+    "assets/authored/title_bg.svg.import": "b461571dc052470e9106717c34a66a071db2731bd1a666d8ac68d288f67cc68a",
+    "demo_outputs/build_ride.json": "892d7293eee8a7a4a7b6e0c40ef044f27a300ebd4b9c4fbde45f9893ba8ea526",
+    "demo_outputs/price_tune.json": "d0f4838b426f39f017bbb75c27c3d675934888f0abf3f0b22d010a8e27a821c7",
+    "demo_outputs/title_flow.json": "98e6777463a82999cfc91e89258b8cacab45df3d6732e31dd6ab454ae778e96a",
+    "Main.gd": "a3c11a78de6015df5154e8bd78a7db7e9f757fb6fe263cb3feb15d9b5f6e1127",
+    "Main.gd.uid": "27fcb1f91c674eb5a32ff81e31ad5baf7dfee16c9352567c3f5d921c0ebce582",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "68dfdebe92c3f81d1c9d6eb11ce0298a1f633f13c9c79f328c5b0cf59c51ff70"
+  },
+  "traces": [
+    "build_ride.json",
+    "price_tune.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "build_ride.json",
+      "price_tune.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-tiny-factory-foreman",
+  "files": {
+    "assets/authored/factory_floor.svg": "1dc6487593a7ee99d2ef6cad9c8fa9bb64a36ea9d72e710c08ccf81df829c62c",
+    "assets/authored/factory_floor.svg.import": "41cd6f6e28acc80547d58356644889f551e5b2de7d066ae85e1bca746bb828b4",
+    "assets/authored/foreman.svg": "cbba5d868ddd908244f009e364480da8d3616ebb0bb6853eb986566ec64e3ed1",
+    "assets/authored/foreman.svg.import": "0dd080993fb7157ab05b98623c0375d1e04f21c4429d575c4c5f9af6b084acbc",
+    "assets/authored/machine_icons.svg": "5953fe236c9bb874620929de0488afde6a3e04f3ea36a2b999a7c2faa5ccd247",
+    "assets/authored/machine_icons.svg.import": "871dc6d2dade25d072034058cd4e77cb387051623904e93a729c1f5c28138f45",
+    "assets/authored/order_board.svg": "7a2f2dcd85a5a54da04ba0953ddc58736983f961cb5c6dbf615f7f49bad8e9db",
+    "assets/authored/order_board.svg.import": "d3db939398585f2e656ad0cccc992036390c387771b5f604e9a75c1319f1a1d4",
+    "demo_outputs/build_line.json": "1e079584778aabcf0ccae79a9bcc4e3000b2d7a87531cc107517d0921a38dea0",
+    "demo_outputs/title_flow.json": "d7a83a1e6b9a46077291e0dca8495678c88c4947a5e8ca9d4d61f215b1d0e1f4",
+    "demo_outputs/upgrade_flow.json": "3d218973d02147c01c0345141d21d18fd276880e28b809de33eca27f4ab232ec",
+    "Main.gd": "ef01f96d727cb9e1635ceb7e529f2133e87f3827545b051200b640c458fc29ea",
+    "Main.gd.uid": "c8ba6f6dd68771b8f1891af99e5d82e054285bf3b12e600f6b6d576e624f4107",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "6ffd56a5751327c8995d661940665ebe8c4b02df0a822b38b198e5a13775549e"
+  },
+  "traces": [
+    "build_line.json",
+    "title_flow.json",
+    "upgrade_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "build_line.json",
+      "title_flow.json",
+      "upgrade_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

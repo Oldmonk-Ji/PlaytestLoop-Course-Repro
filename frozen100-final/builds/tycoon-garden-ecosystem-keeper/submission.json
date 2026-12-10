@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-garden-ecosystem-keeper",
+  "files": {
+    "assets/authored/creatures.svg": "e3fe244892febe54d00c238034d17b2990515cfa975830b98487f7b5bc8385b3",
+    "assets/authored/creatures.svg.import": "135507b7c7afda19fa124f5b3bd38680d07b460f31d6628a98016e9cd921f9d9",
+    "assets/authored/garden_bg.svg": "1dae325d7d3bd858358e1d621f604a24fd4efb1389990a14bc1be262f45f88b1",
+    "assets/authored/garden_bg.svg.import": "46e3dfcc6b8993fd1d39b9dc3fd38d600bf18a238753b52ed7024ebd0106f73e",
+    "assets/authored/plant_sprites.svg": "8b56db5b80ccd85aa073e78f39bb9e0d00b500fa6bd076120960faf804b7431a",
+    "assets/authored/plant_sprites.svg.import": "3df492eaf995b9401522ae5a0dcc1b61ff61ddcaf62768bfd3bad58d44e9b136",
+    "assets/authored/ui_frame.svg": "f3095cd3e71f2e3b5ecc30087689fa8a4bb0c8ffb3854a83da58f38edd56a305",
+    "assets/authored/ui_frame.svg.import": "2fd657349897ea2f578c202a4c69adada589b298db9be7d007352261cdf12e68",
+    "demo_outputs/garden_play.json": "36e967082cf13697f27d788a8bffc0dfe084b3fbf8c11096d6b73dcc9b1c3fe3",
+    "demo_outputs/title_flow.json": "a82c8817e67a3861b74a8b4dbdd560228d2df28cfff66aad646be78faf9c4473",
+    "demo_outputs/victory_flow.json": "4015717f6b3886671257c4547c68b9234b2669312efd8ff77043f984329c14d3",
+    "Main.gd": "bf5ef3f415c5c59515013fb09b4fde7d349851eb2e0c02f54c4b5c59e52af2c1",
+    "Main.gd.uid": "ccf2ae1999c4e49cc0210acf9523a3a240a7dcc291841222f87354ecd2dd91ee",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "81b22f58650fc0e74e808fb38c724848c57a4ad91dfc18a087ef41cac88e1972"
+  },
+  "traces": [
+    "garden_play.json",
+    "title_flow.json",
+    "victory_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "garden_play.json",
+      "title_flow.json",
+      "victory_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

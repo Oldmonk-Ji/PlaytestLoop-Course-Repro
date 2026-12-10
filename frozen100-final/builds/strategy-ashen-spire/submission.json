@@ -1,0 +1,33 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-ashen-spire",
+  "files": {
+    "assets/authored/card_frame.svg": "826527ba440577149a0472644cca77fbc3aeb2de9029a2fd68ff7688e42939b1",
+    "assets/authored/card_frame.svg.import": "e560a2e334830f10e27124681f01a61736e02bea6eb0e1fb1e403ec4eeed3f40",
+    "assets/authored/enemy.svg": "c3721c08b6ad16373a2f0dba8dea39108c469fcc760a0361bb7c231f95920933",
+    "assets/authored/enemy.svg.import": "f7497e362fc98c4ae025ea7fc0bbea34807e4c2e8eaf0845f669a6c4f9e00fb0",
+    "assets/authored/hero.svg": "3edeb5886271eb5e7ca52441ff78c8799131c8892429fd7582291ee289ae2fe8",
+    "assets/authored/hero.svg.import": "a2675cdb17b36802bde7da1d3e9c8ec40f28d2929655a703cc2b8bbdb5044ed8",
+    "assets/authored/map_node.svg": "be8abfe0fe4885fa952d5640e015212f9b437537c73021d219978e5b342eb019",
+    "assets/authored/map_node.svg.import": "132993f2bb64d5d6d98fe36111c492c02606e2161552bbd4a2d2ed044608f6b8",
+    "assets/authored/spire.svg": "b37ef7adfdff44fc1f7eff0ae866993e9cc053501cfb9ebaff88d6b73759538a",
+    "assets/authored/spire.svg.import": "bb1af0c618a8f58a28f74f48e7c672327a8be237a50c194a3dcd955066f47673",
+    "demo_outputs/explore_1.json": "6d9303f96bc9786cb7ad40b26b274745377a49721bd74abe4f7a8ee7c00796fb",
+    "Main.gd": "275887636ac39f20f92e997a6e52d58459269d399a70d59bb01b2d8c3ccd86df",
+    "Main.gd.uid": "c661555bde2ffc4b0c852f464da49c81bc4fa3dcd3b244040dc704e7085c3c3d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "d47fc20b9196f74eff4e4e557dabbddf95740f6790cf1d62f2a3458b9df2d0db"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

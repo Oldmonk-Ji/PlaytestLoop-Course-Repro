@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a3a"/>
+      <stop offset="1" stop-color="#0d1620"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24384c"/>
+      <stop offset="1" stop-color="#16232f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fd0c9" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3fd0c9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#wall)"/>
+  <rect y="470" width="1280" height="250" fill="url(#floor)"/>
+  <g stroke="#2f4a63" stroke-width="4" opacity="0.7">
+    <line x1="0" y1="470" x2="1280" y2="470"/>
+    <line x1="160" y1="470" x2="160" y2="720"/>
+    <line x1="480" y1="470" x2="480" y2="720"/>
+    <line x1="800" y1="470" x2="800" y2="720"/>
+    <line x1="1120" y1="470" x2="1120" y2="720"/>
+  </g>
+  <g opacity="0.55">
+    <rect x="60" y="90" width="220" height="150" rx="10" fill="#12202c" stroke="#2f4a63" stroke-width="4"/>
+    <rect x="1000" y="90" width="220" height="150" rx="10" fill="#12202c" stroke="#2f4a63" stroke-width="4"/>
+    <circle cx="170" cy="165" r="46" fill="none" stroke="#3fd0c9" stroke-width="6"/>
+    <circle cx="170" cy="165" r="20" fill="#3fd0c9" opacity="0.6"/>
+    <circle cx="1110" cy="165" r="46" fill="none" stroke="#e86a5c" stroke-width="6"/>
+    <circle cx="1110" cy="165" r="20" fill="#e86a5c" opacity="0.6"/>
+  </g>
+  <ellipse cx="640" cy="360" rx="520" ry="300" fill="url(#glow)"/>
+  <g stroke="#3fd0c9" stroke-width="3" opacity="0.35" fill="none">
+    <path d="M340 300 q60 -40 120 0 t120 0"/>
+    <path d="M700 300 q60 -40 120 0 t120 0"/>
+  </g>
+</svg>

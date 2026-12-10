@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+<defs>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8a97a8"/>
+<stop offset="1" stop-color="#3a4452"/>
+</linearGradient>
+</defs>
+<path d="M10 150 L230 150 L230 40 L10 150 Z" fill="url(#steel)" stroke="#1b1f26" stroke-width="6"/>
+<path d="M30 140 L210 140" stroke="#ffd166" stroke-width="6" stroke-dasharray="18 12"/>
+<path d="M40 130 L200 60" stroke="#ff8a3d" stroke-width="8"/>
+<circle cx="60" cy="120" r="6" fill="#ffd166"/>
+<circle cx="100" cy="100" r="6" fill="#ffd166"/>
+<circle cx="140" cy="80" r="6" fill="#ffd166"/>
+</svg>

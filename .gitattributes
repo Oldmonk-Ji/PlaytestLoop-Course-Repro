@@ -1,1 +1,3 @@
 builds/** -text
+frozen100-final/** -text
+sample/*.json -text

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="360" viewBox="0 0 300 360">
+<defs>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#27ae60"/>
+<stop offset="1" stop-color="#145a32"/>
+</linearGradient>
+</defs>
+<rect width="300" height="360" fill="#1a1428"/>
+<circle cx="150" cy="150" r="120" fill="#2e2440"/>
+<path d="M150 60 Q200 80 210 160 L200 320 L100 320 L90 160 Q100 80 150 60 Z" fill="url(#cloak)"/>
+<circle cx="150" cy="130" r="38" fill="#e8c39e"/>
+<path d="M112 120 Q150 90 188 120 L188 140 Q150 110 112 140 Z" fill="#145a32"/>
+<rect x="132" y="122" width="10" height="8" fill="#2c3e50"/>
+<rect x="158" y="122" width="10" height="8" fill="#2c3e50"/>
+<path d="M138 152 Q150 158 162 152" stroke="#145a32" stroke-width="3" fill="none"/>
+<path d="M60 200 L100 180 L100 300 L60 320 Z" fill="url(#cloak)"/>
+<path d="M240 200 L200 180 L200 300 L240 320 Z" fill="url(#cloak)"/>
+<path d="M100 240 L200 240" stroke="#f1c40f" stroke-width="4"/>
+<path d="M150 240 L150 320" stroke="#f1c40f" stroke-width="4"/>
+<path d="M40 160 L70 140 L80 180 L50 200 Z" fill="#bdc3c7"/>
+<path d="M260 160 L230 140 L220 180 L250 200 Z" fill="#bdc3c7"/>
+<circle cx="150" cy="280" r="10" fill="#f1c40f"/>
+</svg>

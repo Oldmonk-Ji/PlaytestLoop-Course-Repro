@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 120 160">
+<defs>
+<linearGradient id="vest" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8e0c8"/>
+<stop offset="1" stop-color="#b8a888"/>
+</linearGradient>
+</defs>
+<ellipse cx="60" cy="150" rx="34" ry="8" fill="#000" opacity="0.3"/>
+<path d="M30 145 L40 70 L80 70 L90 145 Z" fill="url(#vest)" stroke="#8a7a5a" stroke-width="3"/>
+<circle cx="60" cy="45" r="24" fill="#e8c8a0" stroke="#8a6238" stroke-width="3"/>
+<path d="M36 40 Q60 10 84 40 L84 32 Q60 2 36 32 Z" fill="#d8c8a0"/>
+<rect x="48" y="42" width="7" height="7" rx="2" fill="#2a1c10"/>
+<rect x="66" y="42" width="7" height="7" rx="2" fill="#2a1c10"/>
+<path d="M52 56 Q60 62 68 56" stroke="#8a6238" stroke-width="3" fill="none"/>
+<rect x="54" y="80" width="12" height="30" rx="3" fill="#c83a3a"/>
+<rect x="46" y="88" width="28" height="12" rx="3" fill="#c83a3a"/>
+<rect x="92" y="40" width="6" height="100" rx="3" fill="#8a6238"/>
+<circle cx="95" cy="36" r="10" fill="#ffe08a" opacity="0.9"/>
+</svg>

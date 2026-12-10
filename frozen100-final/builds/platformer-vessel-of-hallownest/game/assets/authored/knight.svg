@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200">
+<defs>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a4a63"/>
+<stop offset="1" stop-color="#141c2b"/>
+</linearGradient>
+<linearGradient id="mask" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8eef7"/>
+<stop offset="1" stop-color="#9fb0c8"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#8fe3ff" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#8fe3ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse cx="80" cy="120" rx="70" ry="70" fill="url(#glow)" opacity="0.35"/>
+<path d="M80 40 C50 40 34 66 34 96 L34 150 C34 168 52 182 80 182 C108 182 126 168 126 150 L126 96 C126 66 110 40 80 40 Z" fill="url(#cloak)"/>
+<path d="M80 44 C58 44 46 64 46 92 L46 140 C46 156 60 168 80 168 C100 168 114 156 114 140 L114 92 C114 64 102 44 80 44 Z" fill="#1d2738"/>
+<path d="M80 30 C60 30 48 48 48 70 C48 92 62 106 80 106 C98 106 112 92 112 70 C112 48 100 30 80 30 Z" fill="url(#mask)"/>
+<path d="M62 62 C62 56 68 52 74 54 C78 55 80 60 80 64 C80 60 82 55 86 54 C92 52 98 56 98 62 C98 70 88 78 80 82 C72 78 62 70 62 62 Z" fill="#0d1420"/>
+<circle cx="70" cy="62" r="3" fill="#8fe3ff"/>
+<circle cx="90" cy="62" r="3" fill="#8fe3ff"/>
+<path d="M80 106 L80 150" stroke="#0d1420" stroke-width="4"/>
+<path d="M52 120 L40 150 L58 146 Z" fill="#2a3a52"/>
+<path d="M108 120 L120 150 L102 146 Z" fill="#2a3a52"/>
+<path d="M80 168 L72 190 L88 190 Z" fill="#0d1420"/>
+</svg>

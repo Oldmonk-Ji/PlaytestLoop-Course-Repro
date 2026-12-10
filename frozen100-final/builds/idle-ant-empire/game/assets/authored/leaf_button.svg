@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140">
+<defs>
+<linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd35a"/><stop offset="1" stop-color="#3f8a2a"/></linearGradient>
+</defs>
+<path d="M20 70 Q 60 10 180 20 Q 320 30 340 70 Q 320 110 180 120 Q 60 130 20 70 Z" fill="url(#leaf)" stroke="#2a5a18" stroke-width="6"/>
+<path d="M40 70 Q 180 60 320 70" stroke="#2a5a18" stroke-width="4" fill="none"/>
+<path d="M120 40 L140 70 M180 30 L190 70 M240 40 L230 70 M120 100 L140 70 M180 110 L190 70 M240 100 L230 70" stroke="#2a5a18" stroke-width="3" fill="none"/>
+<text x="180" y="82" font-family="sans-serif" font-size="34" font-weight="bold" fill="#1e3d10" text-anchor="middle">PLAY</text>
+</svg>

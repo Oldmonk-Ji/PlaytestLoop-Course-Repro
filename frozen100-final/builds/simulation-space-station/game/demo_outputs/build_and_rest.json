@@ -1,0 +1,41 @@
+{
+  "scenario": "build_phase",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 40,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 470
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 560
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "B"
+    },
+    {
+      "frame": 260,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 340,
+      "type": "key_press",
+      "keycode": "R"
+    },
+    {
+      "frame": 440,
+      "type": "wait"
+    }
+  ]
+}

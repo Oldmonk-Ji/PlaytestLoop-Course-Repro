@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<defs>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffd23f"/>
+<stop offset="0.7" stop-color="#ff5a3c"/>
+<stop offset="1" stop-color="#7a1f14"/>
+</radialGradient>
+</defs>
+<circle cx="180" cy="180" r="170" fill="url(#glow)"/>
+<circle cx="180" cy="180" r="170" fill="none" stroke="#1b1b22" stroke-width="14"/>
+<circle cx="180" cy="180" r="120" fill="#1b1b22"/>
+<circle cx="180" cy="180" r="120" fill="none" stroke="#2ee6c8" stroke-width="8"/>
+<g fill="#ffd23f">
+<path d="M180 90 L196 150 L260 150 L208 186 L228 246 L180 210 L132 246 L152 186 L100 150 L164 150 Z"/>
+</g>
+<circle cx="180" cy="180" r="26" fill="#ff5a3c"/>
+<circle cx="180" cy="180" r="12" fill="#1b1b22"/>
+</svg>

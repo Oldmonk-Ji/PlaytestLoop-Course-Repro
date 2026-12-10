@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<defs>
+<linearGradient id="msky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a4a8a"/>
+<stop offset="1" stop-color="#8aa8d8"/>
+</linearGradient>
+<linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8eef8"/>
+<stop offset="0.4" stop-color="#8a9ab8"/>
+<stop offset="1" stop-color="#4a5a78"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#msky)"/>
+<path d="M0 220 L80 90 L160 220 Z" fill="url(#peak)"/>
+<path d="M120 220 L220 60 L320 220 Z" fill="url(#peak)"/>
+<path d="M260 220 L340 110 L400 220 Z" fill="url(#peak)"/>
+<path d="M200 100 L220 60 L240 100 L220 90 Z" fill="#ffffff"/>
+<path d="M0 220 Q100 200 200 220 Q300 240 400 220 L400 300 L0 300 Z" fill="#2b7a4b"/>
+<path d="M0 260 Q120 240 240 260 Q320 275 400 260 L400 300 L0 300 Z" fill="#1c5a34"/>
+<g fill="#ffffff" opacity="0.8">
+<circle cx="60" cy="60" r="4"/>
+<circle cx="340" cy="40" r="3"/>
+<circle cx="280" cy="80" r="3"/>
+</g>
+<g transform="translate(200 260)">
+<path d="M-40 10 L-30 -10 L-10 -18 L10 -18 L30 -10 L40 10 Z" fill="#ffd166"/>
+<circle cx="-24" cy="12" r="8" fill="#1c1a2b"/>
+<circle cx="24" cy="12" r="8" fill="#1c1a2b"/>
+</g>
+</svg>

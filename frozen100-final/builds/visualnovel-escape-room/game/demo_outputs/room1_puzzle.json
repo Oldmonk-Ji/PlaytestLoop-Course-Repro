@@ -1,0 +1,70 @@
+{
+  "scenario": "room1",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 270,
+      "y": 230
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 450
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "0"
+    },
+    {
+      "frame": 160,
+      "type": "key_press",
+      "keycode": "4"
+    },
+    {
+      "frame": 170,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "7"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 260,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 60,
+      "y": 680
+    },
+    {
+      "frame": 300,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 120,
+      "y": 490
+    },
+    {
+      "frame": 360,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 1160,
+      "y": 490
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

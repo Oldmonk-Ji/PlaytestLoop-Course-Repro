@@ -1,0 +1,46 @@
+{
+  "scenario": "dollhouse",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 490,
+      "y": 264
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 760,
+      "y": 264
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 456
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "TAB"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 330,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

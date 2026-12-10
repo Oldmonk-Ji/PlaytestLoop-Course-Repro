@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-skirmish",
+  "files": {
+    "assets/authored/archer.svg": "3bfbcccc75106fd145f5ca24b14c22090f60e895fb6a951e5a659c0dfd0e8222",
+    "assets/authored/archer.svg.import": "a71c0b6541ee14b4b1205a0d389334d04b97a967ab35b5c12588590800029366",
+    "assets/authored/brute.svg": "432c05758e77c33aab89b2fbd43abcb50db09a02345a04428ef83e5db456d5a6",
+    "assets/authored/brute.svg.import": "ff3d309a0b4a0fee1ae6b7a03b54319f1accce3133fa0305169f0394612cecfa",
+    "assets/authored/knight.svg": "9435546e692cda2cb9d11fdea07567a98b40f7515fbbdd916659421b9b9f36d5",
+    "assets/authored/knight.svg.import": "181052a350752fb67459caf9fef7b9d83c4e3a71ffe4c84473b7cec43c4a1d06",
+    "assets/authored/panel_frame.svg": "779e61a1420c422c1ee48fa1bcd019991e2030267d73a553fc00e64359bf59fd",
+    "assets/authored/panel_frame.svg.import": "e62870de4cec30cdc51af41189b35fde03b3070241b8a0d9da1afe228ab965e2",
+    "assets/authored/title_banner.svg": "6bdab2e3b5d797350f63cb0e62c1347315df3917010974bf7185e2033853deda",
+    "assets/authored/title_banner.svg.import": "a3f5179eb924e028dadec4b52f17c3b76cf3fd50f08bf7f7887c51481da205f1",
+    "demo_outputs/battle_combat.json": "9b9d8372b0fe7494703156b58ebd14a168bd84725059ab960bb136f0052a2c49",
+    "demo_outputs/result_win.json": "766f250976ed81f13c16fa3b72ac6d403a48c82f4190194ac18598ea8bd29b41",
+    "demo_outputs/title_flow.json": "474fb2ae7a2ec6534b755c4ffbe2e827fcf95ffea1d513a9e11618058873deff",
+    "Main.gd": "7064f9fdd6069b89e4d12bb85a4fb7106b9076205eec3801cd6e9f7272e17d38",
+    "Main.gd.uid": "1c6de26c5a7233a318dccd6aca3cc240368b972a6eb23afaa20c79e6ac1f63d7",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "a41b5963f43d9e72e37bebeb4cf2a13efb20a96b65b3fdb9cc0e0e95f5dd7ed2"
+  },
+  "traces": [
+    "battle_combat.json",
+    "result_win.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_combat.json",
+      "result_win.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

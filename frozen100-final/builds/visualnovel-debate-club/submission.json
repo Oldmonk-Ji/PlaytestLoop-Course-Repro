@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-debate-club",
+  "files": {
+    "assets/authored/evidence.svg": "414902fcee75a54ef9c01fee69a83036a6be0e28e7cb578c0d8d789e967585ac",
+    "assets/authored/evidence.svg.import": "a57bc58eef5e53f69f2d006cd873255adc1a58e9d3650ce61828b6799630017f",
+    "assets/authored/hall.svg": "e7b5e145a224bf59f42de64c9068c1cbc2a9cb522dde92b5a628ff1284d5dc2e",
+    "assets/authored/hall.svg.import": "36d85c4cb679804610ba162fcf66c29995ce1e419deae7fd55afb2ba3ab29e92",
+    "assets/authored/podium.svg": "698f286dc22027b510fb38cbc90ddab3b19a088a4fe3826efdd649976a63cfae",
+    "assets/authored/podium.svg.import": "0e1b8733ca91b221205fd2f6bf18e9f5fa48d79d01d0467f3a70ec2ff0037a98",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "8f4455626ac62e3ebf800f279419970386a4fe6dba2c4daedeaaa04bbc880852",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "ba360d9d39b996368681554869b98a857d6f7b00b1a2f391000b6d5fb08b6b3c",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "af0498601be86254fab9b50d9f2fa49538426b52ddb1c6e145e5060ea34b90b5",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "a03414079e322d49fa09cc1fe0c5aebe7df05aae3d3117697906e22e7e4d6941",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "2114db1055d1e2ea2eecc1b3ea51a090e19b9f26580200c082885ae4e75b486a",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "ba6b88ab4258d3002f8bf9e140bd653be2f6517c3f8f8311a535e12b851127c8",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "16e3f425e91d57998fddd5dcec4ed27eaf0a7744aa5626cd876db8469231c385",
+    "assets/authored/suspect.svg": "c13ce0d9eab82e084e59e1ae5b91714979719e97fd7cccf5a8944c3cc7dd8b39",
+    "assets/authored/suspect.svg.import": "98565f9dae0651031e1f98cb2c4ff3acccca6c4c36f17ce9a6b52bdad9c97f5d",
+    "demo_outputs/debate_correct_and_wrong.json": "4a2d0698feaf48722e110ed796c8f3d0574fcc46490745fad8a0485a21a5d620",
+    "demo_outputs/final_verdict.json": "8f8255bc4021175b916e720905ca2d3f030fa4c2033fbc554b0ead60488efb1f",
+    "demo_outputs/title_to_investigation.json": "4fa653984d7a5d3405ff094e4597ed4af687353167e087a6e21d568efe4c4005",
+    "Main.gd": "bbc01d2b3fb8302e240a14eda421894e9f84880c18225d0d8eddd2ccd0d41019",
+    "Main.gd.uid": "191d8ebdbf996dd5911c3b9c9c639c06c1602b99c6fdd92c435ea4bf6fd9a707",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "69883a827180be43a6741b76d313300c5d1cc823a6c50833fae605ed4336bd5b",
+    "RenderKit.gd": "d5d045043e7dc556a37c47ace8a5504e7a40748680375b5472882bb7e39052b4",
+    "RenderKit.gd.uid": "56c1a7666df1173c3d4f6a143887f19d6b39620902de4c593831565ad7803a74"
+  },
+  "traces": [
+    "debate_correct_and_wrong.json",
+    "final_verdict.json",
+    "title_to_investigation.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "debate_correct_and_wrong.json",
+      "final_verdict.json",
+      "title_to_investigation.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

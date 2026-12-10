@@ -1,0 +1,90 @@
+{
+  "scenario": "boss",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 80,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 100,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 160,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 180,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 220,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 240,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 300,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 320,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 380,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 400,
+      "type": "key_down",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 440,
+      "type": "key_up",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 460,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 520,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 540,
+      "type": "key_down",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 580,
+      "type": "key_up",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 590,
+      "type": "wait"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-rogue-joker-poker",
+  "files": {
+    "assets/authored/blind_badge.svg": "b497436f15499dd881fdb395c65d4023a7a5b172a0011548724f966f3efd76fc",
+    "assets/authored/blind_badge.svg.import": "f3a8c68032bf166be8e496f735ad91d6f224fee2bac7c284fd4e69bca6a2b91a",
+    "assets/authored/chip_stack.svg": "bd0940776b037a672d44c0c7b44eded373cd48454a94921df80dd6a16b12d287",
+    "assets/authored/chip_stack.svg.import": "6090dffcba40ad007ad8e8a764b67eeaab683fd879c4bedfd0ae959b9f26f443",
+    "assets/authored/felt_table.svg": "21a5edf98331b90161211e512f0c3e776b1efcbcaf789c61284f3cfd5fcb5aee",
+    "assets/authored/felt_table.svg.import": "2b2ce68797e98bb7370fad8ea2b29778cafb24dbeda1528c76048024aa526102",
+    "assets/authored/joker_portrait.svg": "06a0c3ccfebd53a8ccb8dbdad16955fdaa2e8b4f42e692fa8793f137beab205e",
+    "assets/authored/joker_portrait.svg.import": "fea08126d9a85eb72edc8f2bc0aab59e3efe8503ec3e086812fc340922ef1926",
+    "demo_outputs/boss_flow.json": "d8a162c104126dc072f95109e5772387c65e9ef4c0c8b55cea48afdd4186afea",
+    "demo_outputs/shop_flow.json": "1e4c4d705598f7a6de9089447682b4643369bfc61e25f62610c7f616e591ac8c",
+    "demo_outputs/title_flow.json": "523128da0796aadb1f09bfa2fac8e683b3a178a08465a0c8eac2c144cc40efe1",
+    "Main.gd": "c38d34ff252d6a89017dd7056852bdf01c155f34e18916a7f1de55a466961e95",
+    "Main.gd.uid": "051b584834b6c799ba9421b4bdf5ad88b34aa37710ec2c7a49814fcd5483941d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "96eef87d4d095f1bbcc48b000abe74e642132d70683d623139ac4b1c64ef4ed7"
+  },
+  "traces": [
+    "boss_flow.json",
+    "shop_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "boss_flow.json",
+      "shop_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

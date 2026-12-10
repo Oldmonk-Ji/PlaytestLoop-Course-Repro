@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-time-travel",
+  "files": {
+    "assets/authored/era_future.svg": "3710cbe279c36b3aca85ed2fd88ca0a533a14ea6d311962549e09a35322f92d9",
+    "assets/authored/era_future.svg.import": "00bea814b5593fc149b2658086a723a8dd345a9673d1ed7546dd469e519dcfe0",
+    "assets/authored/era_past.svg": "82b22fb46141dcd10235697873cd23e5e887c1fef633c9f7af83b418a2e45d5c",
+    "assets/authored/era_past.svg.import": "dae9c2f7a35f339fdfdff74778951b3200a28040b1ac4811ea5726adae14825d",
+    "assets/authored/era_present.svg": "64aebb54ec2711b4057a0db7469a8be19c7a1ecae6e36c643bbb3aa5e563f611",
+    "assets/authored/era_present.svg.import": "3132174c2c91b35f8ed833a75e5abfaf41f29c79f6c4c6fbf40c2f06c6cc430d",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "91368c191313c14578e708586320b64a8e38f883685886683416fd1b4dd8d241",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "dd104c506b2c33065c56c92ef22dd8ff6d222b2a3eaeae8b8cd0d0744812effa",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "b179fbb38ccc2b7bbc09412bbf529222ecd436e16aa1c44050b3c2d0bbeb6b70",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "05c8ae6cfb25ec3587d2ec99359651dfa9b9bf44bbf7df4b73d204626e00d7fe",
+    "assets/authored/title_backdrop.svg": "2f3373244c4e35533afb131a69a840dd20fcd269a4670dc786d6f61e270686c5",
+    "assets/authored/title_backdrop.svg.import": "ca6d08b7d09a55dff8b3440accf24bccb4d05ebddd730d4e52e98bb2abd0207c",
+    "demo_outputs/butterfly_chain.json": "9b9e3ce327021788d9c49019d3d1df1a90e62321dae625f8d0e83894a8e87513",
+    "demo_outputs/paradox_warning.json": "eee18f97486e5301fcb7c4614b93f75d247bd0ae5dc7b6bfe333b0f84116cbc6",
+    "demo_outputs/title_flow.json": "4db877a0261e5098e6257f50b5d30b8527c077f7b4cdf4deae7cb723efe59dfa",
+    "Main.gd": "41392c32b4014804d1f2c0bff831eda7ba97b0a85311dd0e6a0c55b36c7be76f",
+    "Main.gd.uid": "ecf5811fbe3d8e70a3db515ad6cd54f96cd0b52227052434516227a2ee0d15fb",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "2a870a54f6a873ccb506465bf8dacd3bdfea0085685db44998420c0789082252",
+    "RenderKit.gd": "d80ea19bb18b14e806afec4ef9f0e01448ead7af94bbfd9e211c0d19c7661342",
+    "RenderKit.gd.uid": "ded9ed9bff20afaa341e2e6d296a9ef19c115c96fab5a2afdb3421149f6c7742"
+  },
+  "traces": [
+    "butterfly_chain.json",
+    "paradox_warning.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "butterfly_chain.json",
+      "paradox_warning.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

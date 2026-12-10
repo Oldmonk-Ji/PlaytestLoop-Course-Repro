@@ -1,0 +1,41 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-circuit-wizard",
+  "files": {
+    "assets/authored/gate_and.svg": "3c8cd88b699a1ccb23e8142dc433702b5150405cb6eb13e85083ff242ce749f0",
+    "assets/authored/gate_and.svg.import": "0c0e6d68d20aa75918cd55c8b53a05769edc3380f1695b552130c80c24f3a04a",
+    "assets/authored/gate_not.svg": "1c993d7642a96f440ff5c96fb279c5a99ad2eb98c91465013bbe07cb678d204a",
+    "assets/authored/gate_not.svg.import": "0b2869e0cbeeaedb84139a0ee948acc315369690ee403c70c4d92f5ddff14b87",
+    "assets/authored/gate_or.svg": "3e49626db912d7ba198ba7fecb75104042f796750bc852cad83eb6b7c6f3bec8",
+    "assets/authored/gate_or.svg.import": "bd0fdf66ee25e02779a91800a83b15738d25506470ca2066c028e84566e8e5ab",
+    "assets/authored/gate_xor.svg": "9adab971e4c4c39b0a7ef292fcd6b232af067b3bc8e04ccd1962bf85e0ce7944",
+    "assets/authored/gate_xor.svg.import": "2415c7a5e3f5bf044c0aa7ae20498a4682a91aa109548081fe7619ccec3e2197",
+    "assets/authored/terminal.svg": "ad19c2a3836c3f12b9cbeb123ed58003e2f8dd62cda773a6969433d3bcf21dec",
+    "assets/authored/terminal.svg.import": "99a3f93d9496fa0611e05f14a8eb86753bd6414202b7083a6fa4cb4e591cccda",
+    "assets/authored/title_circuit.svg": "3f1c295f3f75228782f172de0a037310707b044400a26b877a8446284a42a998",
+    "assets/authored/title_circuit.svg.import": "66885e839afe333abd5da746bcb5b55e718ea63d005f965e59cdb9ad1cad16e3",
+    "demo_outputs/and_gate_level.json": "acd7fbb7734b1c588c6e2532441d11f05eb7689d57c4d060ac01d0ace6ab27a6",
+    "demo_outputs/title_to_first_solve.json": "eab0944591f3794ad11c08407359b023d7c855515e7ebf8dc50353d34e841778",
+    "demo_outputs/xor_chain_level.json": "513d4f824109a70ee7a2993b6cda3625c25b12c4e15949de31687fbefa39a328",
+    "Main.gd": "3499767141e523fb6d81f6d04d22becb95afd0ea55e4ca280091c9af3ac18f22",
+    "Main.gd.uid": "89ec7c64ae895b748524d9ed7e13da3d357fd31bf3256897b65afc4e56ade747",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "5809dc15762805f113f2e023b1046ccd9799b117d63890746e25941c622c69bf"
+  },
+  "traces": [
+    "and_gate_level.json",
+    "title_to_first_solve.json",
+    "xor_chain_level.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "and_gate_level.json",
+      "title_to_first_solve.json",
+      "xor_chain_level.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="100" viewBox="0 0 110 100">
+  <defs>
+    <radialGradient id="goo" cx="0.4" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#8affa0"/>
+      <stop offset="1" stop-color="#2a8a3a"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="55" cy="92" rx="40" ry="8" fill="#000" opacity="0.4"/>
+  <path d="M 15 88 Q 10 40 55 20 Q 100 40 95 88 Z" fill="url(#goo)"/>
+  <ellipse cx="42" cy="52" rx="8" ry="10" fill="#0a2a10"/>
+  <ellipse cx="68" cy="52" rx="8" ry="10" fill="#0a2a10"/>
+  <circle cx="44" cy="50" r="3" fill="#e0ffe0"/>
+  <circle cx="70" cy="50" r="3" fill="#e0ffe0"/>
+  <path d="M 44 72 Q 55 80 66 72" stroke="#0a2a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="30" cy="40" r="4" fill="#c0ffc0" opacity="0.7"/>
+</svg>

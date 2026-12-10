@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-train-heist",
+  "files": {
+    "assets/authored/bandit.svg": "04e833bdcec4b5a1d84a1226c4578a0690dca0dbb9e770e688e803de43807bdf",
+    "assets/authored/bandit.svg.import": "8ef66a8354a4b905742dd20ec4f255349b12a4876301d56f5469311550adf71a",
+    "assets/authored/car_icons.svg": "d91fcba450c4e713be84986426c0deefc46351659000f170ce20555f4be63e20",
+    "assets/authored/car_icons.svg.import": "02b42db3a8ffab6a267b23862d3a30fe2abde382a782237891fc90f08ad62f28",
+    "assets/authored/conductor.svg": "154edd633c1e0bac76e2ca4c39f922b704e4c8554c4c6f937d9e0a0cc3664b54",
+    "assets/authored/conductor.svg.import": "ded3924e437b1b590e044fdc305f30a084e6634c5622f7c2ad44d5423f2d006e",
+    "assets/authored/guard.svg": "519bb6f1f4402dff5e35f48041ffdd2f4a5154757ad46c28a4fcfa60c7ce1780",
+    "assets/authored/guard.svg.import": "888c4bb2072ab75407ba7b4f8c3796c0d8f96d80268c6d6918122ae84f9a6d89",
+    "assets/authored/train_silhouette.svg": "acdc48d948264d1b06397fd2bceb95df1e37e235b159511669587446653ed3c6",
+    "assets/authored/train_silhouette.svg.import": "0e86953b163835462333e347b14d8e188844571b5986efefbb1c4991d8913248",
+    "demo_outputs/combat_flow.json": "d0b011e2c833159a1f64074afca219c9f5d7063870ceff63cb6b5840feab161a",
+    "demo_outputs/market_flow.json": "71017b57db04aa622899bc9533f310f7aad3a8e5b62a094c3c42ca8682781bc2",
+    "demo_outputs/title_flow.json": "9c784f5d14133174383bdff7ff3fdf0fcfbfff42c6a61bacdecf964c6c4c54a9",
+    "Main.gd": "0d9a53003a6040b427fed9ad10234fac1b4e32e37cc44cc0cd734c9bbe1aaa0b",
+    "Main.gd.uid": "b455b5805336c9593442172861c74acad6c3cfeac01ffe436a9e2acc5c1e36f1",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "fe4c8db327fa82a3514bf7bdf91a63da39f8012fd97845ba0999a73027531246"
+  },
+  "traces": [
+    "combat_flow.json",
+    "market_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_flow.json",
+      "market_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

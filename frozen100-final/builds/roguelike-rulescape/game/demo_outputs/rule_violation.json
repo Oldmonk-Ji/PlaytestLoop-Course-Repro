@@ -1,0 +1,65 @@
+{
+  "scenario": "rule_violation",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "D"
+    },
+    {
+      "frame": 80,
+      "type": "key_up",
+      "keycode": "D"
+    },
+    {
+      "frame": 100,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 160,
+      "type": "key_down",
+      "keycode": "S"
+    },
+    {
+      "frame": 220,
+      "type": "key_up",
+      "keycode": "S"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 300,
+      "type": "key_down",
+      "keycode": "D"
+    },
+    {
+      "frame": 360,
+      "type": "key_up",
+      "keycode": "D"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 440,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 500,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 580,
+      "type": "wait"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-goo-architect",
+  "files": {
+    "assets/authored/goo_blob.svg": "6a4b1968321549e438cc94ae9dced8a1d9840d2bcd940efb48bda8bdef9a5466",
+    "assets/authored/goo_blob.svg.import": "84d8b78b1226e490d5fd3084f7936bcabb3a2163e76932452a7ec2e970cc008c",
+    "assets/authored/goo_pipe.svg": "81312344e27cf926178bf528cf2ce06cc02b9a61dc7be8ef58aec683b8351f2e",
+    "assets/authored/goo_pipe.svg.import": "6f78b7d640d5f852c535b7d1f019e4f23269de0b43df50b79f47a431dfa921cc",
+    "assets/authored/goo_terrain.svg": "bc576aa3e2f928a5b19e8a0665a531af6defd22cebe51b7d45f4869cef92453d",
+    "assets/authored/goo_terrain.svg.import": "610a9c02cd79312d6aeef08fa9cb30b35e7f750d92e5c7bc8282dea6a4179db2",
+    "assets/authored/goo_title.svg": "38d728d53b961e75a03401701ab6972f80e4bcaaff9c9257abb1dfccbe1ea11e",
+    "assets/authored/goo_title.svg.import": "921d27d29e1c574a2bf85ebe523cce3c049c40120d16f614fd46914828ade877",
+    "demo_outputs/level2_bridge.json": "fe2b6d3f8e9a5853ea32007d25584e52bd06b054f5f660b1f754bd5d615ab4c4",
+    "demo_outputs/level3_wind.json": "45a4fd9eb8f2af6f2c2005c9ceec0233e063df63e8881864ae4f6eb74bca4c2d",
+    "demo_outputs/title_to_level1.json": "48ab9fb302abe0bc8ae030291743ef5678566e80b9dce685c13623582cee550c",
+    "Main.gd": "4d443e51f64ff1253cb15c132bd04dc37fe0005c4250c7c55c8ceacf2d4ee0e3",
+    "Main.gd.uid": "c7c8032c3491c0ad65b642ad413f7713418708c3767ec1137f3da4c521e82a4e",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "6b2a18e095900966767b1a6908c6db452e58a35e8b441a90f3a485305318e4e8"
+  },
+  "traces": [
+    "level2_bridge.json",
+    "level3_wind.json",
+    "title_to_level1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level2_bridge.json",
+      "level3_wind.json",
+      "title_to_level1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

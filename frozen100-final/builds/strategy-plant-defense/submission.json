@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-plant-defense",
+  "files": {
+    "assets/authored/garden_gate.svg": "9405aef8d1bc0b0d455bb86ae6de498e4f7f1a622305cf0ae06d4d7bff8a0f89",
+    "assets/authored/garden_gate.svg.import": "91672c16bf5f647c8345cf84849bc4d237edc7a2cf1ff7517f87da09cf64f865",
+    "assets/authored/gnawer_creature.svg": "1e0b6939f2ab9b8c201a212fef32a0e176822029b804c6175705cf20def4b1e6",
+    "assets/authored/gnawer_creature.svg.import": "53c82a52bb1004b44943af2c4a4ad8a1b074069dd5f08f2dac8983bd912b83c9",
+    "assets/authored/peashooter_plant.svg": "407edf1284d30d575f5e9b9358acdbeef58f99d1ae5d5ab4942fcb109fcb020b",
+    "assets/authored/peashooter_plant.svg.import": "dbf798c5960a98c10e536cf3c3834d7db79f0afe11eef43da981b8e4f68133a2",
+    "assets/authored/sun_token.svg": "4dcee080c27b7555cb76f7ccf6f73c245569ab92718e286315775a08f76dfd8e",
+    "assets/authored/sun_token.svg.import": "e77a9e7d5e737a878b238f7d2b11bec5a33fef042dced868a3ad44fbd0014ce1",
+    "assets/authored/sunflower_hero.svg": "808b23fecc58dff488e877417668dd5efdf7cc1b3ebe7ab5ed751a03f618d9a9",
+    "assets/authored/sunflower_hero.svg.import": "60ad77c18db3c463eb6202f08486a0331ccb14f74c51f5f4f05268a5526683ac",
+    "demo_outputs/level2_combat.json": "11602ea9ca51d41d7ca89396e7df912995df15a59f0877f5febf5053657202c7",
+    "demo_outputs/title_to_play.json": "52874bc076bfe73829b25a8909d578151223c5a1aaac3a58b9d2240aeb3ca206",
+    "demo_outputs/victory_flow.json": "0ae7c07cc6faced037266259e28d0c1a89a27fcaed20680dd53ef8ee09480649",
+    "Main.gd": "ba126c403eb748da797a1a9e526c4eca29f4f3b3930fd9a1f3c5b2278cfd59cc",
+    "Main.gd.uid": "c5cc448de59ac62cebda7339e00c94c92963ffba4abf1763d07a7a65a6099242",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "969ac9ab5292a3a6b50745c4a8ba44699385af2effd2e7f6510ca99bd0fa3cb1"
+  },
+  "traces": [
+    "level2_combat.json",
+    "title_to_play.json",
+    "victory_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level2_combat.json",
+      "title_to_play.json",
+      "victory_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

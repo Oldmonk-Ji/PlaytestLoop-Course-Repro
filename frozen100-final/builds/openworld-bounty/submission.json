@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-bounty",
+  "files": {
+    "assets/authored/bandit.svg": "6d7898222d4dd6c7a1a61b83aaeded0e15b73f4068df21dc2045697eccf56bc2",
+    "assets/authored/bandit.svg.import": "0fc32d065c523ed169067b0ce27fad7c1bfab4e2fd7925301c137271dca5ba0f",
+    "assets/authored/board.svg": "2b1f909d71477dc829bc965560dbfcf18ab433bda9d5b53d74be1f04725a4d34",
+    "assets/authored/board.svg.import": "f400acab6126757d589eac8c7245a0b1732a9c112655ab4a090f251f71506001",
+    "assets/authored/hunter.svg": "d1c978d025483b75a0e7faef8605c77a0f2a7598f09078fb3401022757173964",
+    "assets/authored/hunter.svg.import": "80ee756abbe319f2b48d8957de08dc68628528386cc4a31012714cb74188504c",
+    "assets/authored/region.svg": "68b4b78b278e95236410309af34f649603b1b0204296734b32cedcf077872527",
+    "assets/authored/region.svg.import": "80238233ff4fd36810ea0d2c97bba0020ce220da3ce5e92006f32b27b5d699f6",
+    "assets/authored/title_bg.svg": "219cca2c65510da4e58abcfdd388e43b4477690e459ded422c9838df90c825e1",
+    "assets/authored/title_bg.svg.import": "492fdfed3c8f71424de2c113047fab536346792b3e6700117a6efe433a7ceb14",
+    "demo_outputs/combat_demo.json": "cd931ff4a4c0a7813ed70ef5c8ed4a4978c644aad1f6e59cdff1bcafd42b8c2b",
+    "demo_outputs/title_flow.json": "66c482330da47fa6965f8c0211f1ac6b5f58c301808bc5fbf7b41573449d6662",
+    "demo_outputs/town_shop.json": "7bd52c4384e842cc6be26bb0106e78c2c705edd2ad2a290dbc2299151e797a8a",
+    "Main.gd": "99b4a1d1ec35f3c6e565a8178ea368cd0193c32a4d5101f50e0c7b8e2ac71348",
+    "Main.gd.uid": "b736fccb63a8babf57b2bdc34ac06980b9653eef70fd1f8abeac0d9403cb33fc",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "008dd61a9a62ab8a060874e83d77c57d09b671e4565c5c3feed9e72d066564e4"
+  },
+  "traces": [
+    "combat_demo.json",
+    "title_flow.json",
+    "town_shop.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_demo.json",
+      "title_flow.json",
+      "town_shop.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

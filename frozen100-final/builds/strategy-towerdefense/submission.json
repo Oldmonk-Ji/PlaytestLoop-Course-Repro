@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-towerdefense",
+  "files": {
+    "assets/authored/base_core.svg": "d6b8fc663582dc753a3078d53618625d7ed3e3013337607fe882bd98fc2f5324",
+    "assets/authored/base_core.svg.import": "5f751b98a66c32460a7f62417cefd1344d18ef48fcb44824a4fa66b9aad9952d",
+    "assets/authored/brute_enemy.svg": "ba5975323c7e382aa0cbc8b2e66d1043794f8ecad4ef0ca60e938b9c66f5afd2",
+    "assets/authored/brute_enemy.svg.import": "52663d42842fe74a5f7a86e55e30a9188d9b0c1d91ab1fad2ee89a38d357c035",
+    "assets/authored/commander.svg": "612031caa85161567401ed48bbd9895b91baf51f5c15710dbc26540a1d66435c",
+    "assets/authored/commander.svg.import": "2d4ac587a2c22c0ad413d039cc93668de5322dcab3dde5f08430f0ad71640453",
+    "assets/authored/defender_turret.svg": "db6b07a578d4897fca83008d72922c7f5866458cc529488ef9363f9209cb3879",
+    "assets/authored/defender_turret.svg.import": "3366b28a76d35b9a59a6c5ff4338e5e17d5b557fdedeb0961cbe11dacbd09840",
+    "assets/authored/title_banner.svg": "dd351f3706dbfc5dd5cb36ad9cbd1b462f40ce6c4d99b66a5efa7cd847b5c567",
+    "assets/authored/title_banner.svg.import": "28b4b168329fdecd47235d87eec9a0b3c0229e65d96676def9544441f400be68",
+    "demo_outputs/battle_play.json": "32ec49f799efb7b94027122725faf12b73cddea52f05761889afc74c86d0b406",
+    "demo_outputs/near_victory.json": "caea0f5b88b24c30c472826eac303d1bac13a61979ff0aa1a92530ee9fad557b",
+    "demo_outputs/title_flow.json": "90daa3c34431646cd9fd03515518ddb361fc4b9d1b2c3a04a8336a0a002de348",
+    "Main.gd": "e40f1be63a68547b9b206df3252d1e9a63c4c38b1036ce4e4027e5e6320f7321",
+    "Main.gd.uid": "336bc89ada632adef7b6737ccd218e1c7485e10125b31d6490a8920cf8baa4bd",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b8dc64a49b9f4e7ca1c0675c11b2ed41dfdac2f3737d8a5cb18db0092eab9a11"
+  },
+  "traces": [
+    "battle_play.json",
+    "near_victory.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_play.json",
+      "near_victory.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

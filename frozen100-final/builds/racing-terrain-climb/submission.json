@@ -1,0 +1,33 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "racing-terrain-climb",
+  "files": {
+    "assets/authored/garage_panel.svg": "93d4754e6e1e90b0bbdc4c44c424da8f7ac0d80dcb844df38b00e38a472d716b",
+    "assets/authored/garage_panel.svg.import": "a0b0108a634c4e4e896f686c191ae946e60095ed3040eb84255f678f0355798b",
+    "assets/authored/jeep.svg": "d77185c091682c1774f56c7b3dd763978e837cce3a8aadeb0252cf2b1f8a8745",
+    "assets/authored/jeep.svg.import": "0508f32946155cbb8626defb8cd9db1dc56a3256ade32ac0827cb7567f9acc10",
+    "assets/authored/monstertruck.svg": "14f83225d9f4135e8e5bbb99e142970452b79b3f7e5c62d12bac26d037ebca8d",
+    "assets/authored/monstertruck.svg.import": "88b0c49f9595a6e3f804fad8e9074c369583286a6f58ed2b24afe84094e592cf",
+    "assets/authored/motorcycle.svg": "e07c3d26b167550250055ec5ca1414e97e75bfe3ad672a8baa6648e047d6a46f",
+    "assets/authored/motorcycle.svg.import": "1748ff406097795dfff45b607127ab2f7cea3611bc02705df6026aa7e0c7ca5b",
+    "assets/authored/title_scene.svg": "c9ef294ee7f0c1e476efafad6c0dcfc7392f9b01f1f7c809c5e35752c2def11b",
+    "assets/authored/title_scene.svg.import": "d545f599310a097e4ff648381e07ac7f813fa7bf8bfff21e44af0b8b567939c1",
+    "demo_outputs/explore_1.json": "d55b70a9fb20e15bb7dfeebe973372265cddc10a60f4539bf7b8c5ec2e901ccf",
+    "Main.gd": "fc347d138f021dc76d6474f13e20534958a0ecd1d1ed8d9582cc029e05007b76",
+    "Main.gd.uid": "c600f94a02693a337dab36200d7ead0ca778056360ba1c3279b439e889170cbd",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "d4b520599678e00a3cd7085cecc9e218ad2d559cd3e84cb3c61c9cce28f78e9a"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

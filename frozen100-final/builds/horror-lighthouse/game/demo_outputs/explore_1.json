@@ -1,0 +1,78 @@
+{
+  "events": [
+    {
+      "type": "key_press",
+      "keycode": "ENTER",
+      "frame": 24
+    },
+    {
+      "type": "key_press",
+      "keycode": "SPACE",
+      "frame": 39
+    },
+    {
+      "type": "key_press",
+      "keycode": "UP",
+      "frame": 54
+    },
+    {
+      "type": "key_press",
+      "keycode": "W",
+      "frame": 69
+    },
+    {
+      "type": "key_press",
+      "keycode": "DOWN",
+      "frame": 84
+    },
+    {
+      "type": "key_press",
+      "keycode": "S",
+      "frame": 99
+    },
+    {
+      "type": "key_press",
+      "keycode": "1",
+      "frame": 114
+    },
+    {
+      "type": "key_press",
+      "keycode": "2",
+      "frame": 129
+    },
+    {
+      "type": "key_press",
+      "keycode": "ESCAPE",
+      "frame": 144
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 360,
+      "frame": 159
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 500,
+      "frame": 174
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 320,
+      "y": 360,
+      "frame": 189
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 940,
+      "y": 500,
+      "frame": 204
+    }
+  ],
+  "duration_frames": 239
+}

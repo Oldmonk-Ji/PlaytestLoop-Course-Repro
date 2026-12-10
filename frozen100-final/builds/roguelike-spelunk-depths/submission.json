@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-spelunk-depths",
+  "files": {
+    "assets/authored/cave_entrance.svg": "e51497f6ba3b3a82d5f2e29c9fc8be09d8b6eb5a0a728b053d4a36936495061f",
+    "assets/authored/cave_entrance.svg.import": "eedfab0051fc7bc9dca4a4796199638f6727de0c38b1a9de13f67722532ec5a8",
+    "assets/authored/explorer.svg": "eb91819e089cfcdaf6b36267f4c31ed5a638a2e0aed8dad8c941f5d200b28498",
+    "assets/authored/explorer.svg.import": "66b6508b7c94e106bb48b9a06b1e998545b0985b4b97cb9b5611fede331c79bc",
+    "assets/authored/gem.svg": "d3053efece0e5d3e2bfcf1ee8feac7e67296807498bb720beda7a0bc21d440fb",
+    "assets/authored/gem.svg.import": "4d431b7d9fcbf60895c19add72106c20f31a2c0ea0fbb6e543d8a0dfc29b4ebd",
+    "assets/authored/ghost.svg": "d738c2526c45bed01ac19819fc8b96e54cc3b5363a0c0b28526a79dc36d0b021",
+    "assets/authored/ghost.svg.import": "31a4502a741b14a44cc0375ab8c06c284b69283c28209bded1ea5b0bce487104",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "3f9903515102390eb9b170a516e4d60f3978ef5e71cc58a8a24d6cb7f8f5a95d",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "8d44406acb8cc79029e286169411f551ff644917d775c8618acfe4a6befaa166",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "920fc862e9ac611d66bddfd554b4928c2411d9cffefb2f4fa45ac607d354db9d",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "67e2111b12eb9b3681750b1fcf4624b5b74feeb3e2648441b1d0e984f5ddbeb6",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "0c88999f3573167f56f644df08ec947e1321f31a4b25a852d512f0e22702ff48",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "67fff28215bb2bbda73822a579280400e95a511e7ea31ada70a58184052a9118",
+    "assets/authored/shopkeeper.svg": "a4ffa45373a64500d341ec8b667f5e208e99f4a6e937d75ef379e0e1733d2de6",
+    "assets/authored/shopkeeper.svg.import": "c1edfc8b56840a41836aaf8b7ce51d581e12dab2d79f46bf4d475ee3381baae9",
+    "demo_outputs/combat_flow.json": "48dab9cb2b287969262dc244cdf08c1f17b4826d13f2656ee3a287b0ff03cb76",
+    "demo_outputs/shop_flow.json": "a8d191accc32718a4aaa1124f856b49501f83c5feb1bedd569d98b6c3fdf0e36",
+    "demo_outputs/title_flow.json": "cf866ebd66e242761f9b0cc9068252d05ddfb2558b0b4c95a5f6db8b446f9074",
+    "Main.gd": "b9cbcdc89edfccc4587ca0782ccb135f3b16544a922aa695e44d21d524903cfd",
+    "Main.gd.uid": "4b324a2c10ab99df44a0e4605d20ae0918c1ccc2567423951a5d38ecf3d89542",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "aaf17c97ceeabf03a50c9bb958028847687ee6c41dd2c79995043d94ed6d0ba4",
+    "RenderKit.gd": "292f0561f69b6c15814d4199f2e5bcdfb9aabe1fb91029bf4a303a9b569aa9ce",
+    "RenderKit.gd.uid": "e38bcb90e2bf63472e389e5dd350f5bcd2eb6358c78313628c452abf4e45dd95"
+  },
+  "traces": [
+    "combat_flow.json",
+    "shop_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_flow.json",
+      "shop_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

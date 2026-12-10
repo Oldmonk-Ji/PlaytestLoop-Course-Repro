@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 120 160">
+<defs>
+<linearGradient id="hat" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d4a860"/>
+<stop offset="1" stop-color="#8a6a30"/>
+</linearGradient>
+<linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c8b088"/>
+<stop offset="1" stop-color="#8a7050"/>
+</linearGradient>
+</defs>
+<ellipse cx="60" cy="150" rx="34" ry="8" fill="#000" opacity="0.3"/>
+<rect x="42" y="100" width="14" height="46" fill="#5a4030"/>
+<rect x="64" y="100" width="14" height="46" fill="#5a4030"/>
+<rect x="38" y="140" width="22" height="12" fill="#3a2a1a"/>
+<rect x="60" y="140" width="22" height="12" fill="#3a2a1a"/>
+<path d="M30 60 Q30 100 34 110 L86 110 Q90 100 90 60 Z" fill="url(#coat)"/>
+<rect x="30" y="90" width="60" height="8" fill="#6a5030"/>
+<rect x="56" y="60" width="8" height="50" fill="#6a5030"/>
+<circle cx="60" cy="46" r="22" fill="#e8c8a0"/>
+<ellipse cx="60" cy="30" rx="34" ry="10" fill="url(#hat)"/>
+<path d="M40 30 Q40 8 60 8 Q80 8 80 30 Z" fill="url(#hat)"/>
+<rect x="40" y="26" width="40" height="6" fill="#5a3a1a"/>
+<circle cx="52" cy="46" r="3" fill="#2a1a10"/>
+<circle cx="68" cy="46" r="3" fill="#2a1a10"/>
+<path d="M52 56 Q60 62 68 56" stroke="#8a5a3a" stroke-width="2" fill="none"/>
+<rect x="86" y="70" width="6" height="40" fill="#8a6a30"/>
+<rect x="82" y="66" width="14" height="8" fill="#a08040"/>
+</svg>

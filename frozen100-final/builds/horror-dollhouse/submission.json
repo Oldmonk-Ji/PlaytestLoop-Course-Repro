@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "horror-dollhouse",
+  "files": {
+    "assets/authored/dollhouse.svg": "fa80c458e52c0eea9edfbca97d7b57b384caa475ec247e3220c2d95b3dd4ac3b",
+    "assets/authored/dollhouse.svg.import": "2c7b18b92d7de8c7301f0d228d2ae84274d2b27a46e7962c6c20db1baa8d19eb",
+    "assets/authored/figurine.svg": "241479b5148f61459750d7c8196a1b30f04a67bc93b25cfba4d3e357c13c82ab",
+    "assets/authored/figurine.svg.import": "aa0119550f88575561c90fa6dbb19cdb098d6a789e8581c2935422abb27cef96",
+    "assets/authored/key.svg": "47dd5cf207960853562f56e9a0b927919ef0d90af284a2efd272173d4d7f20ec",
+    "assets/authored/key.svg.import": "d34e0794a657fc740085a6e721a1dbb925a79b14ef935afe2408ad06a5082f49",
+    "assets/authored/panel.svg": "b72cb24f2d23b6f1904921eccf705665f071302680448610ed7e5e7cc6320db9",
+    "assets/authored/panel.svg.import": "e4219b70db414df2f272d0d096331c45e15bb5b08b0dced9dafad9046ab423d7",
+    "assets/authored/realhouse.svg": "8603d5d38484c3030b7835ecd4abc978a929db52c3038effdc3ad23ee5242841",
+    "assets/authored/realhouse.svg.import": "4198b997879331f1a4dec23fd6ade27d1f55a1da50ea7505539fd495fb89956f",
+    "demo_outputs/dollhouse_puzzle.json": "aca6f4eb3dc42eb1e1c5ea9fbcce43aac2a5e8f6d5307454677cd5bfbb6ded9a",
+    "demo_outputs/near_victory.json": "ba3a5c164816be6876cc8ae5c4fbbfd26615b6db7d9888b70f621e3aa7453626",
+    "demo_outputs/title_flow.json": "c2344b28152e25154030280be8c0bb567fb74d5f79513f9a019ab692a6cc3dac",
+    "Main.gd": "24fc5b33686d3d6ca518340e17b45fcf2c09048610ae2c8850ec5eb60f8a34ee",
+    "Main.gd.uid": "9d307a8a97ccf2270a026fbac2624ece56b02c55d877c8da76a0df585fa83bea",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c4e01a8f648bfbced8294d386dcb2161a631488739acdc89ea33c6eb3806c43f"
+  },
+  "traces": [
+    "dollhouse_puzzle.json",
+    "near_victory.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "dollhouse_puzzle.json",
+      "near_victory.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

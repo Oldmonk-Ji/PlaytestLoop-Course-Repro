@@ -1,0 +1,34 @@
+{
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 260,
+      "type": "wait"
+    }
+  ]
+}

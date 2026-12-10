@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="260" viewBox="0 0 160 260">
+<defs>
+<radialGradient id="flame" cx="0.5" cy="0.6" r="0.6">
+<stop offset="0" stop-color="#fff2b0"/>
+<stop offset="0.4" stop-color="#ffb347"/>
+<stop offset="1" stop-color="#c0392b" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wax" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#d9c9a3"/>
+<stop offset="0.5" stop-color="#f2e6c4"/>
+<stop offset="1" stop-color="#b8a67e"/>
+</linearGradient>
+</defs>
+<ellipse cx="80" cy="240" rx="60" ry="14" fill="#0a0705" opacity="0.6"/>
+<rect x="52" y="120" width="56" height="120" rx="8" fill="url(#wax)"/>
+<path d="M52 130 q10 20 0 40 q-6 -20 0 -40z" fill="#e8d9b0"/>
+<ellipse cx="80" cy="120" rx="28" ry="8" fill="#f2e6c4"/>
+<line x1="80" y1="120" x2="80" y2="96" stroke="#2a1c10" stroke-width="4"/>
+<ellipse cx="80" cy="70" rx="34" ry="46" fill="url(#flame)"/>
+<ellipse cx="80" cy="78" rx="12" ry="22" fill="#fff6d0"/>
+</svg>

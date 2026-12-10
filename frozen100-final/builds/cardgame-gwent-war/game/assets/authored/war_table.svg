@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<radialGradient id="glow" cx="0.5" cy="0.4" r="0.7">
+<stop offset="0" stop-color="#3a2a1a"/>
+<stop offset="1" stop-color="#120c08"/>
+</radialGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a3420"/>
+<stop offset="1" stop-color="#2a1c10"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#glow)"/>
+<rect x="0" y="0" width="1280" height="90" fill="url(#wood)"/>
+<rect x="0" y="630" width="1280" height="90" fill="url(#wood)"/>
+<rect x="0" y="86" width="1280" height="6" fill="#8a6a2a"/>
+<rect x="0" y="628" width="1280" height="6" fill="#8a6a2a"/>
+<circle cx="640" cy="360" r="260" fill="none" stroke="#5a4028" stroke-width="4" opacity="0.5"/>
+<circle cx="640" cy="360" r="200" fill="none" stroke="#5a4028" stroke-width="2" opacity="0.4"/>
+<path d="M200 200 L1080 200 M200 520 L1080 520" stroke="#5a4028" stroke-width="3" opacity="0.4"/>
+<path d="M400 120 L400 600 M880 120 L880 600" stroke="#5a4028" stroke-width="3" opacity="0.4"/>
+</svg>

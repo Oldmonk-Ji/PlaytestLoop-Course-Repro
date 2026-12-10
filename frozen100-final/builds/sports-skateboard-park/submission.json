@@ -1,0 +1,31 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "sports-skateboard-park",
+  "files": {
+    "assets/authored/rail.svg": "64b0c7c37abaeac2c16c3c509e42a0eb6906bc91e244e007f73e7f894b3c7d2b",
+    "assets/authored/rail.svg.import": "a592e9a8a8efee615c7272e5663c38c0c9124c1476c3ec9ca44bed6fec9ad924",
+    "assets/authored/ramp.svg": "e0ab51275e97c7dd40f6d74d2ff15ed90f48d9be638dab2f4e23e2e403bc8d3f",
+    "assets/authored/ramp.svg.import": "ffa06bbfa8aaeab6f538774bd4361b6c6115a0428cc872f8a3ee7c3cd6bb5f0c",
+    "assets/authored/skater.svg": "68c7119a5c4e4b7e382dcef0ce88591cda5cfcd02e09a77bd59fee0671ded8f1",
+    "assets/authored/skater.svg.import": "410c555c73964400d1579b4a5dc8309ab38daf63a37288d4dc6016519e07f3ac",
+    "assets/authored/title_badge.svg": "44a8dce4eddcbee1413686b9dd110508e7e105ad64bae2fbe71f673a729744b7",
+    "assets/authored/title_badge.svg.import": "83baca74e15fcfd65ecdd24b0914320f5aa5b9fbdaff0c109325fb160a703718",
+    "demo_outputs/explore_1.json": "067d714d667d61e024721937e7cef0f0f6409ce3691f88bcbe20658ba33c278e",
+    "Main.gd": "c4ff1d347542e77bf966853b3e23f5029ac16f469258b7e4abb24434f16c3bf6",
+    "Main.gd.uid": "98b167d8c3ccb17da17f846e0b946e38b228f31db422ed896c2fddc15e77adae",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "fa76a59578ffa59065c177deabda68d13e5de654a135b65ae98a247ba041d1db"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scenario": "result",
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 280,
+      "type": "wait"
+    }
+  ]
+}

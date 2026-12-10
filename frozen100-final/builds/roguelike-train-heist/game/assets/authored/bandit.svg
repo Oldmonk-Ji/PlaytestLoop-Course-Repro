@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="260" viewBox="0 0 200 260">
+<defs>
+<linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a3a2a"/>
+<stop offset="1" stop-color="#2a1a12"/>
+</linearGradient>
+<linearGradient id="hat" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a2a1a"/>
+<stop offset="1" stop-color="#1a120a"/>
+</linearGradient>
+</defs>
+<ellipse cx="100" cy="250" rx="70" ry="10" fill="#000" opacity="0.35"/>
+<path d="M60 240 L60 140 Q60 100 100 100 Q140 100 140 140 L140 240 Z" fill="url(#coat)" stroke="#1a120a" stroke-width="4"/>
+<path d="M60 140 L40 200 L60 210 L70 160 Z" fill="url(#coat)" stroke="#1a120a" stroke-width="4"/>
+<path d="M140 140 L160 200 L140 210 L130 160 Z" fill="url(#coat)" stroke="#1a120a" stroke-width="4"/>
+<rect x="70" y="150" width="60" height="70" rx="6" fill="#8a2a2a" stroke="#1a120a" stroke-width="3"/>
+<circle cx="100" cy="90" r="34" fill="#e8c8a0" stroke="#1a120a" stroke-width="4"/>
+<path d="M66 90 Q66 60 100 60 Q134 60 134 90 L134 78 Q134 50 100 50 Q66 50 66 78 Z" fill="url(#hat)" stroke="#1a120a" stroke-width="3"/>
+<rect x="50" y="82" width="100" height="12" rx="4" fill="url(#hat)" stroke="#1a120a" stroke-width="3"/>
+<rect x="72" y="82" width="56" height="14" rx="3" fill="#1a120a"/>
+<circle cx="86" cy="92" r="5" fill="#f4c46a"/>
+<circle cx="114" cy="92" r="5" fill="#f4c46a"/>
+<path d="M80 112 Q100 122 120 112" stroke="#1a120a" stroke-width="3" fill="none"/>
+<rect x="88" y="200" width="24" height="40" rx="4" fill="#3a2a1a" stroke="#1a120a" stroke-width="3"/>
+<rect x="60" y="230" width="30" height="14" rx="4" fill="#1a120a"/>
+<rect x="110" y="230" width="30" height="14" rx="4" fill="#1a120a"/>
+</svg>

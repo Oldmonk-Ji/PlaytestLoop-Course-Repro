@@ -1,0 +1,65 @@
+{
+  "scenario": "battle",
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 50,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 80,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 250,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 280,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 310,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 350,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 390,
+      "type": "wait"
+    }
+  ]
+}

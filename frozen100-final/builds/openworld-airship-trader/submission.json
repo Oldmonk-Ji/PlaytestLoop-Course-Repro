@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-airship-trader",
+  "files": {
+    "assets/authored/airship.svg": "69ceda7d95076c0a06076189a49eebfa84ae55c5964d459e3e6e4acd63a4dfc6",
+    "assets/authored/airship.svg.import": "81cbad68aa633f3c593b98b9dbfb1a9c50f67d6b7c9c6f949b9d11f419ab4c0a",
+    "assets/authored/crate.svg": "826301e213b901ff24a7330424be9ac2f02f3652cedb466f98702ced6e5c1870",
+    "assets/authored/crate.svg.import": "fbfa012822808b867e39ffb0b249da1ff1bd97746a249dae47440f64bfbee7c3",
+    "assets/authored/island.svg": "26d93ab3d3aad0b8b24029d8dd56c98ba05b77db4380e878e7087dfc6713ffe0",
+    "assets/authored/island.svg.import": "5759348e53dbe90724464e92d71d7dffa3cab6dc391398070d399495c944462b",
+    "assets/authored/pirate_ship.svg": "4b8b99b2b92df25c03926a71f2c35721ead933e9b3159902a8df00f5c68fbc3b",
+    "assets/authored/pirate_ship.svg.import": "6e9b89394960ba86ec6208915173f83a512b04c357b0f41a1e5455339e7790d9",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "aa8d908c4bbbcc228558f75c1b7693cf151f56962c6d0e2ee97bdf0915323c2c",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "c18f9212cb54741c8ed5bab68886e3ac10295f43196184beb87d7079061c0fb5",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "1b77bdd7cf6ad76308b8d7e45248a0bde502222a1ac497215fc3f0ceb29bbfe0",
+    "assets/authored/sky_backdrop.svg": "9590c688a1b334d2303e9fe871891e78336a60a26043b4c5f7a3c5f7ffd6a4e0",
+    "assets/authored/sky_backdrop.svg.import": "38062cb33545f6a14e4555259c129b18a137fddeab36e9ac7a410a2cef653fc3",
+    "demo_outputs/pirate_combat.json": "27c26b2fd8188698a92362337523871ad161977cd77a685095b729e14b1906c1",
+    "demo_outputs/title_to_trade.json": "c383de9abf77f6c3c241266dc2721477451dcab040759af7aa2f83c04f74e1fa",
+    "demo_outputs/upgrade_flow.json": "97bcf8f2944975047b06e3f083b01417006c7ac496069eedeef299c21c1c0524",
+    "Main.gd": "84ad90e147c081b91b9028e589d0b6c9831e59609e8d41e42f8bab9b7ce676c8",
+    "Main.gd.uid": "b7b1799c4cfeae32ab0d73676167879426a2faffd2ce641e4153d14c39e061f4",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b13166980dbf701d0ae13b8b1d35c2200fbe665332b22b7fe72080b2ffdfb8cb",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "db267a834f096ca26a8e0bf3e6a757c38ded953d1fa6a4a404c407cd436d7ab1"
+  },
+  "traces": [
+    "pirate_combat.json",
+    "title_to_trade.json",
+    "upgrade_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "pirate_combat.json",
+      "title_to_trade.json",
+      "upgrade_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

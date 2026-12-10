@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "simulation-space-station",
+  "files": {
+    "assets/authored/crew_portrait.svg": "8ecc54e248696814f48dd783b58532e314d873abb5fb26ab2924284120305e65",
+    "assets/authored/crew_portrait.svg.import": "f2542b9c4b48e4b8800b6578d8be5c2da6ad6b23f4c4657889ea1795d1f34124",
+    "assets/authored/event_alert.svg": "52f69db1ac114b413b71dad7abc49520cbb5a8c912a77191e9f96da8d914a87c",
+    "assets/authored/event_alert.svg.import": "99b5dd027a16e76e5838063da2fc8a7076b90d4fc30e52b6b738ad260c4abb32",
+    "assets/authored/module_icon.svg": "69d0897c27d1817f4535549e1cdcf28adcc326966bb7c4437134dcd17e86c5af",
+    "assets/authored/module_icon.svg.import": "d3966465dd99895d6a47cd2646380ff0617e3de1ffc8226ec43c9ce3e8d1aec0",
+    "assets/authored/starfield.svg": "204c4425c1e05f8d3f04de80bad696036c36c23d14a8f36684c2e0a101b92b02",
+    "assets/authored/starfield.svg.import": "9d5cd08c66960413e90c4c8571cfbb79447c3fb695932ffde7ee2ba7e2a27071",
+    "assets/authored/station_hull.svg": "dbf8e861dc9de28041b0dcb46495da9364af1c802cd362e4e0949956ecdefe53",
+    "assets/authored/station_hull.svg.import": "3dda4fb6ead0ff03546741e3a9ff4aed285945ce0480c3cf0b66100ebb8c6d3c",
+    "demo_outputs/build_and_rest.json": "51d979db214d913f008c95dbcff76d7c44c83e89a3b309a99631526b17bdbfdb",
+    "demo_outputs/event_choice.json": "48164ad3656129bab9ce6608865129f8f77d64ef40f4cb9de296a0a08e555775",
+    "demo_outputs/title_flow.json": "70e9d65da526e80246f954b9a42ad84adc5f4b15432e59878d619ffd70abeb5b",
+    "Main.gd": "7b1d78563d6b0ed22f0b80be03112757bbb6ece3b1a2f21faa604fe9041d07ff",
+    "Main.gd.uid": "925736dc905a58e0902356554c3462e3b4c25b529599e2351f9d1782553412b7",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "5578c68aab21422d172ced661d7230a70001010f15e080534a9a31ed3aa88813"
+  },
+  "traces": [
+    "build_and_rest.json",
+    "event_choice.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "build_and_rest.json",
+      "event_choice.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

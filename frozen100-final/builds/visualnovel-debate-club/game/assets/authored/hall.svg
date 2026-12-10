@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a1f2e"/><stop offset="1" stop-color="#4a3340"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a3a2a"/><stop offset="1" stop-color="#2e1c14"/>
+</linearGradient>
+<linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f4d58d"/><stop offset="1" stop-color="#c98a3a"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#wall)"/>
+<rect y="480" width="1280" height="240" fill="url(#floor)"/>
+<g stroke="#1a1016" stroke-width="4">
+<line x1="0" y1="480" x2="1280" y2="480"/>
+<line x1="0" y1="560" x2="1280" y2="560"/>
+<line x1="0" y1="640" x2="1280" y2="640"/>
+</g>
+<g>
+<rect x="120" y="90" width="220" height="300" rx="10" fill="url(#win)" stroke="#1a1016" stroke-width="8"/>
+<line x1="230" y1="90" x2="230" y2="390" stroke="#1a1016" stroke-width="8"/>
+<line x1="120" y1="240" x2="340" y2="240" stroke="#1a1016" stroke-width="8"/>
+<rect x="940" y="90" width="220" height="300" rx="10" fill="url(#win)" stroke="#1a1016" stroke-width="8"/>
+<line x1="1050" y1="90" x2="1050" y2="390" stroke="#1a1016" stroke-width="8"/>
+<line x1="940" y1="240" x2="1160" y2="240" stroke="#1a1016" stroke-width="8"/>
+</g>
+<g fill="#3a2a34" stroke="#1a1016" stroke-width="6">
+<rect x="420" y="120" width="440" height="220" rx="12"/>
+</g>
+<g fill="#c9a24a">
+<circle cx="640" cy="200" r="46"/>
+<path d="M600 200 L640 160 L680 200 L640 240 Z" fill="#8a6a2a"/>
+</g>
+<g fill="#6a4a3a" stroke="#1a1016" stroke-width="6">
+<rect x="60" y="520" width="360" height="120" rx="10"/>
+<rect x="860" y="520" width="360" height="120" rx="10"/>
+</g>
+<g fill="#8a6a4a">
+<rect x="80" y="540" width="320" height="20" rx="6"/>
+<rect x="880" y="540" width="320" height="20" rx="6"/>
+</g>
+</svg>

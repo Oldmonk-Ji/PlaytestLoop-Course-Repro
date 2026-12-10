@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="200" viewBox="0 0 260 200">
+<defs>
+<linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e05a4a"/>
+<stop offset="1" stop-color="#b03a2e"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="260" height="200" fill="#f6e2b8"/>
+<rect x="20" y="120" width="220" height="60" fill="#a9743f" stroke="#6e4a24" stroke-width="5"/>
+<rect x="30" y="60" width="200" height="60" fill="#c9a35e" stroke="#6e4a24" stroke-width="5"/>
+<polygon points="20,60 240,60 220,20 40,20" fill="url(#cloth)" stroke="#6e2c1c" stroke-width="5"/>
+<path d="M60 20 L60 60 M100 20 L100 60 M140 20 L140 60 M180 20 L180 60" stroke="#f6e2b8" stroke-width="6"/>
+<circle cx="70" cy="100" r="14" fill="#e05a4a"/>
+<circle cx="110" cy="100" r="14" fill="#f2c14e"/>
+<circle cx="150" cy="100" r="14" fill="#8fbf5a"/>
+<circle cx="190" cy="100" r="14" fill="#7fd0e8"/>
+<rect x="40" y="140" width="180" height="10" fill="#6e4a24"/>
+</svg>

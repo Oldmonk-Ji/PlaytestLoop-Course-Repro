@@ -1,0 +1,46 @@
+{
+  "scenario": "chamber2",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 40,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "frame": 80,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 300
+    },
+    {
+      "frame": 140,
+      "type": "wait"
+    },
+    {
+      "frame": 200,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "frame": 240,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 300
+    },
+    {
+      "frame": 320,
+      "type": "wait"
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

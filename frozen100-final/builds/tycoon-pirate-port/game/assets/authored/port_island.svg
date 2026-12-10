@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a8a9a"/>
+<stop offset="1" stop-color="#0f4a58"/>
+</linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2d79a"/>
+<stop offset="1" stop-color="#c9a35e"/>
+</linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a8a3a"/>
+<stop offset="1" stop-color="#2a5a24"/>
+</linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#water)"/>
+<g stroke="#7fd0d8" stroke-width="3" fill="none" opacity="0.5">
+<path d="M20 60 Q60 50 100 60 T180 60"/>
+<path d="M480 90 Q520 80 560 90 T640 90"/>
+<path d="M40 360 Q80 350 120 360 T200 360"/>
+<path d="M460 380 Q500 370 540 380 T620 380"/>
+</g>
+<path d="M120 210 Q140 120 260 100 Q400 80 500 140 Q580 190 560 280 Q540 360 400 380 Q260 400 180 350 Q110 300 120 210 Z" fill="url(#sand)"/>
+<path d="M170 210 Q190 150 280 135 Q390 120 470 165 Q530 205 515 270 Q500 330 390 345 Q280 360 215 320 Q160 280 170 210 Z" fill="url(#grass)"/>
+<g fill="#3a2418">
+<rect x="300" y="200" width="90" height="70" rx="4"/>
+<path d="M290 200 L345 160 L400 200 Z" fill="#8a3a2a"/>
+<rect x="330" y="230" width="24" height="40" fill="#1a0f0a"/>
+<rect x="360" y="215" width="18" height="18" fill="#f2d79a"/>
+</g>
+<g fill="#3a2418">
+<rect x="200" y="260" width="60" height="50" rx="3"/>
+<path d="M192 260 L230 230 L268 260 Z" fill="#8a3a2a"/>
+</g>
+<g>
+<path d="M470 250 L470 180 L476 180 L476 250 Z" fill="#3a2418"/>
+<path d="M476 185 Q520 200 476 230 Z" fill="#2a7a3a"/>
+<path d="M476 185 Q432 200 476 230 Z" fill="#2a7a3a"/>
+<path d="M476 185 Q500 170 476 200 Z" fill="#3a9a4a"/>
+</g>
+<g>
+<path d="M150 300 L150 240 L156 240 L156 300 Z" fill="#3a2418"/>
+<path d="M156 245 Q200 260 156 285 Z" fill="#2a7a3a"/>
+<path d="M156 245 Q112 260 156 285 Z" fill="#2a7a3a"/>
+</g>
+<g fill="#8a5a2a">
+<rect x="420" y="300" width="40" height="30" rx="3"/>
+<rect x="430" y="290" width="20" height="12" rx="2" fill="#c9a35e"/>
+</g>
+</svg>

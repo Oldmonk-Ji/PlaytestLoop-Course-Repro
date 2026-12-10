@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-echo-climb",
+  "files": {
+    "assets/authored/climber.svg": "097e4a3d10f73675b976dbb465082735f3dfe0a8bf6282f01101797d83fbfb2b",
+    "assets/authored/climber.svg.import": "e45c56211836fb58acf6accb0f93e7eb5bdee45dd4a2657473bbc7e7c60da579",
+    "assets/authored/ghost.svg": "6efae80fd5707cf6df63e1ad83c8df8b839a92223d7615cf677b6a2843736a8b",
+    "assets/authored/ghost.svg.import": "edd2beca45ed215114b064c5389eddf5d1845eb36067b6a7a5439fb9406a388b",
+    "assets/authored/panel.svg": "c4101a47e0c2f59b523d37d43cac07c78bc09904604384191f1962191345f011",
+    "assets/authored/panel.svg.import": "c07615c96006b85f87e665e72a2501f46837ed786167081c66353372b0f910fc",
+    "assets/authored/tower.svg": "55fd7837b94218d0241676bbbde40df650dece80666e0061af7194f54d8d9264",
+    "assets/authored/tower.svg.import": "5cf1aeaf2f02db42098e2e4e0e49e2c11853f034ba405a213e05e4c97ffc5c34",
+    "demo_outputs/ghost_climb.json": "c8a02a0b8d385800f8b3c889cce544b0ff63152950a23c3cce928d485dc028b9",
+    "demo_outputs/solidify_flow.json": "099d182cc6af73d457424955bd6d77d27e184e48714d408d442ac0462d190122",
+    "demo_outputs/title_flow.json": "9a68417c6685523bf98f14668d65acc1419641b48a7987b69175600c51281811",
+    "Main.gd": "b83feca4f9e888e4a39d6935a346bc1a43ef2bf0960aa1314b8acaad98ccc64f",
+    "Main.gd.uid": "4b8b88cf9da76c6658d5b619d7a2941e547af4b8e2bf97b8237680ef54445d54",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "444f29af164f8935c9525d2e0691dada96be341b16fe8a3ee07b28cf9afb32c0"
+  },
+  "traces": [
+    "ghost_climb.json",
+    "solidify_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "ghost_climb.json",
+      "solidify_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

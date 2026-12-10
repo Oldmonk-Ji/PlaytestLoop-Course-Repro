@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<defs>
+<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#7ad0ff" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#7ad0ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<circle cx="120" cy="120" r="110" fill="url(#halo)"/>
+<circle cx="120" cy="120" r="90" fill="#1c2740" stroke="#3a4a68" stroke-width="4"/>
+<circle cx="120" cy="100" r="34" fill="#c9a27a"/>
+<path d="M86 100 Q86 60 120 60 Q154 60 154 100 L154 92 Q154 70 120 70 Q86 70 86 92 Z" fill="#2a1f16"/>
+<path d="M70 190 Q70 140 120 140 Q170 140 170 190 Z" fill="#3a4a68"/>
+<circle cx="108" cy="100" r="4" fill="#0e1626"/>
+<circle cx="132" cy="100" r="4" fill="#0e1626"/>
+<path d="M108 118 Q120 126 132 118" fill="none" stroke="#0e1626" stroke-width="3"/>
+<g stroke="#7ad0ff" stroke-width="3" fill="none" opacity="0.7">
+<path d="M40 60 Q30 50 40 40"/>
+<path d="M200 60 Q210 50 200 40"/>
+</g>
+</svg>

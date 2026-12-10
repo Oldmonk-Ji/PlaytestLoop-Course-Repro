@@ -1,0 +1,12 @@
+{
+  "parent": "aeb0477c04eb427fcb8ac69893d37351042ff3c27a21b129de85bf4274b3e47e",
+  "target": "improve_public_progression",
+  "edits": [
+    {
+      "path": "Main.gd",
+      "first": 473,
+      "last": 475,
+      "new": "\telif state == \"battle\":\n\t\tif battle_done and continue_btn_rect.has_point(pos):\n\t\t\t_resolve_battle()"
+    }
+  ]
+}

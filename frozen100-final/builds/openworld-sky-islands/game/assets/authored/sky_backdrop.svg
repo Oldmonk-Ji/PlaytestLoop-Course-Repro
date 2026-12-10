@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7ec8e3"/>
+<stop offset="0.55" stop-color="#bfe6f2"/>
+<stop offset="1" stop-color="#f6e7c8"/>
+</linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff6d0"/>
+<stop offset="0.6" stop-color="#ffe9a8" stop-opacity="0.7"/>
+<stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="isle" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8fd18a"/>
+<stop offset="0.4" stop-color="#5aa86a"/>
+<stop offset="1" stop-color="#3a6b52"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="980" cy="180" r="220" fill="url(#sun)"/>
+<circle cx="980" cy="180" r="70" fill="#fff3c4"/>
+<g opacity="0.85">
+<ellipse cx="220" cy="140" rx="120" ry="34" fill="#ffffff" opacity="0.8"/>
+<ellipse cx="300" cy="120" rx="90" ry="28" fill="#ffffff" opacity="0.7"/>
+<ellipse cx="1080" cy="360" rx="140" ry="38" fill="#ffffff" opacity="0.6"/>
+<ellipse cx="1000" cy="340" rx="80" ry="24" fill="#ffffff" opacity="0.55"/>
+<ellipse cx="640" cy="90" rx="160" ry="30" fill="#ffffff" opacity="0.5"/>
+</g>
+<g>
+<path d="M120 520 L360 520 L320 600 L200 640 L120 600 Z" fill="url(#isle)"/>
+<path d="M120 520 L360 520 L340 545 L140 545 Z" fill="#a8e0a0"/>
+<path d="M200 640 L320 600 L300 660 L220 680 Z" fill="#2c4f3e"/>
+</g>
+<g>
+<path d="M880 460 L1120 460 L1080 540 L960 580 L880 540 Z" fill="url(#isle)"/>
+<path d="M880 460 L1120 460 L1100 485 L900 485 Z" fill="#a8e0a0"/>
+<path d="M960 580 L1080 540 L1060 600 L980 620 Z" fill="#2c4f3e"/>
+</g>
+<g opacity="0.7">
+<path d="M520 300 L700 300 L670 360 L580 390 L520 360 Z" fill="#7fb8a0"/>
+<path d="M520 300 L700 300 L685 320 L535 320 Z" fill="#b8e0c0"/>
+</g>
+</svg>

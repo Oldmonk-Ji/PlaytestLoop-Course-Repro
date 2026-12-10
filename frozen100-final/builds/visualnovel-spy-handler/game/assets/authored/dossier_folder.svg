@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160">
+<defs>
+<linearGradient id="fold" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d8c8a0"/>
+<stop offset="1" stop-color="#b8a878"/>
+</linearGradient>
+</defs>
+<path d="M10 40 h70 l14 16 h96 v94 h-180 z" fill="url(#fold)" stroke="#8a7a55" stroke-width="3"/>
+<rect x="30" y="70" width="140" height="60" rx="4" fill="#f0e8d0" stroke="#8a7a55" stroke-width="2"/>
+<path d="M44 88 h112 M44 104 h80 M44 120 h96" stroke="#8a7a55" stroke-width="3"/>
+<circle cx="160" cy="50" r="14" fill="#b03a3a"/>
+<path d="M154 50 l4 4 l8 -8" stroke="#f0e8d0" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160">
+<defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a3a22"/>
+<stop offset="1" stop-color="#2b1a0e"/>
+</linearGradient>
+</defs>
+<rect width="200" height="160" fill="#04101a"/>
+<path d="M20 110 L180 110 L160 140 L40 140 Z" fill="url(#hull)"/>
+<rect x="90" y="30" width="8" height="80" fill="#3a2a1a"/>
+<path d="M98 40 L150 90 L98 90 Z" fill="#c9d6e0"/>
+<path d="M90 50 L50 95 L90 95 Z" fill="#a8b8c8"/>
+<circle cx="94" cy="24" r="6" fill="#ffe9a8"/>
+<path d="M94 24 L140 10 L140 38 Z" fill="#ffe9a8" opacity="0.35"/>
+<path d="M10 120 Q50 130 100 120 T190 120" stroke="#1d3a52" stroke-width="4" fill="none"/>
+</svg>

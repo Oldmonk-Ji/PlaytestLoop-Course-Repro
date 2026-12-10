@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260">
+  <defs>
+    <radialGradient id="chamber" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="0.7" stop-color="#c98a4b"/>
+      <stop offset="1" stop-color="#5a3418"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="180" cy="130" rx="170" ry="120" fill="url(#chamber)"/>
+  <ellipse cx="180" cy="130" rx="150" ry="100" fill="#3a2010" opacity="0.35"/>
+  <g transform="translate(180 130)">
+    <ellipse cx="0" cy="0" rx="70" ry="46" fill="#2a1608"/>
+    <ellipse cx="0" cy="-6" rx="60" ry="36" fill="#4a2a12"/>
+    <ellipse cx="-30" cy="-10" rx="14" ry="10" fill="#1a0c04"/>
+    <ellipse cx="30" cy="-10" rx="14" ry="10" fill="#1a0c04"/>
+    <ellipse cx="0" cy="10" rx="40" ry="20" fill="#6a3a18"/>
+    <circle cx="-18" cy="-14" r="4" fill="#ffe9a8"/>
+    <circle cx="18" cy="-14" r="4" fill="#ffe9a8"/>
+    <path d="M-40 -30 Q -60 -50 -50 -70" stroke="#2a1608" stroke-width="4" fill="none"/>
+    <path d="M40 -30 Q 60 -50 50 -70" stroke="#2a1608" stroke-width="4" fill="none"/>
+  </g>
+  <g fill="#ffe9a8" opacity="0.8">
+    <circle cx="60" cy="60" r="4"/>
+    <circle cx="300" cy="70" r="4"/>
+    <circle cx="80" cy="200" r="4"/>
+    <circle cx="290" cy="200" r="4"/>
+  </g>
+</svg>

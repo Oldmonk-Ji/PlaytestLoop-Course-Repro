@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-wildhaven",
+  "files": {
+    "assets/authored/wildhaven_icons.svg": "116adb17a41f6e6cca884204b662897de0eea38c4e0e3031567b345e8efc2673",
+    "assets/authored/wildhaven_icons.svg.import": "22f36cc20364b3fc7bfcb98ccf5aa6c43b8d15bbfd2542c7acc16485c8a06923",
+    "assets/authored/wildhaven_map.svg": "48649f0e58912d920b36111cf046cb708b40286592d326e328490024f442da0d",
+    "assets/authored/wildhaven_map.svg.import": "ac2ba601353a35213df41b4d035fd1c4977b56f6df4c05d3002d5261d271c0f4",
+    "assets/authored/wildhaven_seasons.svg": "952fdc4583789012a7ec39848026f688a774a61be415bc7619d082c3ad31be56",
+    "assets/authored/wildhaven_seasons.svg.import": "4ff63986015e31a403097c01d8401ee70592ca38137c1125ad1534e1e40743f7",
+    "assets/authored/wildhaven_shack.svg": "5f19378fe3cbcb965a1ed9e68496e76e21e9b9d5941ad3d9ab18472f3b344eb7",
+    "assets/authored/wildhaven_shack.svg.import": "699db25b2d92afb73b4eeada333601846cc3808d6f21b517471c6e07a188bb55",
+    "demo_outputs/disruption.json": "9167250048337095cc54ce404b1414fbec1a3bf9971b7eead89a65e8c7f34173",
+    "demo_outputs/season_shift.json": "effc64456b7545dd2f10ecae8957e06b8cf77039b3f332f9cae0388b40ea4d99",
+    "demo_outputs/title_flow.json": "3632d04309edb89218e2547678b724105051cc259675fd2909efc367331d2148",
+    "Main.gd": "6faf82bac50a02cf095e3fba7afecd00666caefa4e97cba899cacd394d7263a9",
+    "Main.gd.uid": "239646e43b395aaea9fb8ebd5bebd58f8cc9e4edbbdcf8b4a4aaa28ab35c5d2c",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "52ffd32ee4db475637993d519e13acef7dc1c9b93895e0c3b736f11157d3f62d"
+  },
+  "traces": [
+    "disruption.json",
+    "season_shift.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "disruption.json",
+      "season_shift.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

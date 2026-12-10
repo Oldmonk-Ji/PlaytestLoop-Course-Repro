@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-necromancer",
+  "files": {
+    "assets/authored/graveyard_title.svg": "b27a5cf48bf4730cddb97aff529845419587e533f7701d787ac9469f15de9966",
+    "assets/authored/graveyard_title.svg.import": "1e7f42d0a9192ce5193a11deaf6a8394c0549e33a609f359a876971135570af5",
+    "assets/authored/necromancer.svg": "36907eb604aba6736d10a58c6fce3484264ee3cff6b6dfcaeed35c1f6a68f320",
+    "assets/authored/necromancer.svg.import": "c6563a1f581fdd73e8915dd437989edc9e6ccea311ab72f59fdc841271eb58d0",
+    "assets/authored/paladin.svg": "03980a45e9dd41af9fab864366ac94745958d897de31e81ee2c823d9b5ec48d0",
+    "assets/authored/paladin.svg.import": "6a01ce5ed00409c594ee0ce2b6844191503870997f3fc15319f8733ec2989c15",
+    "assets/authored/skeleton.svg": "9d582220d9ad67459a4b506ed5876b1979e035e710572a3c3a6725d6fc1a9c8c",
+    "assets/authored/skeleton.svg.import": "c060b465023bbe2a282067c09cc4a3e59162691f5bbb03d7876fc90848dc8cf1",
+    "assets/authored/zombie.svg": "af61d4e86676273b17c7f771f9cfc324a73537ff254ffacbd5b08b900c52379c",
+    "assets/authored/zombie.svg.import": "c0df3604c735ee7ff1b773363df388cfa3a78e043e9a9bfa2c1e455d75f7e300",
+    "demo_outputs/army_management.json": "b25df42e21f899c56865870bb5847a964cfda1f16b334cd43cce2e7859aa50ff",
+    "demo_outputs/battle_demo.json": "1d63bf6a663733fa011fd65a1564a80fcbcc2bfd33af3430967c0e277ab4a416",
+    "demo_outputs/title_flow.json": "c72a597bbe3d7a544dfb1aa24f2cf1e3dceb4beec10c1413d61f616065dffa29",
+    "Main.gd": "e2d10a774049d005dcfd7789c93b419b82a927c12da1d72361922eae632494d0",
+    "Main.gd.uid": "11d37528720f0499c68ab1a9f191de9abc2901439ac83cfaa41646b4f81ef55c",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "45456e88086796804c7791e065a20a6f86e79c1c45c8da0cda67a296931b9e58"
+  },
+  "traces": [
+    "army_management.json",
+    "battle_demo.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "army_management.json",
+      "battle_demo.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

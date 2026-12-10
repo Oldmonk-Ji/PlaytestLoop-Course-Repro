@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+<defs>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a2f2a"/>
+<stop offset="1" stop-color="#2a1815"/>
+</linearGradient>
+</defs>
+<rect x="4" y="4" width="392" height="192" rx="14" fill="url(#wood)" stroke="#8a5a3a" stroke-width="6"/>
+<rect x="16" y="16" width="368" height="168" rx="8" fill="none" stroke="#c98a5a" stroke-width="2" opacity="0.5"/>
+<circle cx="24" cy="24" r="6" fill="#c98a5a"/>
+<circle cx="376" cy="24" r="6" fill="#c98a5a"/>
+<circle cx="24" cy="176" r="6" fill="#c98a5a"/>
+<circle cx="376" cy="176" r="6" fill="#c98a5a"/>
+</svg>

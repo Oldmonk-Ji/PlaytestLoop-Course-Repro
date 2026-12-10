@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a4a58"/>
+<stop offset="1" stop-color="#2a2a34"/>
+</linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f2d27a"/>
+<stop offset="0.5" stop-color="#c9a24a"/>
+<stop offset="1" stop-color="#8a6a24"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#7fe0c0" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#7fe0c0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="0" y="0" width="900" height="900" rx="40" fill="url(#stone)"/>
+<rect x="18" y="18" width="864" height="864" rx="30" fill="none" stroke="url(#gold)" stroke-width="10"/>
+<rect x="40" y="40" width="820" height="820" rx="18" fill="#1c1c24"/>
+<circle cx="450" cy="450" r="430" fill="url(#glow)"/>
+<g fill="url(#gold)">
+<circle cx="60" cy="60" r="14"/><circle cx="840" cy="60" r="14"/>
+<circle cx="60" cy="840" r="14"/><circle cx="840" cy="840" r="14"/>
+<circle cx="450" cy="60" r="10"/><circle cx="450" cy="840" r="10"/>
+<circle cx="60" cy="450" r="10"/><circle cx="840" cy="450" r="10"/>
+</g>
+<g stroke="#c9a24a" stroke-width="4" fill="none" opacity="0.7">
+<path d="M120 120 L180 120 L180 180"/>
+<path d="M780 120 L720 120 L720 180"/>
+<path d="M120 780 L180 780 L180 720"/>
+<path d="M780 780 L720 780 L720 720"/>
+</g>
+</svg>

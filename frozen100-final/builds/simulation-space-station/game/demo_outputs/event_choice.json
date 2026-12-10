@@ -1,0 +1,29 @@
+{
+  "scenario": "event_choice",
+  "duration_frames": 360,
+  "events": [
+    {
+      "frame": 40,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 470
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 560
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 300,
+      "type": "wait"
+    }
+  ]
+}

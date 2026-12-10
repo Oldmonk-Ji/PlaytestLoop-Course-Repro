@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6e6"/>
+      <stop offset="1" stop-color="#e6dcc0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="280" height="180" rx="6" fill="url(#pg)" stroke="#b8a878" stroke-width="3"/>
+  <rect x="26" y="26" width="248" height="26" rx="3" fill="#2b2f3a"/>
+  <text x="150" y="46" font-family="Georgia, serif" font-size="18" fill="#e8c96a" text-anchor="middle" font-weight="bold">BREAKING</text>
+  <rect x="26" y="66" width="160" height="10" rx="3" fill="#3a4150"/>
+  <rect x="26" y="84" width="248" height="6" rx="3" fill="#8a94a6"/>
+  <rect x="26" y="96" width="248" height="6" rx="3" fill="#8a94a6"/>
+  <rect x="26" y="108" width="200" height="6" rx="3" fill="#8a94a6"/>
+  <rect x="26" y="120" width="248" height="6" rx="3" fill="#8a94a6"/>
+  <rect x="26" y="132" width="170" height="6" rx="3" fill="#8a94a6"/>
+  <rect x="26" y="150" width="90" height="24" rx="4" fill="#c9a24a"/>
+  <text x="71" y="167" font-family="Georgia, serif" font-size="14" fill="#1b1f2a" text-anchor="middle" font-weight="bold">SCOOP</text>
+</svg>

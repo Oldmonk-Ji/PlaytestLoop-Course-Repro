@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-wall-dancer",
+  "files": {
+    "assets/authored/cavern_bg.svg": "37deb8670c792dd3cd48d5f36b7fe44b9aa2ee9fe32f8e62a89828fca75e64fc",
+    "assets/authored/cavern_bg.svg.import": "bc6fa27db051b6a3edb611a1602981f1e324770648041bee5f006369a8d4c6f1",
+    "assets/authored/climber.svg": "90b4a0ce13f7352a29251959a93bcfa4f57134d2cc52b693f4c09d0dfc97fe44",
+    "assets/authored/climber.svg.import": "2e5455c8456185090f1cdd32d4c3dbcf065f566350da82fa523b01301dbb649b",
+    "assets/authored/crystal.svg": "38371e0cd5f8a80f09db39b4b53e7aee7116e6e3b87dcf092842957e70f39009",
+    "assets/authored/crystal.svg.import": "1fd9dc2ccbf817353ee5eebca20f23e7cd021383195ace02b161fc56e04b1243",
+    "assets/authored/portal.svg": "94299ec017f8e2fa2001139f4e676b2a7c2a490137b8b8d2ebc0857049862044",
+    "assets/authored/portal.svg.import": "2507eb59da46b899615589a99c346ad9c7ae2503e2162eb06f0be5f2f311cf89",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "d792f4bdfb1958f560d29a227826f111b71f78dfe84b4e04344443d529227a21",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "414cadabc4b6d811b245256ca5979f6afb3e6349fe18c5764581993c8d63ae15",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "6e2b0f58204c8cdc8eee1498dc245e0289049e9f09cdfdbb25e5f1127a2f4753",
+    "assets/authored/spike.svg": "5b19fa0fdb8acea3c97114b954701c867e5f48d6c34378a6d3ffadb6342bd2b7",
+    "assets/authored/spike.svg.import": "bde3c8299fb274ed5523720a3ca33a8876977c88c52068b0e77c74c4dffc8806",
+    "demo_outputs/chapter1_play.json": "88edbef53e4496e3cf8db750e8d1fff03af36f1b7606f7dd95a229e5d3241999",
+    "demo_outputs/chapter2_wind.json": "63ece4375b6650449a8462c9939844e6db8a9d3bc4243e3169b44f18544abf01",
+    "demo_outputs/title_flow.json": "e9b0f95c4d60f5a1caa8e8210da3694643b43b94c39ac05023deec0681ba54ee",
+    "Main.gd": "e64bb7dca65b155dfbbebc475ab34215e5d842dd55d03daa2c03ab3d9649cc7d",
+    "Main.gd.uid": "98f16a4676117be628d46fd573acecbbbe1791b59930478e33b9b7d5e6837bf3",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "30aeba9a13573a394af9ee8045d740aadb68dfc5966ad7bd2b985a0924b48026",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "cd3d295c63460fbbc104e44636faacaa36f89887b6d6b3baaa0c9bf69c9a170c"
+  },
+  "traces": [
+    "chapter1_play.json",
+    "chapter2_wind.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "chapter1_play.json",
+      "chapter2_wind.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

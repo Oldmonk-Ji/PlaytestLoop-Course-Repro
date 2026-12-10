@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e2a"/>
+<stop offset="0.5" stop-color="#2a1a4a"/>
+<stop offset="1" stop-color="#4a2a5a"/>
+</linearGradient>
+<linearGradient id="fground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a1a3a"/>
+<stop offset="1" stop-color="#0a0a1a"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#fsky)"/>
+<circle cx="1050" cy="140" r="50" fill="#a0c8ff" opacity="0.6"/>
+<circle cx="1050" cy="140" r="90" fill="#a0c8ff" opacity="0.15"/>
+<g fill="#1a1a3a">
+<path d="M80 480 L100 260 L140 260 L160 480 Z"/>
+<path d="M220 480 L240 300 L280 300 L300 480 Z"/>
+<path d="M360 480 L380 240 L420 240 L440 480 Z"/>
+<path d="M520 480 L540 280 L580 280 L600 480 Z"/>
+<path d="M660 480 L680 220 L720 220 L740 480 Z"/>
+<path d="M820 480 L840 290 L880 290 L900 480 Z"/>
+<path d="M960 480 L980 250 L1020 250 L1040 480 Z"/>
+<path d="M1110 480 L1130 310 L1170 310 L1190 480 Z"/>
+</g>
+<g fill="#5affc8" opacity="0.6">
+<rect x="100" y="300" width="8" height="8"/>
+<rect x="120" y="340" width="8" height="8"/>
+<rect x="380" y="280" width="8" height="8"/>
+<rect x="400" y="320" width="8" height="8"/>
+<rect x="680" y="260" width="8" height="8"/>
+<rect x="700" y="300" width="8" height="8"/>
+<rect x="980" y="290" width="8" height="8"/>
+</g>
+<path d="M0 480 L1280 480 L1280 720 L0 720 Z" fill="url(#fground)"/>
+<g fill="#2a2a4a">
+<rect x="0" y="520" width="1280" height="6"/>
+<rect x="0" y="580" width="1280" height="6"/>
+</g>
+<g fill="#3a3a5a">
+<rect x="580" y="440" width="120" height="40" rx="4"/>
+<rect x="600" y="400" width="80" height="40" rx="4"/>
+</g>
+<g fill="#5affc8" opacity="0.4">
+<circle cx="640" cy="420" r="6"/>
+</g>
+</svg>

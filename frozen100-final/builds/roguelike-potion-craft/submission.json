@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-potion-craft",
+  "files": {
+    "assets/authored/bottle.svg": "bf06204f0ecafa456ae40b04d3ee85456258ae8062afbf8baaacf472099986a5",
+    "assets/authored/bottle.svg.import": "5efb535b6ff76b69985cb935392b0524477fdfe69976a9727ccf0d4ecc2c6c4d",
+    "assets/authored/cauldron.svg": "363577d714ef775122263ab9c8c94a768e459d53f1e351887825add4dc116119",
+    "assets/authored/cauldron.svg.import": "42228a6b7deef41105852483b1efe699464fbb87db6dc9fec67c00f5bc9432aa",
+    "assets/authored/herb.svg": "058755700333b02696f4eda840d6a3572c39d838950a8eabd9f2a6be087b5d8c",
+    "assets/authored/herb.svg.import": "baa34f7e81a94e6adf28f9a7d6b58b066694b03295aa58f0c93b8b7fae60fe15",
+    "assets/authored/scroll.svg": "b48baadcaa7bfae66f2a163d272f657d91085e44cf5fb77515ae55d82a5ad4fb",
+    "assets/authored/scroll.svg.import": "75bd94c373bb5ef2f9791f16d840a00c158dced781fd9d02b1aac9b28053317c",
+    "demo_outputs/brew_loop.json": "5876d5aa7277383a6af67d83156928fdfe7e9825d87e9900ee2f358aabc3aa55",
+    "demo_outputs/result_flow.json": "02dc65b33ce3a2577b3de06b8a9aa507315674e8304bb039b368ddde519fe9e8",
+    "demo_outputs/title_flow.json": "1413129bd3159c09d243d700a57093a11975738677d2067fc1bea5db0e4e772c",
+    "Main.gd": "b5fa998b3dd82daecf1519b697b280a322b0a764f72433315264bccf0b1c2b2f",
+    "Main.gd.uid": "dd973673489941aeef93129f0b2b96ab5b323c7ddb05da98678ebac7df7451a1",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c5ab17951e05c2f8e34bcf9c2a3034e8de6fe9c7242b8ee9266a2486459135e5"
+  },
+  "traces": [
+    "brew_loop.json",
+    "result_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "brew_loop.json",
+      "result_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

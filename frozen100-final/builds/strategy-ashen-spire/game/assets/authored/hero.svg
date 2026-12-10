@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="260" viewBox="0 0 200 260">
+<defs>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a4a6a"/>
+<stop offset="1" stop-color="#1a2238"/>
+</linearGradient>
+</defs>
+<ellipse cx="100" cy="250" rx="70" ry="12" fill="#000" opacity="0.4"/>
+<path d="M60 250 L70 120 L130 120 L140 250 Z" fill="url(#cloak)"/>
+<path d="M70 120 L100 90 L130 120 Z" fill="#2a3450"/>
+<circle cx="100" cy="80" r="34" fill="#d8b89a"/>
+<path d="M66 80 Q100 40 134 80 L134 60 Q100 20 66 60 Z" fill="#2a2230"/>
+<circle cx="88" cy="82" r="4" fill="#1a1622"/>
+<circle cx="112" cy="82" r="4" fill="#1a1622"/>
+<path d="M88 100 Q100 108 112 100" stroke="#8a5a4a" stroke-width="3" fill="none"/>
+<path d="M140 140 L180 100 L186 108 L146 148 Z" fill="#c8c8d8"/>
+<path d="M180 100 L190 90 L196 96 L186 106 Z" fill="#8a8a9a"/>
+<rect x="60" y="150" width="80" height="10" fill="#5a4a3a"/>
+<circle cx="100" cy="155" r="8" fill="#ffb347"/>
+</svg>

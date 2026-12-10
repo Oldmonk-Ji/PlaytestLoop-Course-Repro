@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-iron-vanguard",
+  "files": {
+    "assets/authored/backdrop.svg": "a8a990d5e31eff1dcd9d4d2e062e9f10b0a50b3f115e66c4532bb14411795afa",
+    "assets/authored/backdrop.svg.import": "5684fb8a977c345a6ab76941a0fa3c79697c7f40cde5eee5de4d29790dbbe74d",
+    "assets/authored/carrier.svg": "898ccf1159ca1be4fcc76cc3d7405a94c69e538bd38169df6637a30873f2df58",
+    "assets/authored/carrier.svg.import": "c2f415b6cfde28841246349a3015dc3c3f69daee560c533012d11624c0fb5e96",
+    "assets/authored/core.svg": "c96f390b9953032d8aae3dbe1443cef4c1ec08b83a82428a436a1ea02c6ef696",
+    "assets/authored/core.svg.import": "5bc71a985b3da55c843514ea856a9032cd6b52d0961858fbcf3f578893f6f5d0",
+    "assets/authored/enemy.svg": "3b19ac44807a72ecbc0ed84db7f250c9e5af3a423823fa4ea37e2045e78fe510",
+    "assets/authored/enemy.svg.import": "c6011f93308c70c4e622178e2980f2edfbda0e2ac74ea82550563b8121f9bdba",
+    "assets/authored/tank.svg": "72468310bbd3bbd2a4debe21613d212ce92826b41707ee8b5c6fb775fec8eef7",
+    "assets/authored/tank.svg.import": "1bc0096276a3d312df29a6dede769b9dfb1b2ec81bd5b5fd3c9b2d96e2adc31f",
+    "demo_outputs/battle_combat.json": "e3b984b3537bb3d613b05f93680c823d0e66dec1e7140356288bee1a3f102b90",
+    "demo_outputs/title_flow.json": "39d73acd9507772b4f8156b5bc2cf72c11fd6faafb5f95fa0d6334f858dd6bde",
+    "demo_outputs/victory_result.json": "11de9b2aa2fe98e5831e7f305f4cd5f81c7c184b13388aeebd9e491d6d72fab4",
+    "Main.gd": "8ad59f479998e166b7b45c4ff69ef64b665ba02042e270639ea0105bebbfaffe",
+    "Main.gd.uid": "8fe35656fb10fb0b0bf699031bfac2e19a8374da9aa188ce7fe15a696d84daa5",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "d6dfe74e578f5db34517585a0abd7ea868abc264adac303a9c6330e717718d3a"
+  },
+  "traces": [
+    "battle_combat.json",
+    "title_flow.json",
+    "victory_result.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_combat.json",
+      "title_flow.json",
+      "victory_result.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

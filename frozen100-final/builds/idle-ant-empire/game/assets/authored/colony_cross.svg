@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc46b"/><stop offset="1" stop-color="#5a8a3e"/></linearGradient>
+<linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a26"/><stop offset="1" stop-color="#3d2412"/></linearGradient>
+<radialGradient id="chamber" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#8a5a2b"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="url(#soil)"/>
+<rect x="0" y="0" width="1280" height="150" fill="url(#sky)"/>
+<path d="M0 150 Q 200 130 400 155 T 800 150 T 1280 160 L1280 200 L0 200 Z" fill="#4a2c14"/>
+<g fill="#6b3f1e" opacity="0.6">
+<circle cx="120" cy="260" r="6"/><circle cx="340" cy="420" r="8"/><circle cx="980" cy="300" r="7"/><circle cx="1120" cy="520" r="9"/><circle cx="220" cy="600" r="6"/><circle cx="760" cy="640" r="7"/>
+</g>
+<g stroke="#5a3418" stroke-width="26" fill="none" stroke-linecap="round">
+<path d="M180 300 Q 320 340 420 420"/>
+<path d="M420 420 Q 560 460 640 380"/>
+<path d="M640 380 Q 760 320 900 360"/>
+<path d="M900 360 Q 1040 420 1120 520"/>
+<path d="M420 420 Q 380 520 300 580"/>
+<path d="M640 380 Q 660 500 720 580"/>
+</g>
+<g>
+<ellipse cx="180" cy="300" rx="90" ry="60" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+<ellipse cx="640" cy="380" rx="110" ry="70" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+<ellipse cx="900" cy="360" rx="80" ry="55" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+<ellipse cx="300" cy="580" rx="85" ry="55" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+<ellipse cx="720" cy="580" rx="80" ry="55" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+<ellipse cx="1120" cy="520" rx="75" ry="50" fill="url(#chamber)" stroke="#3d2412" stroke-width="6"/>
+</g>
+<g fill="#f2d9a8" font-family="sans-serif" font-size="20" text-anchor="middle">
+<text x="180" y="306">NURSERY</text>
+<text x="640" y="386">QUEEN</text>
+<text x="900" y="366">STORAGE</text>
+<text x="300" y="586">BARRACKS</text>
+<text x="720" y="586">DIG SITE</text>
+<text x="1120" y="526">EXIT</text>
+</g>
+<g fill="#2a1608">
+<ellipse cx="640" cy="380" rx="34" ry="22"/>
+<ellipse cx="640" cy="352" rx="20" ry="16"/>
+<circle cx="632" cy="348" r="3" fill="#f2d9a8"/><circle cx="648" cy="348" r="3" fill="#f2d9a8"/>
+<path d="M620 340 L610 320 M660 340 L670 320" stroke="#2a1608" stroke-width="3"/>
+</g>
+<g fill="#2a1608">
+<ellipse cx="150" cy="290" rx="10" ry="6"/><ellipse cx="210" cy="310" rx="10" ry="6"/><ellipse cx="170" cy="320" rx="10" ry="6"/>
+<ellipse cx="600" cy="400" rx="10" ry="6"/><ellipse cx="680" cy="410" rx="10" ry="6"/>
+<ellipse cx="880" cy="350" rx="10" ry="6"/><ellipse cx="920" cy="380" rx="10" ry="6"/>
+<ellipse cx="280" cy="590" rx="10" ry="6"/><ellipse cx="320" cy="600" rx="10" ry="6"/>
+<ellipse cx="700" cy="590" rx="10" ry="6"/><ellipse cx="740" cy="600" rx="10" ry="6"/>
+<ellipse cx="1100" cy="520" rx="10" ry="6"/><ellipse cx="1140" cy="530" rx="10" ry="6"/>
+</g>
+<g fill="#c9a24a">
+<circle cx="880" cy="350" r="5"/><circle cx="920" cy="370" r="5"/><circle cx="900" cy="390" r="5"/>
+</g>
+</svg>

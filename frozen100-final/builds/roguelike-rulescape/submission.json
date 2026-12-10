@@ -1,0 +1,51 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-rulescape",
+  "files": {
+    "assets/authored/anomaly.svg": "13c29da966e8fd4b1efcd9a2f34558fb3c4c6e11a6b5fff683526bcb5f6730d4",
+    "assets/authored/anomaly.svg.import": "7c5c6a0360270fd98878c9e044ce259fcf2ec66f707674fece7e83d7d01e235e",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "b0a38918adc3afc547cabcfa1aa97f96ef4cd4746db763e2f5491332445f7c2c",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "1606eb7010cd4cc6557cadecd2784f414a380843a38a7e01ca77f290619d9589",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "8e4996c0a4d357d9dec471959a20a2cf6819b1c4c95f5a1118fd1d147e211530",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "04eaae76af97163e60dc6595fc6389343cd8750db4d72eadf3fe3a2074d5506b",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "df3a73e6fdc34300c49a2bc204b0fb46d2e4207a63fa4ceebc0f0099576ccf65",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "3d6b150760fb1926cce05fdb0845671a13e533d8ccaae516f567d26e9111c09c",
+    "assets/authored/rule_poster.svg": "22a0411da731cf9094266646df599e4cd694934ec4927377a6496072a02d7bbd",
+    "assets/authored/rule_poster.svg.import": "bda2c0b1573e082f2af058dc03ed262857387e05f3f922d64d31c7ca391a3e79",
+    "assets/authored/survivor_portraits.svg": "197eb30a943fc5b52394b385796bca860d2762d7b00c8b06693f282f1bc022ed",
+    "assets/authored/survivor_portraits.svg.import": "4507bdf9a450133bfa6160f52cbbe21896b636aee4d4e93e402058518dd73dcf",
+    "assets/authored/title_site.svg": "c7d3a2ea04244d40b368f9a93bc4fe46009ef91f9c649e362135249beec9dad7",
+    "assets/authored/title_site.svg.import": "5f366016aa7016262cf7a1df1e87ee7d102bb789eb3fc59f41afd6f33aa58b39",
+    "demo_outputs/escape_run.json": "2acd3c12a2e5f893b3932d3805258579f12525765169a13796f421b3f8c03afd",
+    "demo_outputs/rule_violation.json": "3f8a535c9584ae0310b8b3058230dc2aa886e840efaa2d5784cff27246106df3",
+    "demo_outputs/title_flow.json": "2df4490376533ef8efecc0268154637a880bcadb61efe2c79385de21c7e24b72",
+    "Main.gd": "eef807b5c9cdc0b074028857caae854036f58ddcd01ab99eb912212651257982",
+    "Main.gd.uid": "299378c99263b835f6cb0e308c4832c75251ca59cbb6278bf152aff89bb9bbcf",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "7df589fe30116add24b1538a2dc070e29e214107c016edf15a3cbf5e946a7aa8",
+    "RenderKit.gd": "4c817044d2092be2d4cba1010e8ec2eb730bb6430f4362fe6edda1771863a55e",
+    "RenderKit.gd.uid": "60ba7f2743376a5c3afb3e30b16e00988f9435153994387a1e9d725b52e4d977"
+  },
+  "traces": [
+    "escape_run.json",
+    "rule_violation.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "escape_run.json",
+      "rule_violation.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

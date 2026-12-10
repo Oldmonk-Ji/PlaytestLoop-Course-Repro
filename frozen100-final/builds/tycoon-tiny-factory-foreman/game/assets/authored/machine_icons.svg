@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8a9aa8"/>
+<stop offset="1" stop-color="#5a6a78"/>
+</linearGradient>
+</defs>
+<g transform="translate(20,20)">
+<rect width="160" height="160" rx="12" fill="url(#metal)" stroke="#2e3a44" stroke-width="4"/>
+<rect x="20" y="20" width="120" height="60" rx="6" fill="#2e3a44"/>
+<circle cx="50" cy="50" r="14" fill="#e8a33d"/>
+<circle cx="110" cy="50" r="14" fill="#5ac8a0"/>
+<rect x="20" y="100" width="120" height="40" rx="6" fill="#3a4854"/>
+<rect x="30" y="110" width="100" height="8" rx="3" fill="#7a8a98"/>
+<rect x="30" y="124" width="70" height="8" rx="3" fill="#5a6a78"/>
+</g>
+<g transform="translate(220,20)">
+<rect width="160" height="160" rx="12" fill="url(#metal)" stroke="#2e3a44" stroke-width="4"/>
+<path d="M40 40 L120 40 L120 80 L80 80 L80 120 L40 120 Z" fill="#e85a5a"/>
+<path d="M120 80 L120 120 L80 120 L80 80 Z" fill="#e8a33d"/>
+<circle cx="80" cy="60" r="10" fill="#2e3a44"/>
+<circle cx="80" cy="100" r="10" fill="#2e3a44"/>
+</g>
+</svg>

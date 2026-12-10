@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-time-loop",
+  "files": {
+    "assets/authored/door_gate.svg": "ab1b2c37a5000df9b255f927d1abf7fadc817e38aebb15c8be9674bea0e0278b",
+    "assets/authored/door_gate.svg.import": "85aeac79fcafc1acde045d80597cf928a16c4c2a173265bc981e8c92ce4d6ad9",
+    "assets/authored/exit_crystal.svg": "4cdbedf91e4671b875672985524c481360c484ddc65fa4381cc2885d84a8b608",
+    "assets/authored/exit_crystal.svg.import": "b4519223744148371015f53fa265758277d9b609af63264d802f1690eef19b56",
+    "assets/authored/ghost_player.svg": "d80ae8211425eca87d7498f3804c0e1ce1973c45066fb05af9fc3dbeb9d5c389",
+    "assets/authored/ghost_player.svg.import": "f2ca69a3b284f5941fc1fdd0a952777c715450c329d071856962a1b114f9eb9c",
+    "assets/authored/switch_plate.svg": "ea3427ee9362345ffdb4b0a967b9106bfce533caacfee49aee08a61f4934be4f",
+    "assets/authored/switch_plate.svg.import": "6ec6c7b8ce5c11047948ac5be211719632f40a376965d830156bf0863ef13caf",
+    "assets/authored/title_clock.svg": "c4a7b321bbe10e7fbf3211fda28f25ac9f3209a9a3a38290977b2567e739a9de",
+    "assets/authored/title_clock.svg.import": "e7893c252b80709704a05ab7051719ad9232c8fab8b410129a307d60d53ca20f",
+    "demo_outputs/level1_play.json": "68a951c1e26f5c8430f91d0ad2e8d3b57476e2f4a7ea35f57e6f966e55cab9c1",
+    "demo_outputs/level2_ghost.json": "1dbb15be2c859ce4a1405933597b6460a7022954f01aec701a759084f824737e",
+    "demo_outputs/title_flow.json": "b480725ba0752b25dae31a8bbd6c1a1d7a4ccac6626e194aa653631f52b641d0",
+    "Main.gd": "3f505e71c1dacbefb815718c12355d98c2ea6e470c019aa0b00725dd4eb27ccc",
+    "Main.gd.uid": "7a960b333f8c2e823b6f2d4f2f0866a58ed77eb50d31fb15ced36abcfb43a981",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "d2615916b475e4426ef19994a8c2952817b47dfb80206fcb2bacba1580fcbe7a"
+  },
+  "traces": [
+    "level1_play.json",
+    "level2_ghost.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level1_play.json",
+      "level2_ghost.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

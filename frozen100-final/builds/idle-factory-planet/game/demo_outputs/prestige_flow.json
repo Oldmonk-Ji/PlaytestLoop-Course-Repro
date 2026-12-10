@@ -1,0 +1,43 @@
+{
+  "scenario": "depleted",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 40,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 470
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 470
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 280,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 140,
+      "y": 308
+    },
+    {
+      "frame": 320,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "frame": 460,
+      "type": "wait"
+    }
+  ]
+}

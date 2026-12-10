@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 240 200">
+<defs>
+<linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6a5a4a"/>
+<stop offset="1" stop-color="#3a2a1a"/>
+</linearGradient>
+<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7ac87a"/>
+<stop offset="1" stop-color="#3a8a3a"/>
+</linearGradient>
+</defs>
+<path d="M20 80 Q60 40 120 50 Q180 40 220 80 L200 160 Q160 190 120 180 Q80 190 40 160 Z" fill="url(#rock)" stroke="#2a1a0a" stroke-width="3"/>
+<path d="M20 80 Q60 40 120 50 Q180 40 220 80 Q180 70 120 75 Q60 70 20 80 Z" fill="url(#grass)" stroke="#2a5a2a" stroke-width="2"/>
+<rect x="90" y="30" width="60" height="40" fill="#c8a87a" stroke="#5a3a1a" stroke-width="3"/>
+<path d="M85 30 L120 5 L155 30 Z" fill="#a83a3a" stroke="#5a1a1a" stroke-width="3"/>
+<rect x="110" y="45" width="20" height="25" fill="#5a3a1a"/>
+<circle cx="60" cy="70" r="12" fill="#3a8a3a" stroke="#2a5a2a" stroke-width="2"/>
+<circle cx="180" cy="70" r="10" fill="#3a8a3a" stroke="#2a5a2a" stroke-width="2"/>
+</svg>

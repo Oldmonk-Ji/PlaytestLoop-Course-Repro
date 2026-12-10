@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<radialGradient id="baura" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0.45" stop-color="#ffb03a" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#ffb03a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<circle cx="80" cy="80" r="78" fill="url(#baura)"/>
+<path d="M80 14 L104 40 L136 36 L128 70 L150 92 L120 104 L112 138 L80 122 L48 138 L40 104 L10 92 L32 70 L24 36 L56 40 Z" fill="#2a1030" stroke="#ffb03a" stroke-width="5"/>
+<circle cx="80" cy="76" r="30" fill="#1a0820" stroke="#ffb03a" stroke-width="4"/>
+<circle cx="68" cy="72" r="6" fill="#ff5a3a"/>
+<circle cx="92" cy="72" r="6" fill="#ff5a3a"/>
+<path d="M64 92 Q80 104 96 92" fill="none" stroke="#ffb03a" stroke-width="4"/>
+<path d="M80 46 L80 60" stroke="#ffb03a" stroke-width="4"/>
+</svg>

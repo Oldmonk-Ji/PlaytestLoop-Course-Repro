@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#b5482f"/>
+<stop offset="1" stop-color="#7a2a1a"/>
+</linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f0e0c0"/>
+<stop offset="1" stop-color="#c9b48a"/>
+</linearGradient>
+</defs>
+<ellipse cx="80" cy="148" rx="70" ry="10" fill="#00000033"/>
+<rect x="30" y="80" width="100" height="60" fill="url(#wall)" stroke="#3a2410" stroke-width="4"/>
+<path d="M20 80 L80 30 L140 80 Z" fill="url(#roof)" stroke="#3a2410" stroke-width="4"/>
+<rect x="68" y="105" width="24" height="35" fill="#5a3a1a" stroke="#3a2410" stroke-width="3"/>
+<rect x="40" y="95" width="16" height="16" fill="#8ec5e0" stroke="#3a2410" stroke-width="3"/>
+<rect x="104" y="95" width="16" height="16" fill="#8ec5e0" stroke="#3a2410" stroke-width="3"/>
+<rect x="72" y="45" width="16" height="20" fill="#3a2410"/>
+<circle cx="80" cy="55" r="4" fill="#f2c14e"/>
+</svg>

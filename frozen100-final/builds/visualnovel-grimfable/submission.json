@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-grimfable",
+  "files": {
+    "assets/authored/cottage.svg": "c1ffa96fc44e7fbd22d5b224e4717b5a2699af01f9f2dd3dc094a860ce514932",
+    "assets/authored/cottage.svg.import": "d40e79488d081a56442ac465bf9ea0c553bdbe54d2f5f90ae6cb929f579f1ef2",
+    "assets/authored/forest.svg": "4d48efb873666d2d4d02fbb45a1843e7ea43708c56085af78e6f7edd3911882a",
+    "assets/authored/forest.svg.import": "c1b1d011e3bcbedfb56569548088965542fdc86c686214ed6dd7e5893819e412",
+    "assets/authored/knife.svg": "9854b2d477f109c67a36e7659c403850ff3333cff2eae73b6f3ebe8d6e7414ca",
+    "assets/authored/knife.svg.import": "9723dc5addfe9b1178f63a25e54183f89b6090ed566c0a3619409f6ed1a69f1e",
+    "assets/authored/rose.svg": "aa539400809870eaa4aba13cde29048511a14a9b74a084d48e40a5427add1e73",
+    "assets/authored/rose.svg.import": "e251bc7784e753be40d7df583baa0b84082fc4355b261a3a8ba8eacf90bb3da1",
+    "demo_outputs/ending_truth.json": "c700b7f1b39543991daca664783b667a92492245313a87b0f7dceee91a68c050",
+    "demo_outputs/examine_flow.json": "a1d1ad34c1c74d8f9d8c938055a9d0cdd99cd6e1d395e467489d45ee539655ea",
+    "demo_outputs/title_flow.json": "9b63a5b8d3771933df067bc96fe28ceb51f62127433004b83bbd224e63728bdd",
+    "Main.gd": "34863f7ec7c0e2592d6a72885e2c13ee1052079a5267545710b8e11ea9109986",
+    "Main.gd.uid": "6e349c1739763efb77ba609623e36e68fc72f7ed0183fe3db056bf53d32288d5",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "18db41aa9b81ba44e2d8d4d71ffc7a2b503649ee502cce7c8f9b8384b24756c2"
+  },
+  "traces": [
+    "ending_truth.json",
+    "examine_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "ending_truth.json",
+      "examine_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

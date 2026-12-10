@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="140" viewBox="0 0 110 140">
+  <defs>
+    <linearGradient id="ghost" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b090ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#4a2a8a" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <path d="M 55 10 Q 20 30 20 80 Q 20 120 30 130 Q 40 118 50 130 Q 55 118 60 130 Q 70 118 80 130 Q 90 118 90 80 Q 90 30 55 10 Z" fill="url(#ghost)"/>
+  <ellipse cx="42" cy="55" rx="7" ry="10" fill="#1a0a3a"/>
+  <ellipse cx="68" cy="55" rx="7" ry="10" fill="#1a0a3a"/>
+  <circle cx="42" cy="55" r="3" fill="#e0d0ff"/>
+  <circle cx="68" cy="55" r="3" fill="#e0d0ff"/>
+  <path d="M 44 78 Q 55 88 66 78" stroke="#1a0a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

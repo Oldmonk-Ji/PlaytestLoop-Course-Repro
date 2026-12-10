@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-portal-lab",
+  "files": {
+    "assets/authored/cube_prop.svg": "6ca481f6f1811a8421948690d94eeb8fdc5850b13be54c967a7b8dc1722dd4a4",
+    "assets/authored/cube_prop.svg.import": "b143e088a4d1158ba426922622e7aeaa36eea087c3f6757536d7896cdb89f492",
+    "assets/authored/exit_door.svg": "13822f5ec489813785bd18f3bee672ec279aeaf3885068648d06d0f461aacb37",
+    "assets/authored/exit_door.svg.import": "a8eca7da2b597a91cffa63b693593afb3aa947468580b57b23f71cf64f321094",
+    "assets/authored/lab_backdrop.svg": "704b211eda4ab2e18db11bf30da4e3adfa5c98b81138910aa743d9d5fc4b154e",
+    "assets/authored/lab_backdrop.svg.import": "d7146c7800921bdd72c9c5a5fc7da287110ecf432759612655b83cc165bb4dd4",
+    "assets/authored/laser_emitter.svg": "a6e51cf07b2b12827df33fce87b56cd2ad7af32fa737893f1c3c80230cde56eb",
+    "assets/authored/laser_emitter.svg.import": "c863c61bd94966d3d31100c19202ee443af4e604fe2d69bdf228ebe6101846ea",
+    "assets/authored/portal_ring.svg": "41695e3a620fa1dd00a4d209a50f5ca01a4cc0098f3b8d898d99859d722757ab",
+    "assets/authored/portal_ring.svg.import": "ea597c86c07a86714177e039d1e607691bb8d91ad0eec9a68182e59f2920e376",
+    "demo_outputs/chamber2_laser.json": "1cd17313e8aa824efa970fb3587f956cbf9b3e665d0849c045b41f62f7014332",
+    "demo_outputs/chamber3_momentum.json": "99a9a81649936693753a7d8e89dabc638406b805c62a155416fb2a499a55b826",
+    "demo_outputs/title_to_chamber1.json": "f1dcbf8744ea724903cef3bbf69f46b4c5957df4df9c1c28405d398106346721",
+    "Main.gd": "59e693c529e555e4ce9e0a9b168561447e8d6ec0f957b98a9e8f87fb39a5ad99",
+    "Main.gd.uid": "e700eacf132401a3c5c60212bfe442a7271abca5825644135fae621d10ab40b0",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "1e44d1f9b278c0fa0284e5f3fe9ccec5166f0fe756d168bdc86b0da3d7f77a89"
+  },
+  "traces": [
+    "chamber2_laser.json",
+    "chamber3_momentum.json",
+    "title_to_chamber1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "chamber2_laser.json",
+      "chamber3_momentum.json",
+      "title_to_chamber1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

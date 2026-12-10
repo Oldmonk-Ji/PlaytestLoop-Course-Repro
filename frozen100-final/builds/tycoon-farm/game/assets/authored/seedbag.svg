@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8c98a"/>
+<stop offset="1" stop-color="#c9a35e"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="160" height="160" fill="#f6e2b8"/>
+<path d="M40 60 Q40 30 80 30 Q120 30 120 60 L128 130 Q128 148 80 148 Q32 148 32 130 Z" fill="url(#bag)" stroke="#8a6a3a" stroke-width="5"/>
+<path d="M52 60 Q80 44 108 60" fill="none" stroke="#8a6a3a" stroke-width="5"/>
+<path d="M56 96 Q80 84 104 96" fill="none" stroke="#6fa544" stroke-width="6"/>
+<circle cx="80" cy="112" r="10" fill="#6fa544"/>
+<circle cx="66" cy="120" r="6" fill="#8fbf5a"/>
+<circle cx="94" cy="120" r="6" fill="#8fbf5a"/>
+<path d="M80 30 L80 18" stroke="#8a6a3a" stroke-width="5"/>
+<circle cx="80" cy="14" r="6" fill="#e05a4a"/>
+</svg>

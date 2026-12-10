@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b1220"/>
+<stop offset="0.6" stop-color="#1a2438"/>
+<stop offset="1" stop-color="#2a3348"/>
+</linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffd27a" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffcf6b" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ffcf6b" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="640" height="360" fill="url(#sky)"/>
+<circle cx="520" cy="70" r="34" fill="#e8eef7" opacity="0.85"/>
+<circle cx="508" cy="62" r="30" fill="#1a2438"/>
+<g fill="#0e1626">
+<path d="M0 250 L60 210 L120 240 L180 200 L250 235 L320 205 L400 240 L470 210 L540 245 L640 215 L640 360 L0 360 Z"/>
+</g>
+<g fill="#131d30">
+<path d="M0 290 L80 260 L160 285 L240 255 L330 288 L420 258 L520 290 L640 265 L640 360 L0 360 Z"/>
+</g>
+<rect x="250" y="150" width="140" height="150" fill="#1c2740" stroke="#3a4a68" stroke-width="3"/>
+<rect x="270" y="170" width="40" height="40" fill="#ffcf6b" opacity="0.85"/>
+<rect x="330" y="170" width="40" height="40" fill="#ffcf6b" opacity="0.5"/>
+<rect x="270" y="230" width="100" height="70" fill="#0e1626" stroke="#3a4a68" stroke-width="2"/>
+<rect x="300" y="250" width="40" height="50" fill="#2a3348"/>
+<path d="M320 150 L320 90 L360 90 L360 150" fill="none" stroke="#3a4a68" stroke-width="4"/>
+<circle cx="360" cy="90" r="6" fill="#ff5a5a"/>
+<path d="M360 90 L520 40 L520 140 Z" fill="url(#beam)"/>
+<circle cx="360" cy="90" r="40" fill="url(#glow)"/>
+<g stroke="#3a4a68" stroke-width="2" fill="none">
+<path d="M0 320 L640 320"/>
+<path d="M40 320 L40 340 M120 320 L120 340 M200 320 L200 340 M440 320 L440 340 M520 320 L520 340 M600 320 L600 340"/>
+</g>
+</svg>

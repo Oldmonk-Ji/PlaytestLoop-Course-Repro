@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="meat" cx="40%" cy="35%" r="70%">
+<stop offset="0%" stop-color="#ff8a8a"/>
+<stop offset="55%" stop-color="#e23b4a"/>
+<stop offset="100%" stop-color="#8a1622"/>
+</radialGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect x="14" y="14" width="100" height="100" rx="22" fill="url(#meat)" stroke="#4a0a12" stroke-width="6"/>
+<rect x="24" y="22" width="80" height="34" rx="14" fill="url(#shine)"/>
+<circle cx="46" cy="62" r="9" fill="#2a0508"/>
+<circle cx="82" cy="62" r="9" fill="#2a0508"/>
+<circle cx="48" cy="59" r="3" fill="#ffffff"/>
+<circle cx="84" cy="59" r="3" fill="#ffffff"/>
+<path d="M44 88 Q64 100 84 88" stroke="#2a0508" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="30" cy="80" r="4" fill="#ffb3b3" opacity="0.7"/>
+<circle cx="98" cy="80" r="4" fill="#ffb3b3" opacity="0.7"/>
+</svg>

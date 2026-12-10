@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120">
+<g>
+<circle cx="60" cy="60" r="34" fill="#f6d9a8" stroke="#c98a7a" stroke-width="4"/>
+<g stroke="#f6d9a8" stroke-width="6" stroke-linecap="round">
+<line x1="60" y1="8" x2="60" y2="20"/>
+<line x1="60" y1="100" x2="60" y2="112"/>
+<line x1="8" y1="60" x2="20" y2="60"/>
+<line x1="100" y1="60" x2="112" y2="60"/>
+</g>
+</g>
+<g>
+<ellipse cx="180" cy="70" rx="46" ry="26" fill="#a8b8c8" stroke="#5a6a7a" stroke-width="4"/>
+<ellipse cx="160" cy="56" rx="26" ry="20" fill="#c8d8e8" stroke="#5a6a7a" stroke-width="4"/>
+<ellipse cx="200" cy="56" rx="24" ry="18" fill="#c8d8e8" stroke="#5a6a7a" stroke-width="4"/>
+<g stroke="#5a8aa8" stroke-width="5" stroke-linecap="round">
+<line x1="160" y1="100" x2="152" y2="112"/>
+<line x1="180" y1="100" x2="172" y2="112"/>
+<line x1="200" y1="100" x2="192" y2="112"/>
+</g>
+</g>
+<g>
+<path d="M300 40 L280 70 H296 L284 100 L316 62 H300 L312 40 Z" fill="#f2b98a" stroke="#8a5a3a" stroke-width="4" stroke-linejoin="round"/>
+</g>
+</svg>

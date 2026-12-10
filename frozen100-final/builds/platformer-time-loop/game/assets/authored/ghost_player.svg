@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200">
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#9fe8ff"/>
+<stop offset="100%" stop-color="#3a7fb8"/>
+</linearGradient>
+<linearGradient id="ghost" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#d8f6ff" stop-opacity="0.85"/>
+<stop offset="100%" stop-color="#6fb6e0" stop-opacity="0.25"/>
+</linearGradient>
+</defs>
+<g opacity="0.55">
+<path d="M40 60 Q40 20 80 20 Q120 20 120 60 L120 150 Q110 140 100 150 Q90 160 80 150 Q70 140 60 150 Q50 160 40 150 Z" fill="url(#ghost)"/>
+<circle cx="66" cy="70" r="7" fill="#0d1526"/>
+<circle cx="94" cy="70" r="7" fill="#0d1526"/>
+</g>
+<path d="M40 60 Q40 20 80 20 Q120 20 120 60 L120 150 Q110 140 100 150 Q90 160 80 150 Q70 140 60 150 Q50 160 40 150 Z" fill="url(#body)" stroke="#e8fbff" stroke-width="4"/>
+<circle cx="66" cy="70" r="8" fill="#0d1526"/>
+<circle cx="94" cy="70" r="8" fill="#0d1526"/>
+<circle cx="68" cy="68" r="3" fill="#ffffff"/>
+<circle cx="96" cy="68" r="3" fill="#ffffff"/>
+<rect x="60" y="100" width="40" height="8" rx="4" fill="#0d1526" opacity="0.6"/>
+</svg>

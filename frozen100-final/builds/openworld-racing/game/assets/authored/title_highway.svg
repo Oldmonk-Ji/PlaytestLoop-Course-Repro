@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2b1b4d"/>
+<stop offset="0.45" stop-color="#8a3b6b"/>
+<stop offset="0.75" stop-color="#e8734a"/>
+<stop offset="1" stop-color="#ffc46b"/>
+</linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a3550"/>
+<stop offset="1" stop-color="#1c1a2b"/>
+</linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff3c4"/>
+<stop offset="0.6" stop-color="#ffd166"/>
+<stop offset="1" stop-color="#ff9e4a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="880" cy="300" r="220" fill="url(#sun)"/>
+<circle cx="880" cy="300" r="90" fill="#ffe9a8"/>
+<g fill="#2b1b4d" opacity="0.85">
+<path d="M0 430 L180 300 L320 400 L470 280 L640 420 L780 330 L960 430 L1120 320 L1280 420 L1280 720 L0 720 Z"/>
+</g>
+<g fill="#1a1230">
+<path d="M0 500 L200 400 L360 480 L540 380 L720 500 L900 410 L1080 500 L1280 420 L1280 720 L0 720 Z"/>
+</g>
+<path d="M420 720 L560 470 L720 470 L860 720 Z" fill="url(#road)"/>
+<g stroke="#ffd166" stroke-width="10" stroke-dasharray="40 34" opacity="0.9">
+<path d="M640 720 L640 470" fill="none"/>
+</g>
+<g stroke="#ff6b6b" stroke-width="8" opacity="0.8">
+<path d="M470 720 L580 470" fill="none"/>
+<path d="M810 720 L700 470" fill="none"/>
+</g>
+<g fill="#ff5d8f">
+<rect x="120" y="560" width="120" height="14" rx="7"/>
+<rect x="60" y="600" width="180" height="14" rx="7"/>
+<rect x="1000" y="560" width="160" height="14" rx="7"/>
+<rect x="1060" y="610" width="120" height="14" rx="7"/>
+</g>
+<g transform="translate(640 560)">
+<path d="M-90 40 L-70 -10 L-30 -30 L30 -30 L70 -10 L90 40 Z" fill="#ff5d8f"/>
+<path d="M-40 -20 L-20 -50 L20 -50 L40 -20 Z" fill="#ffe9a8"/>
+<circle cx="-55" cy="42" r="18" fill="#1c1a2b"/>
+<circle cx="55" cy="42" r="18" fill="#1c1a2b"/>
+<circle cx="-55" cy="42" r="8" fill="#8a8aa8"/>
+<circle cx="55" cy="42" r="8" fill="#8a8aa8"/>
+</g>
+</svg>

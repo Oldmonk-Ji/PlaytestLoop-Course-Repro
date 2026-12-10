@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e12"/>
+<stop offset="0.5" stop-color="#141c22"/>
+<stop offset="1" stop-color="#1e2a30"/>
+</linearGradient>
+<linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a3a40" stop-opacity="0"/>
+<stop offset="1" stop-color="#3a4a50" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<rect y="360" width="1280" height="360" fill="url(#haze)"/>
+<g opacity="0.25">
+<rect x="60" y="120" width="40" height="300" fill="#2a3a40"/>
+<rect x="140" y="80" width="30" height="340" fill="#243238"/>
+<rect x="220" y="160" width="50" height="260" fill="#2a3a40"/>
+<rect x="980" y="100" width="45" height="320" fill="#243238"/>
+<rect x="1060" y="140" width="35" height="280" fill="#2a3a40"/>
+<rect x="1140" y="90" width="50" height="330" fill="#243238"/>
+</g>
+<g opacity="0.15">
+<circle cx="200" cy="200" r="60" fill="#c8d84a"/>
+<circle cx="1080" cy="180" r="50" fill="#c8d84a"/>
+</g>
+<rect y="640" width="1280" height="80" fill="#0a0e12"/>
+<rect y="636" width="1280" height="6" fill="#c8d84a" opacity="0.4"/>
+</svg>

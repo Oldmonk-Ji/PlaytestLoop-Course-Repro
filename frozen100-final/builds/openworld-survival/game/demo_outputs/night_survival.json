@@ -1,0 +1,57 @@
+{
+  "scenario": "night",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_down",
+      "keycode": "D"
+    },
+    {
+      "frame": 90,
+      "type": "key_up",
+      "keycode": "D"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "C"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 300,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 360
+    },
+    {
+      "frame": 360,
+      "type": "key_down",
+      "keycode": "A"
+    },
+    {
+      "frame": 420,
+      "type": "key_up",
+      "keycode": "A"
+    },
+    {
+      "frame": 480,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 540,
+      "type": "wait"
+    }
+  ]
+}

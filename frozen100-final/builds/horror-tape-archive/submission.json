@@ -1,0 +1,49 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "horror-tape-archive",
+  "files": {
+    "assets/authored/archive_room.svg": "688e241660fae45950885d4070539d44fbd47de4a3afd1d6698ead55c36e62f6",
+    "assets/authored/archive_room.svg.import": "8a741d33821bc8b3a83c9c82e5ccb76ac3fa056faa8c8c15b383c88342186000",
+    "assets/authored/clipboard.svg": "173c1faa3609c8e1a8d35cb7492551c84d7a8f3d2e6e22417dfa47baf4bb8869",
+    "assets/authored/clipboard.svg.import": "347b68b9c50fc098537ebc03bae40684c8e7ebc4bf25126b6c33273d3d0233b5",
+    "assets/authored/crt_monitor.svg": "fa5251ee32a09543539550fef551a13ef4997f4fda2a5453f8612aa5d5ea96e2",
+    "assets/authored/crt_monitor.svg.import": "0f9711fc0537dfc35ba7dff96a7040f80b83fb8c3323d6d30a1b54146ce2aa13",
+    "assets/authored/desk_lamp.svg": "7b1528256fb02a68aeda752c0ccbb87ff69929a6a79ec2a0be1f91888d8d9d01",
+    "assets/authored/desk_lamp.svg.import": "8cbadb3fd64a5f9b95f26d4dd2dbf7e8fe35f7d0f4dd4b177635bafe4a27df4b",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "63243dba9f103b1c52be2273d3b35faaa0b77fc63dab7500426782b8de875271",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "12c646ce0beebbb240ca75e946bd5411ff2d4d74ed46d10e8e0d6519e3366042",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "365773f9fd2b477a1545004c197d343716fe120d27941f4a39d3ed53b1716f9d",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "49d489957bc7bdbfa33a1e791dcf0e31e9272c6d4e1fcfe41c9792d77098d734",
+    "assets/authored/tape_shelf.svg": "23fccc4ae8c996185418fabed6267321ef7a5e3ac636ae15d0df49ddc7ea0207",
+    "assets/authored/tape_shelf.svg.import": "e5a561fb6d7dd75ef8c542dbd35655fa4be0ef2b8759c7816393a60a284cbf1f",
+    "demo_outputs/low_sanity.json": "291e3c9002f200b5ac437d177e394bcc6d6b2e6970d3f7ee4ad14f4fd3a34029",
+    "demo_outputs/review_mark.json": "170585c9f38e81490c89cb28432a0f82088d54e607dd486a923a3c57a701f073",
+    "demo_outputs/title_flow.json": "0134aba2f29df82cc4dd1e096f81496d30359129e650a3791cd05a048f1ea160",
+    "Main.gd": "b003fb44764da31a007442f7ba81b9f8640ae01181369640e9fb9bac4a1476cc",
+    "Main.gd.uid": "fe16d188bb57456e3796d8daae1f49096215d1ad6daabdbf5621fab93555efab",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "de10741ec566d505f6fcfe8c28176233d3eb54ff7f7e2925a4e4533d6f8f386c",
+    "RenderKit.gd": "d80ea19bb18b14e806afec4ef9f0e01448ead7af94bbfd9e211c0d19c7661342",
+    "RenderKit.gd.uid": "cffe5da13ba53971186f8455efb519f115bcbd9f8e6e654c93158af93d38b463"
+  },
+  "traces": [
+    "low_sanity.json",
+    "review_mark.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "low_sanity.json",
+      "review_mark.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

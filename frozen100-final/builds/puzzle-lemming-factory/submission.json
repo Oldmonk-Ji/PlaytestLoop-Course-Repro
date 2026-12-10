@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-lemming-factory",
+  "files": {
+    "assets/authored/exit.svg": "e6faa94c1c10173acbde16ff425cfbbfe7a3851f0398784e375c0ed1457c70bb",
+    "assets/authored/exit.svg.import": "3a3eb71f9a9b247657d695fa120312d9a2874ff8158ec9f72ad6eeba6e8d8b6c",
+    "assets/authored/hatch.svg": "b92bf2b9ff3584e8ccedb18a067562afde848c85da36542569b0f9121113eaa8",
+    "assets/authored/hatch.svg.import": "d9fccfd056b459864c46caa008593f7e67cb62bcb47c72f46b07417bb9aec32e",
+    "assets/authored/lava.svg": "687a198dea05a2376295ca9e22d743ce3d83f269bd8c628b2a928b5b46aab717",
+    "assets/authored/lava.svg.import": "00e52a023cbc878a690bed3eff9dbc4d4c5b59482de3df6049ff867a42b1650a",
+    "assets/authored/saw.svg": "21026a6d5665e15d8f605acd29268616f1b5bee06127a3cded39d7a1d4103f31",
+    "assets/authored/saw.svg.import": "285c80a18aeea83260a4d846eb3ddb7cef5474a7dab777a4d556499b27153ace",
+    "assets/authored/worker.svg": "74058d3615d3c41b56c1786f0a35b729d2b717234f78a7488f640e71e2d6c8d1",
+    "assets/authored/worker.svg.import": "e751263a42622dda5a0c3cb87c55265e41a6b23b27c87aaa4a0756394ad69e38",
+    "demo_outputs/level1_dig.json": "907cce5da08818def72460614f918cdc5261467be173466bd2f2a4aaf2ce5be2",
+    "demo_outputs/level2_build.json": "44701afa61abbffb8e27f96cf984c25419cbff246532a2f838c2c1f182b773fd",
+    "demo_outputs/title_flow.json": "860fa0cc5122a1509c7ee3555c1b19be379b9e7570e72a4f3f737eeb97a17c43",
+    "Main.gd": "f82b8bdaf475c783710e71f485073251455ba3512f402027893c44ccd4405b05",
+    "Main.gd.uid": "8c0b9a74005799d8d5c1fe4393d7f9929cd58f0250f740d2e0b8a39315a10315",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "3a720e409f1e8d16ca60e2650f2a2c5c86e37cd28bd7076a9ba812437c12aca7"
+  },
+  "traces": [
+    "level1_dig.json",
+    "level2_build.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level1_dig.json",
+      "level2_build.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

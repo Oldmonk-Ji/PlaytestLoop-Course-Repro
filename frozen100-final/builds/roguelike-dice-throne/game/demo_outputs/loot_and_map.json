@@ -1,0 +1,79 @@
+{
+  "scenario": "loot",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "wait"
+    },
+    {
+      "frame": 50,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 90,
+      "type": "wait"
+    },
+    {
+      "frame": 130,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 560
+    },
+    {
+      "frame": 170,
+      "type": "wait"
+    },
+    {
+      "frame": 210,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 250,
+      "type": "wait"
+    },
+    {
+      "frame": 290,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 330,
+      "type": "wait"
+    },
+    {
+      "frame": 370,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 410,
+      "type": "wait"
+    },
+    {
+      "frame": 450,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 490,
+      "type": "wait"
+    },
+    {
+      "frame": 530,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 570,
+      "type": "wait"
+    }
+  ]
+}

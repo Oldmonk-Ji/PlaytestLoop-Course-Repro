@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280">
+<defs>
+<radialGradient id="body" cx="0.5" cy="0.4" r="0.6">
+<stop offset="0" stop-color="#7a2a3a"/>
+<stop offset="1" stop-color="#3a0a1a"/>
+</radialGradient>
+<radialGradient id="eye" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="0.4" stop-color="#ff4a4a"/>
+<stop offset="1" stop-color="#8a0000"/>
+</radialGradient>
+</defs>
+<ellipse cx="120" cy="260" rx="80" ry="12" fill="#1a0a10" opacity="0.5"/>
+<path d="M40 260 Q30 160 70 100 Q120 60 170 100 Q210 160 200 260 Z" fill="url(#body)" stroke="#1a0a10" stroke-width="4"/>
+<path d="M70 100 L50 40 L90 80 Z" fill="#3a0a1a" stroke="#1a0a10" stroke-width="3"/>
+<path d="M170 100 L190 40 L150 80 Z" fill="#3a0a1a" stroke="#1a0a10" stroke-width="3"/>
+<circle cx="95" cy="140" r="18" fill="url(#eye)"/>
+<circle cx="145" cy="140" r="18" fill="url(#eye)"/>
+<circle cx="95" cy="140" r="6" fill="#1a0a10"/>
+<circle cx="145" cy="140" r="6" fill="#1a0a10"/>
+<path d="M80 190 Q120 220 160 190 Q140 210 120 210 Q100 210 80 190 Z" fill="#1a0a10"/>
+<path d="M90 195 L95 210 L100 195 Z" fill="#fff"/>
+<path d="M140 195 L145 210 L150 195 Z" fill="#fff"/>
+<path d="M60 180 L30 200 L50 210 Z" fill="#3a0a1a" stroke="#1a0a10" stroke-width="3"/>
+<path d="M180 180 L210 200 L190 210 Z" fill="#3a0a1a" stroke="#1a0a10" stroke-width="3"/>
+</svg>

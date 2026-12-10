@@ -1,0 +1,1121 @@
+{
+  "run": "frozen100-r1-20261210-v1",
+  "rounds": 1,
+  "slots": 4,
+  "original_selection": "a99bdbfa363a6b9e9991e57430750526ca53dc4983128afea2cbbdfb689d6a9b",
+  "rows": [
+    {
+      "task": "cardgame-autobattler",
+      "submission_sha256": "aeb0477c04eb427fcb8ac69893d37351042ff3c27a21b129de85bf4274b3e47e",
+      "traces": {
+        "battle_demo.json": "728953af8955955e6d8e9c696ef8d0895812edb73c6e2d61739d59f690f987c2",
+        "late_game.json": "a91ce3d46304c99ae42046f42dae95e830f107ad24f7b7ca7a5ec43d50282058",
+        "title_flow.json": "1155206e9d3ddbabf794c22a43813d0844080ba33cfcc4ad4e2936ee9aed5175"
+      },
+      "split": "train",
+      "rubric_sha256": "dd4b8c0c721c9ec3719edb61fcc8cb26b949f6dffb2ed8ee62dcd9cb91feb48c"
+    },
+    {
+      "task": "horror-dollhouse",
+      "submission_sha256": "0f8e523247ba493322f83a500d2f9a2044f867ca859003b911de683ecba5410b",
+      "traces": {
+        "dollhouse_puzzle.json": "aca6f4eb3dc42eb1e1c5ea9fbcce43aac2a5e8f6d5307454677cd5bfbb6ded9a",
+        "near_victory.json": "ba3a5c164816be6876cc8ae5c4fbbfd26615b6db7d9888b70f621e3aa7453626",
+        "title_flow.json": "c2344b28152e25154030280be8c0bb567fb74d5f79513f9a019ab692a6cc3dac"
+      },
+      "split": "heldout",
+      "rubric_sha256": "8aacaea9ae3bdb119e5c16a0e0cad9a3e6bd026da4b5f3229c5321428c8c6a41"
+    },
+    {
+      "task": "idle-ant-empire",
+      "submission_sha256": "e4d1ad73b6c8105ddb6cc2e648a89a6b3513c42627456d07f271a9bf9928714f",
+      "traces": {
+        "assign_roles.json": "2dd816d77c2113cab1b57d4989ba58c45cc04537fcc49aa5abbc60217969ad83",
+        "prestige_flow.json": "251697cbeaa561cdf1f900109052e59d9df85e6214d86b3170359cb12ce00f0a",
+        "title_flow.json": "1d449aedf8c93443d88a359ace7a2acb6e6244e821420c7845612d665bf3e92f"
+      },
+      "split": "heldout",
+      "rubric_sha256": "b46e32aa3e585f458cf52ec2c7320290018935f0922368b73cc7db378ab6b064"
+    },
+    {
+      "task": "openworld-airship-trader",
+      "submission_sha256": "2dcada2a354dc97357417ea3f06e1c2781e7715e3a09a6452198d7d8d2bd61fc",
+      "traces": {
+        "pirate_combat.json": "27c26b2fd8188698a92362337523871ad161977cd77a685095b729e14b1906c1",
+        "title_to_trade.json": "c383de9abf77f6c3c241266dc2721477451dcab040759af7aa2f83c04f74e1fa",
+        "upgrade_flow.json": "97bcf8f2944975047b06e3f083b01417006c7ac496069eedeef299c21c1c0524"
+      },
+      "split": "train",
+      "rubric_sha256": "6e89a3ace2e496e5fe28702ef4bacd82a6ac44a91cf7671cef1096189637ae12"
+    },
+    {
+      "task": "platformer-arcborne",
+      "submission_sha256": "d337ce59260350b9a6575654d9693506e07b426c4ee2a4614f45c58791d138a2",
+      "traces": {
+        "pull_mode.json": "e529cf5200499c7c35c9a742ff4929b3b89b830bd94442da2c7347c214f3c3a3",
+        "swing_chain.json": "77e3784b2b79e76e39b49891661b6b8c862dfca3601af291fa7a9eaa5704894d",
+        "title_flow.json": "ee1dadb246088b3d661831d96c646d44f499f2dfb7c0b860a3453f6fb78dc7e5"
+      },
+      "split": "train",
+      "rubric_sha256": "552586a34f7ee496125627e41ca6d1318cbc9e3acfd6bd0d797a5df2eeec9317"
+    },
+    {
+      "task": "puzzle-circuit-wizard",
+      "submission_sha256": "fdb29cc79d94041c7d9d42eb18058e37d4bc7aeb946ec479a18df25be87bd4c3",
+      "traces": {
+        "and_gate_level.json": "acd7fbb7734b1c588c6e2532441d11f05eb7689d57c4d060ac01d0ace6ab27a6",
+        "title_to_first_solve.json": "eab0944591f3794ad11c08407359b023d7c855515e7ebf8dc50353d34e841778",
+        "xor_chain_level.json": "513d4f824109a70ee7a2993b6cda3625c25b12c4e15949de31687fbefa39a328"
+      },
+      "split": "train",
+      "rubric_sha256": "956abcee72f878c1cebf867eb83d84fb852249744aebfb485c3391695644b2c7"
+    },
+    {
+      "task": "rhythm-beat-dungeon",
+      "submission_sha256": "e5806c45023d875aa6c9e3f65e6f90a5bdd6a5789db4eb95141e1cb955908ab4",
+      "traces": {
+        "battle.json": "b046cf395fc315ece34c98fffc9f69247429aa14bbb91d2d42e7a4ca182b8f5b",
+        "boss.json": "33b45798bfc1a797f824a508fcc72a1e18740013074a4c87822dd3c9e69421b8",
+        "title_flow.json": "15d9d31109a3e5839099228e0b2908396aeb002cd23cbccab66566a168a8c93d"
+      },
+      "split": "heldout",
+      "rubric_sha256": "82f50d1252815d654341a6c7a85aa809c3600f8c905249bd091d9899080da5cf"
+    },
+    {
+      "task": "shooter-bullet-cathedral",
+      "submission_sha256": "60e00136879c6d1f8794cf63a218ae028d3e9ea122e4bbd010327cedc46e63d3",
+      "traces": {
+        "boss_fight.json": "433ba308e8fbaa92ff3840f8fc3bd30b37783c25be64459de87fbb7f2368deec",
+        "combat_room.json": "15c8443898c941a67f38c26cda7b4c2c08a36a7c654b5d789c34280485c74b4b",
+        "title_flow.json": "17ab1b73671118fdc87bb694e01456ff13b54927c36313a8a52dabc179e39699"
+      },
+      "split": "train",
+      "rubric_sha256": "363b54e9265b19d51529c1842a21cd193387363c5be275aa8bf526be56781122"
+    },
+    {
+      "task": "simulation-air-control",
+      "submission_sha256": "3a4c88656e1274242bb70e22f665daa6d4fb18d823b98809515378b2cc3f1d9b",
+      "traces": {
+        "level_summary.json": "849e874c3f90a33727da676d923a613d5b4d0ea5283d04a0d6c935f0d46bdfe9",
+        "near_miss_and_weather.json": "52043f65d197c44c829623decaf3f8183c8687a310947a8d130bb5510fe5f302",
+        "title_to_landing.json": "0f82c081e9e5848f6f558897c768a9486a8be634c4643c89d99d9082c53d6d01"
+      },
+      "split": "train",
+      "rubric_sha256": "f10ff76ce321880a8b6a07cd54a29a918378029e710a8f6a0db71d629dd28ce1"
+    },
+    {
+      "task": "strategy-ant-colony",
+      "submission_sha256": "7caffecdc82f8867610f442e2b61ee230b40e85bad5d5fb355f88b317d404abe",
+      "traces": {
+        "dig_and_forage.json": "f07c1f1104f1d4c95e81f3c6e38a1035066464080228ba50a54f57d37a0a42aa",
+        "invasion_defense.json": "05d0be87d4ae752c1be070db2fd9839e8b19c57af275c6dfbbdbe6c849110492",
+        "title_flow.json": "5b4f3d640cde7b15b367f00bbdb57038fc069c1bc9558d9b46310385fbcc821c"
+      },
+      "split": "heldout",
+      "rubric_sha256": "9fb97307374d74f1eb41e8e4cbcc76573003a0faea36d33cb7373ed18fc611f0"
+    },
+    {
+      "task": "tycoon-creature-clinic-triage",
+      "submission_sha256": "53565c962ffb3e614fb12e6693a1f588e6ca12acfe37f29559d52d361e1c833a",
+      "traces": {
+        "result_screen.json": "e3aa6d570779b3d2d969ff65032b44428046e6eec52c9c50b8473051e7c9cdb5",
+        "shift_gameplay.json": "6b1394bdeacbe633f27763e65ef104c700fe4525f97c2606484282e01ebbb6a5",
+        "title_flow.json": "46ab4635972df6cace4f5caf5df6325e93c82392694f455cc094b155776d800f"
+      },
+      "split": "heldout",
+      "rubric_sha256": "355a322f73cc3a08604f765d3e26cc9f22ee949ac9c22d44b43c1395cdfd7ff7"
+    },
+    {
+      "task": "cardgame-gwent-war",
+      "submission_sha256": "14c429edb3ae28c89dea79585526f9467eef292b15ab7bbf685499220da4fbf2",
+      "traces": {
+        "battle_play.json": "9caa2bf712bb4c2f8901cc63be50615184988aadcf8d6d510d5cfe5f7e37feaf",
+        "campaign_map.json": "8b65ac674c73261974d29294bfdc5c70ba3e1e176762684e86fc1a4f4be34013",
+        "title_to_battle.json": "5c73a9c70e00c93fc9915c446dcec935b35f21defb008f297a2af24b27981d35"
+      },
+      "split": "train",
+      "rubric_sha256": "dda42aae7143a675bfd7f4f1f8ad86fb311d737d79ceccaa160578d22fa6d796"
+    },
+    {
+      "task": "idle-dungeon-guild",
+      "submission_sha256": "2c072af3a34c0c83904530bd6cf7d4f90d8a08722225abbef7314763e8dc484c",
+      "traces": {
+        "guild_play.json": "11807af4845fb2d7525d8b09e46e777e46faadbc39e8a9a19add5ac6982b78aa",
+        "result_flow.json": "61e698eee116bf69b6e899d21d4b57f3ebafe5067d566a4491ab211a3f09c298",
+        "title_flow.json": "af5a415d15d4e53c779bdbf61e65d96a605804baa8cefeb7d650395417e7f06c"
+      },
+      "split": "train",
+      "rubric_sha256": "cec8e91875186c597758180f2acf91844b5a5a5af2df6c5d7841795f2e45433c"
+    },
+    {
+      "task": "openworld-archaeology",
+      "submission_sha256": "f0869304bc20ee7ebaf1bfbb12bd3d6fe21608a2b27ff6bdb00dd9a6f28fd4d0",
+      "traces": {
+        "hazard_retreat.json": "e92c20c4294ac51b37cbcb3bf0d83a6498862cd46eb46860084f710334b5ecbe",
+        "museum_and_puzzle.json": "169de11e6fc48ffcd470e9d38b10f2825ef12d7c0ea120a27be3d4de2a6c0451",
+        "title_to_first_dig.json": "e2a5480e7db4a49633687b57789b285563c9c34f156bc16a2bc5588e54e613bb"
+      },
+      "split": "train",
+      "rubric_sha256": "5391c36e3b543c4ab2df02febd682d7ecba924dc074b23a970681e4edbd39d88"
+    },
+    {
+      "task": "platformer-cozy-harbor-delivery",
+      "submission_sha256": "c59b02d6e2ec0ec13dcb823467095f5b50459643ac9ff6be12b9330150b0cabe",
+      "traces": {
+        "delivery_run.json": "d2146ec5e1876931510efbb8d5ca78059298ba28723eec7e7d246184367e97bc",
+        "title_flow.json": "e7a43c2806223fb1ade21351336f3861c0da7efa5b607d06e4a9309b49c7da4c",
+        "upgrade_flow.json": "dbb40141713b987b887558d7a149ef97b3f7e7446ca20c963bf24df3ee3c1c08"
+      },
+      "split": "train",
+      "rubric_sha256": "b87965860fa37d551007e6462cc6fde5920ba3dbf83ae58b5781a90551a94856"
+    },
+    {
+      "task": "puzzle-goo-architect",
+      "submission_sha256": "3e719df6476af4023a51b8ba6d0cce9aed857535efbc25415b0aaa1fd88aa476",
+      "traces": {
+        "level2_bridge.json": "fe2b6d3f8e9a5853ea32007d25584e52bd06b054f5f660b1f754bd5d615ab4c4",
+        "level3_wind.json": "45a4fd9eb8f2af6f2c2005c9ceec0233e063df63e8881864ae4f6eb74bca4c2d",
+        "title_to_level1.json": "48ab9fb302abe0bc8ae030291743ef5678566e80b9dce685c13623582cee550c"
+      },
+      "split": "heldout",
+      "rubric_sha256": "fd9b279eec24aef039cf659e3166581056522a9c77d30818770bf525e054984a"
+    },
+    {
+      "task": "racing-rocket-trials",
+      "submission_sha256": "fe9ed3b1f57fe29a9e12b5c71ad0014f868acb5c23dc5645889ead7ec3a58e92",
+      "traces": {
+        "level_select.json": "44a7fa9a55abdaaf0f7a5a1a673f230bb7834dd3a173374e69f556e9e05a4fce",
+        "result_screen.json": "dc83cfb2a5284c63d0f5f2107209552a28cf24f2c112c4aa2835513148e6ab79",
+        "title_flow.json": "a5848ade173550dc522e31b5392299e5eeac5641e1a99ad878ffd7d780ab2948"
+      },
+      "split": "heldout",
+      "rubric_sha256": "f9b6af4074d2b2fd9895a055183def17517b200c8881ac888fe51da432cd8dfa"
+    },
+    {
+      "task": "roguelike-breach-tactics",
+      "submission_sha256": "8890ae3741f3f49880f7be12081aee3cf6f51cf32dde66bda9381fb4543ab69f",
+      "traces": {
+        "battle_actions.json": "18389ace02bbe0476c3322dd4921971ad773c16e43f80d0c3a78d65feb0299e3",
+        "title_to_battle.json": "04ccec41c66b383dcba671162fe07ea3b149ddc7a0ab5816a975e08814423805",
+        "upgrade_flow.json": "3389595fa78a98d83be8e506c6f1dc27c3279b30469ad5afef71d2b2b3b2f350"
+      },
+      "split": "train",
+      "rubric_sha256": "de927438bd66cc3cf847ac3ec2fe6b8d2323a5dc9d4c74f6c5833f6bd74f2794"
+    },
+    {
+      "task": "shooter-hotline-heist",
+      "submission_sha256": "a80b61a60043dcf615cf1d8dee335145121e9d2668d346c72fd066c80d0ecad2",
+      "traces": {
+        "combat_floor1.json": "39ec36294dad06bcfab2fee3cb9768846f1ef5dc67816f57d7720960b12c2e9e",
+        "floor_select.json": "dfbc973dff1c59923837c1e0732d3f11146456e896edb49bb98435d00941fa77",
+        "title_flow.json": "c4fb1394fcdb48984634bf9f7d86eb73cb8baaac3074e2cd462f57c42a448513"
+      },
+      "split": "train",
+      "rubric_sha256": "6fb21eea6a5be6eba294e0ca106b208a352a2ab74a89a2411f6a8c27331f4735"
+    },
+    {
+      "task": "sports-boxing-gym",
+      "submission_sha256": "cb96e0bf0741bea70cde86a62f1ad8f939238e69ee3fcf9486a7ec108cbb6f5b",
+      "traces": {
+        "fight_demo.json": "7c78c1b23bd4c41a1a6735f5d084c987b41a2626b5e82b4964c560bd6bc35830",
+        "title_flow.json": "d60d703dd56f13f499dddb0872fcadaff217b506b3ade044889e9de4799ac515",
+        "training_demo.json": "9e847be9c61add956b85b80b825330ab86eb03cf18519c6623e3eb888d035829"
+      },
+      "split": "heldout",
+      "rubric_sha256": "8ee099aaa871073c16ddf75fc98abc425b2803c7894c14fad3dd542ebc008a40"
+    },
+    {
+      "task": "strategy-ashen-spire",
+      "submission_sha256": "ffb02ef11ee4f95287db7f79b35e4bcd0f1c0017fd0af93e8c108a7da79a2770",
+      "traces": {
+        "explore_1.json": "6d9303f96bc9786cb7ad40b26b274745377a49721bd74abe4f7a8ee7c00796fb"
+      },
+      "split": "train",
+      "rubric_sha256": "ff3141397052a012baf11006f70ce730d4179efbaaa68356681880fc42dbc774"
+    },
+    {
+      "task": "cardgame-inscription-dark",
+      "submission_sha256": "e4b4e5c8081e46e4e7099d608d510fe6d508adf9b666f6f585472913badbdb2d",
+      "traces": {
+        "battle_demo.json": "c1509b41a4c1d39b75f4f0251556a64ef18d2c636db5a0e5cbf64abf55218200",
+        "map_demo.json": "042da58bea814c0b2852d4bacd3e42a07978d6ca67abbfcba4e1fa3ce061a211",
+        "title_flow.json": "d223791745347ac0c792fd7f93a63e433f352233bfa5592aa4d5c28dcc691783"
+      },
+      "split": "heldout",
+      "rubric_sha256": "98e4d650d9acfbf8eddfe9d30b13a851c8cbad8533958973efd4b32d14dd39a9"
+    },
+    {
+      "task": "horror-lighthouse",
+      "submission_sha256": "dd0d129e1753b16f99fd12521898706cf9354b20abd65803d0400a2121ea2faa",
+      "traces": {
+        "explore_1.json": "70ff0aa4d8bc7d672aa2d7f408782c85aca7019a7094267780029501002980f4"
+      },
+      "split": "train",
+      "rubric_sha256": "7626fd21f653a1af0a69fc699921ef362f0858bc28814ff3452acb4113158a95"
+    },
+    {
+      "task": "idle-factory-planet",
+      "submission_sha256": "62807061f5515325f2d858863e08da9f5b84caa0c848e5895e57ffd17cf8b4e5",
+      "traces": {
+        "prestige_flow.json": "229dfafda5f5331db9b7c5221da6dc1442e44473bb43fde5a616feca4098dc3c",
+        "research_flow.json": "a82adff244c7fa3404b83db9f87a9898dd7653d8bde8a1e357944c3d4fcc0a3e",
+        "title_flow.json": "58dd1df3f21e31898c9b64dd3c5a6dda905982ccd7ec0ae24bfeb123c59975c8"
+      },
+      "split": "heldout",
+      "rubric_sha256": "1f142f1ac890cc5f20cd2127aebe77fd2b3b7638ca0ca6006adcc95b5dcd4ede"
+    },
+    {
+      "task": "platformer-dig-descent",
+      "submission_sha256": "4ee98b5566d2c524c393d515fd7e56a972ea315cd2380977d84bfed922095493",
+      "traces": {
+        "combat_combo.json": "066baa533acf37f6852ba2db6feee6a34893221dea367be9192214d32dfae02c",
+        "shop_flow.json": "5da4f078b748b86e44670b2081a4b04049ebf36c79f7a0501d6bf450e69928f1",
+        "title_flow.json": "6716d372810c13e522c19e6d1f3fd765bb84a237a4011bfdc844bcf8e63daeee"
+      },
+      "split": "train",
+      "rubric_sha256": "a2344f58c92466721277e6406afdc18e64ffaecf0aa595d586dcd23abb166beb"
+    },
+    {
+      "task": "racing-terrain-climb",
+      "submission_sha256": "f17cfaf71e717e6034421bbf629f845b8c7c60bb360f4db0a1b47cb6075b17e1",
+      "traces": {
+        "explore_1.json": "d55b70a9fb20e15bb7dfeebe973372265cddc10a60f4539bf7b8c5ec2e901ccf"
+      },
+      "split": "train",
+      "rubric_sha256": "5cd8a64da4586061fcfe6510c9599ce1defa0823afe97cf29b2ab292a99807ea"
+    },
+    {
+      "task": "rhythm-dj-arena",
+      "submission_sha256": "9a813fb4c16b60bcee9472a4a59b5ed55a5892397c65afda6c618f3bd44a0c3c",
+      "traces": {
+        "arcade_ladder.json": "31ea0ad3686d44967cc218adde259928f1db894209d081f84d08fbb0c6f26053",
+        "battle_combat.json": "2c537e5d9c8a5d6221a816b4830d7a5e31a3411aea5f7056126a177b5be2450c",
+        "title_flow.json": "583d6ce98e5e9104084cac06414a72edfbe4197bedb3e5ece0ff643652b843d9"
+      },
+      "split": "train",
+      "rubric_sha256": "8203ef664257c78164265fe5e4bdad15ddf9e5ebb6e43bc5f70ed3504f9df68a"
+    },
+    {
+      "task": "roguelike-dice-throne",
+      "submission_sha256": "d303f212c6d33f269f3fa799d9355fbe273e8951b31c13dfcdaa827844857b53",
+      "traces": {
+        "combat_reroll.json": "9cd979609a4f7c9eb826c3a78e9d7815a85319f48d5635af1713dd0d5a9c86f4",
+        "loot_and_map.json": "e150f5642d19db5f1cfc079813fab288a4e2d35a2feaa26986000f434770f9bf",
+        "title_to_combat.json": "f5579c772821f4d76a6805fb354e7fc1704bcd38d2a5b17134c77b02cabd9ff4"
+      },
+      "split": "train",
+      "rubric_sha256": "5c41f77bbe9edff2ea9c4ebb7b9321b90734a7b8725b2f6412c9ee5aa8bf062b"
+    },
+    {
+      "task": "simulation-kitchen-rush",
+      "submission_sha256": "38cd15daae936b27e5c1dda12b7dd89db8592ea35bfd4612442f9d45373c91fc",
+      "traces": {
+        "shift_play.json": "50715ab4129359762672778c635899f91cb163d46a2c7fc2a98c2eb8a72b2614",
+        "shop_flow.json": "9f7176f92c58ea07f953ef611f7a587506ba663af3ef9b26442b2c1d29989371",
+        "title_flow.json": "d6af928bb2610242823d360849056dc757874adc2a4029ca51195a7e86bc62c9"
+      },
+      "split": "train",
+      "rubric_sha256": "812d5dfa45075ec2c285dd8c5138150248a69a407bb8dfcfc7c2545842ab8893"
+    },
+    {
+      "task": "tycoon-farm",
+      "submission_sha256": "111bb8c98804b477922770c90790b13faa8ede5ed317a7b365f5ca73b3d517f3",
+      "traces": {
+        "full_day.json": "7b4a650a1545edb824df9897755295ceffba6005dc2eebd944fb3fd5368aec55",
+        "harvest_sell.json": "15cf81ccbbc2d823965a430730c5ec981da74e3370641af3742b4a566f840094",
+        "title_flow.json": "872613bcfd97bb7675ba0d2a3d0b4e6f434d7fe9af9361f15784bdb020b8b4c6"
+      },
+      "split": "train",
+      "rubric_sha256": "9851d088512744cc9d5e8efaf8deb098a98cb3c77dbee082b502bec433edd268"
+    },
+    {
+      "task": "visualnovel-debate-club",
+      "submission_sha256": "71356841fba037a58379fc148cc2ed43b0e27e2d3aa39e86d7df4077eb6608e2",
+      "traces": {
+        "debate_correct_and_wrong.json": "4a2d0698feaf48722e110ed796c8f3d0574fcc46490745fad8a0485a21a5d620",
+        "final_verdict.json": "8f8255bc4021175b916e720905ca2d3f030fa4c2033fbc554b0ead60488efb1f",
+        "title_to_investigation.json": "4fa653984d7a5d3405ff094e4597ed4af687353167e087a6e21d568efe4c4005"
+      },
+      "split": "train",
+      "rubric_sha256": "1cada8fb05cb824824250095ea4cfdd20fa1a82e94bab4eae0d0b3db2e858d78"
+    },
+    {
+      "task": "horror-signal-lost",
+      "submission_sha256": "8b6aef7cc6736c79d31c98722665273d94d35fc4f821328db30733229186cbba",
+      "traces": {
+        "jam_escape.json": "912fb2ec5028fe61a5da28154af900e88ea8fba6a252c4e475a80f2e91f5779f",
+        "late_game.json": "f6d7cd5601d5d958bc3ce992cfc1137cf39522bd1094510a044faa9fd516e3db",
+        "title_flow.json": "f8b5f0c7247319875f6e5a1277c560a78b1edb1049a739096c93685d6df1a136"
+      },
+      "split": "train",
+      "rubric_sha256": "ba49ffead34914d2a32f5cd5f1ad5e16271a50b6a79b01b5ba005fb29059c713"
+    },
+    {
+      "task": "idle-spell-tower",
+      "submission_sha256": "1ac7ca022d06c397f0fb1423f49e4bc3dd8cdca7eee9fc489c1f8b0d6b55d08d",
+      "traces": {
+        "prestige_flow.json": "bfb01685a7f104e7682a991339e2117597126de11065521f35b72145e932b51b",
+        "research_and_build.json": "da16d14545f332ffeb9b0cde01b226d2e51ea501242cd5d8fdb6ede9c91779f3",
+        "title_flow.json": "ed50d60d60a6db0e8163eb6bf124bb683f03f269a42d323f626a53a14ba2fe2c"
+      },
+      "split": "train",
+      "rubric_sha256": "c0cd71603779788b10f5be18db9586e3e56b5bbb10a36877544cad65e25a3444"
+    },
+    {
+      "task": "openworld-bounty",
+      "submission_sha256": "8a557dfe449d4b8f81dabe8b69f2805aa2e88af0a74b794c781b4cff3beacb63",
+      "traces": {
+        "combat_demo.json": "cd931ff4a4c0a7813ed70ef5c8ed4a4978c644aad1f6e59cdff1bcafd42b8c2b",
+        "title_flow.json": "66c482330da47fa6965f8c0211f1ac6b5f58c301808bc5fbf7b41573449d6662",
+        "town_shop.json": "7bd52c4384e842cc6be26bb0106e78c2c705edd2ad2a290dbc2299151e797a8a"
+      },
+      "split": "train",
+      "rubric_sha256": "7764b698b9770a5fd2c0e1ece0769d1d2cbb99772ec131ce6f82a0e26352a930"
+    },
+    {
+      "task": "puzzle-lemming-factory",
+      "submission_sha256": "01ce3b01fc7ffdd66abbd109ef74c9730221bfa0b4bb42f0caccdbf6118b4edc",
+      "traces": {
+        "level1_dig.json": "907cce5da08818def72460614f918cdc5261467be173466bd2f2a4aaf2ce5be2",
+        "level2_build.json": "44701afa61abbffb8e27f96cf984c25419cbff246532a2f838c2c1f182b773fd",
+        "title_flow.json": "860fa0cc5122a1509c7ee3555c1b19be379b9e7570e72a4f3f737eeb97a17c43"
+      },
+      "split": "heldout",
+      "rubric_sha256": "cba220bf1ac6c3ba85213f8b3161cf527e1d72fbb534f6df88e381c61d8ff37a"
+    },
+    {
+      "task": "roguelike-dungeon-shop",
+      "submission_sha256": "5ad2563d5a2540f2c5086732668185f18eae4271e8f0577f2c6505499aed41e8",
+      "traces": {
+        "dungeon_run.json": "2d550fb91692af8ac86efb40a4e6f595b461e893b60e82aa919ef6ffccd3b6b1",
+        "shop_pricing.json": "6b7dfe8d092ccb54608bca201910d2c2d3a03c76c35636cad4a916bb80695bc0",
+        "title_to_shop.json": "f8f88e7d14e3b2b9164e86f5f39fbb6baef87f822de6e139cc761565d431edc2"
+      },
+      "split": "heldout",
+      "rubric_sha256": "7a381ea6774817fc3fcdd1a5eb9381047ad5fc782bff3cdeb7cecd4837b29eed"
+    },
+    {
+      "task": "shooter-neon-arena",
+      "submission_sha256": "d55b3f3e762ed4d5fba285d46ea2bc0d6e0dda950032d0fe559552dc0d3c8f65",
+      "traces": {
+        "combat_chain.json": "2f58482a65c33f736eafe70ff043b7ca822230b63c725e78c3aee0d4a709e62d",
+        "title_flow.json": "7fe857ebb582eaa3d58cf5e4520d21658705d2cc2a23eaf73dcc4a67d1fd5dd5",
+        "upgrade_and_result.json": "8a3a37f51813274ff41b4c55856962ccc032ba0828c6c0b34eeb9969d31707e7"
+      },
+      "split": "train",
+      "rubric_sha256": "8ab8c734de18e650796d54abdb6b3eb8c232d1421cc40a55113def0fb40efa09"
+    },
+    {
+      "task": "simulation-news-editor",
+      "submission_sha256": "f2a57378d7228c80442b9646a7ac4ba9b7b81ff0a1460b842b1197bee41134ab",
+      "traces": {
+        "late_game.json": "330a673bca7733e258e97a6a09cf59a4644e1ead6fc59aa3715bd5dc9926972a",
+        "publish_flow.json": "72092e76aa722c9042d1b7a25459837fc65ace935e0f20c95b59dc90ed05fc17",
+        "title_flow.json": "05ff90aef4ebb611bb4b07ea58dee24954642c8057d1f5cd3b5ba968473308a5"
+      },
+      "split": "train",
+      "rubric_sha256": "c72f8b583146ea389a4181c9e34ec7abe800c440ae1cff8cc56daf5068fdf731"
+    },
+    {
+      "task": "sports-skateboard-park",
+      "submission_sha256": "ecaea7ba3ba3b63caa13e3f9fe64cd9e11811e4324b5a17b70b33e9e8330619a",
+      "traces": {
+        "explore_1.json": "067d714d667d61e024721937e7cef0f0f6409ce3691f88bcbe20658ba33c278e"
+      },
+      "split": "train",
+      "rubric_sha256": "c865cf756feb59e58727e50ab47195095abea7103452a607c13164e608f887c9"
+    },
+    {
+      "task": "tycoon-funfair",
+      "submission_sha256": "fba598556be0f2b35f7589e893aa308f39dc4639f2bc1e09788cd1eab167a76d",
+      "traces": {
+        "build_ride.json": "892d7293eee8a7a4a7b6e0c40ef044f27a300ebd4b9c4fbde45f9893ba8ea526",
+        "price_tune.json": "d0f4838b426f39f017bbb75c27c3d675934888f0abf3f0b22d010a8e27a821c7",
+        "title_flow.json": "98e6777463a82999cfc91e89258b8cacab45df3d6732e31dd6ab454ae778e96a"
+      },
+      "split": "train",
+      "rubric_sha256": "9e7224779eff9b53ab03155355aeca15d1c5f8d59822a5f886d562f66ffc9ca0"
+    },
+    {
+      "task": "visualnovel-detective-noir",
+      "submission_sha256": "8b49161d43f657de1143c449fef8481899669fd30fef32431ef45ead8b7bff32",
+      "traces": {
+        "accuse_win.json": "36f9b7f3699d0faa3ec2e7dea2245e9ce46b1ba1eb64cd1824ed3682acdb9c2a",
+        "deduction_flow.json": "fde18d1c0c46afffb050da36b07221a6ab22ec463890a1c4b0f37024f50b797d",
+        "title_to_case.json": "7098751a88118f76c33db411b1cb9cb6db608e76be09f4b2a32d2a9a9fb62b9c"
+      },
+      "split": "train",
+      "rubric_sha256": "b03707c8f76c97079d91c1104e919c9ff0ef516973d06f89abc5ad086c609a11"
+    },
+    {
+      "task": "cardgame-spire-descent",
+      "submission_sha256": "832786f79e0d6eddd6b3628528fe9a1d04b312a4addf263e6b7033d68b13aae4",
+      "traces": {
+        "combat_flow.json": "ed8e2f8382158dc87c959befa219d545eebb3a791a29613b87ddb05cb91aa339",
+        "reward_and_map.json": "00bc751d59cb60fb7d409dde93eea7eb5e2350686f2d7884c77edd3b7d7f1875",
+        "title_to_combat.json": "df5c8a3db1d77c1ce5006d92199e548281761810707194920fe3d60ac1246df6"
+      },
+      "split": "heldout",
+      "rubric_sha256": "ad25fb7566eda8ee9ae737cf68c956662e3b63948dd72264edaa2840bef8c723"
+    },
+    {
+      "task": "horror-tape-archive",
+      "submission_sha256": "d7e6659db35d926132e7f9c599daf7b6bda4132b099964bbdd608a6c0b5eabcd",
+      "traces": {
+        "low_sanity.json": "291e3c9002f200b5ac437d177e394bcc6d6b2e6970d3f7ee4ad14f4fd3a34029",
+        "review_mark.json": "170585c9f38e81490c89cb28432a0f82088d54e607dd486a923a3c57a701f073",
+        "title_flow.json": "0134aba2f29df82cc4dd1e096f81496d30359129e650a3791cd05a048f1ea160"
+      },
+      "split": "heldout",
+      "rubric_sha256": "ae4f64f1962b77d5fb8d1e7f6c86f505e3ea26a981be8d8e290b7f43993c6801"
+    },
+    {
+      "task": "platformer-echo-climb",
+      "submission_sha256": "bbcb22e49544c95a663ee634c5dde0b06291764f750e6206514f80192dce761d",
+      "traces": {
+        "ghost_climb.json": "c8a02a0b8d385800f8b3c889cce544b0ff63152950a23c3cce928d485dc028b9",
+        "solidify_flow.json": "099d182cc6af73d457424955bd6d77d27e184e48714d408d442ac0462d190122",
+        "title_flow.json": "9a68417c6685523bf98f14668d65acc1419641b48a7987b69175600c51281811"
+      },
+      "split": "heldout",
+      "rubric_sha256": "be99d84d3349a99864367405122ead1a4c5d1e63b84b8be0908d16d2e4dd4400"
+    },
+    {
+      "task": "puzzle-pipe-crisis",
+      "submission_sha256": "926e844ccb753d7217c46aad52fef780c56f80ffd044ba295c7d970a0808b28a",
+      "traces": {
+        "level1_solve.json": "c5b209b203362b1e82a70f0bafd4005b2b0d9907c5744ababbae7264a175dc47",
+        "level2_flow.json": "78a6c924b4b6a1e346420b985fc7b35d8eeee4997919ec62cb70f38c71cdbe06",
+        "title_to_play.json": "a4ea2026dac9a8454b324daee6876ba9755f24cb07b2b33f18800894bea91aa9"
+      },
+      "split": "train",
+      "rubric_sha256": "cf4b02986c9a5eadf0a9e756d770b63a62d721c3f3390b1b2105deb294295f1d"
+    },
+    {
+      "task": "rhythm-note-highway",
+      "submission_sha256": "2eb1f39ec291027efdf584576135316e3beceb5046a90af5298ff3749648b458",
+      "traces": {
+        "results_screen.json": "8a7ecb0eaf320dc30d09fbce07c44acdd321d428c339be1068768bcdf90e7239",
+        "song_select_flow.json": "dcca6e4d562644bdfca1989a8d5f8fee7cd3bffc1434364e9d2b0ae3a5688211",
+        "title_to_play.json": "ee01857da707831cbfea905e707124d5402261d0075675a3669b7980db81215b"
+      },
+      "split": "train",
+      "rubric_sha256": "bc7d7767ea83c34de97f7693aef66e6f9db916f3ceb9ed1987382d90301d9515"
+    },
+    {
+      "task": "roguelike-ftl-voyage",
+      "submission_sha256": "646a4b7a1e15fba44d71b23917ab164c43e0c2b013195b38c67bf04103ff0bfb",
+      "traces": {
+        "combat_demo.json": "edbd49d20f42ba5b6d02584e3c5f93fc3fc526ee8170e7dc32c718296d0d3109",
+        "shop_demo.json": "b8a1ba38ba411df014ce0c4e482f9202ebaddf925a20b6131e1a59ce5c81babc",
+        "title_flow.json": "c68593af75597fd62f751aa41c46e0a6ba9010e7ec7e55706f472f6fd00ebc99"
+      },
+      "split": "train",
+      "rubric_sha256": "af65b4f1118dd6c9d34a4eea74526391ab4e45623677ea4172701af3ef5fbee4"
+    },
+    {
+      "task": "shooter-sky-duel",
+      "submission_sha256": "324dd583b050f6ae0bd12d0617a91b4a1a636807c38fb27cc1b4e52dbd6b13fd",
+      "traces": {
+        "boss_fight.json": "07e087d4d62f764e96b8e802a29e432e8a0fee2f5b2e2c650f8fec971f4a60be",
+        "hangar_equip.json": "382c8d2800310a0b60424f6b70f2d64a2db34f8ba7b69c175143720a9ff1dd80",
+        "title_to_sortie.json": "909b47b84f1ee9acc873737b02b82bf4fe4fee4a30b43296adbea23727d5f165"
+      },
+      "split": "train",
+      "rubric_sha256": "b2e521f6c873f543018e77a6e6a7ede97ee5776b6ac1692e245720e718ceef5c"
+    },
+    {
+      "task": "simulation-space-station",
+      "submission_sha256": "d9a577120862db7104d60f935cf0d6b1104f239b34743ad48cfa49cd6b35536d",
+      "traces": {
+        "build_and_rest.json": "51d979db214d913f008c95dbcff76d7c44c83e89a3b309a99631526b17bdbfdb",
+        "event_choice.json": "48164ad3656129bab9ce6608865129f8f77d64ef40f4cb9de296a0a08e555775",
+        "title_flow.json": "70e9d65da526e80246f954b9a42ad84adc5f4b15432e59878d619ffd70abeb5b"
+      },
+      "split": "heldout",
+      "rubric_sha256": "1ca14822db71572b46ba4710bd020af83a7815cd2b178d10934948f344b48968"
+    },
+    {
+      "task": "strategy-chess-variant",
+      "submission_sha256": "4a589d4a85375bf20ac9dcb32734fa2028aca8cf96c4a07ab4826637ba6f93fb",
+      "traces": {
+        "explore_1.json": "e417a82b42b2e9ce3a8681f357cff67b12505a7a43ffc1e448b1c67ef4f6868b"
+      },
+      "split": "train",
+      "rubric_sha256": "abd25c5fb333baf3ab606557a1245f110b789a8612ab4ab5dc2435e1ca369a9f"
+    },
+    {
+      "task": "tycoon-garden-ecosystem-keeper",
+      "submission_sha256": "e35042a4b120ae8e15f6f816c04f48befbbe447f5b81a233b7352ca0a9ea6c5f",
+      "traces": {
+        "garden_play.json": "36e967082cf13697f27d788a8bffc0dfe084b3fbf8c11096d6b73dcc9b1c3fe3",
+        "title_flow.json": "a82c8817e67a3861b74a8b4dbdd560228d2df28cfff66aad646be78faf9c4473",
+        "victory_flow.json": "4015717f6b3886671257c4547c68b9234b2669312efd8ff77043f984329c14d3"
+      },
+      "split": "train",
+      "rubric_sha256": "7162ac3d1d1ce30263efe72aba7f3dd68e55bed384d5a073c3fadb57eed33990"
+    },
+    {
+      "task": "visualnovel-escape-room",
+      "submission_sha256": "107fa77d6871a92648a0e0a1a24e3f0b5aa292306cf73d4aa8d6106f96b3af56",
+      "traces": {
+        "ending_flow.json": "1888aab64f3bf0b149350597532f699d47cb3b98d486374eff7b192770adf057",
+        "room1_puzzle.json": "5a9b022bdca67438967eb5a754eda4b381aa120ef5b7ca1e473373a20d3f39d9",
+        "title_flow.json": "0d8a9f01e8e6ea5d28770eb147b5e892e257ff3f578a0ba0e41a2be4df6662e5"
+      },
+      "split": "train",
+      "rubric_sha256": "f11fb5401ae603cabe36894c407ac66332fc4a2f72bee6b4c23ef2ccd9cc1534"
+    },
+    {
+      "task": "openworld-fishing",
+      "submission_sha256": "05629500c54a5d34da07dec2e6a72929d56552714ff7d6929c4f6418fb308d52",
+      "traces": {
+        "journal_and_weather.json": "6dbfc5b14576fa5106c53590b0507d50e8f900ee34c800b6e348728ad04b17a6",
+        "ocean_reel_fight.json": "1d4688477b3f428a45b56f55cb1353a2031f115b8e141622cdcf30f93ce9665a",
+        "title_to_first_cast.json": "b95e673b0222dbe7ac3d26a616f4974d75cc649d553dbf669ed3040d7beeb903"
+      },
+      "split": "train",
+      "rubric_sha256": "27d5fcb9c5cc5d42ce8b495b94731020fe972db15190b60554aefccd822f8ecc"
+    },
+    {
+      "task": "platformer-ink-trail",
+      "submission_sha256": "e25753078c57f86f6114609190bb3ac74024441020d946666612919563ba37db",
+      "traces": {
+        "level_play.json": "05a70d6d9d2b154c543c1f2e6b3a844bbb7af237dd0eeea3fe5eb7ddcd1812bc",
+        "title_to_play.json": "599393493f275a03f0b90dd362bbd0e4d74f7bc05f051fa2eaf78d20d5d75df1",
+        "world_select.json": "40339feb98d9cb9e132c74011da2fc88f1ce27fe735527115ab585f90ef8db21"
+      },
+      "split": "train",
+      "rubric_sha256": "37e318eaf9de451b3fc83a8ed17417c03e32785927071e1b4fb8cb102ec4ac3d"
+    },
+    {
+      "task": "puzzle-portal-lab",
+      "submission_sha256": "1d9d429a0f4c53360a89f01959125c5f3e4e8a9f443314ae0180d14c354f13ed",
+      "traces": {
+        "chamber2_laser.json": "1cd17313e8aa824efa970fb3587f956cbf9b3e665d0849c045b41f62f7014332",
+        "chamber3_momentum.json": "99a9a81649936693753a7d8e89dabc638406b805c62a155416fb2a499a55b826",
+        "title_to_chamber1.json": "f1dcbf8744ea724903cef3bbf69f46b4c5957df4df9c1c28405d398106346721"
+      },
+      "split": "train",
+      "rubric_sha256": "01b96dfcd49c963ee130f96bf28611f15afcdb901d33eda80b50139fcabb7c7f"
+    },
+    {
+      "task": "roguelike-garden-crawl",
+      "submission_sha256": "c9d6fc031c8c8ec0ea848c67ff8c93e567ee36f898ea777983a587718052a9e0",
+      "traces": {
+        "battle_demo.json": "1ab1dec024c80beae29bcb7582b35512f6d1bb35a1863ef8ddcf7b83bd0313d3",
+        "draft_demo.json": "c6221900604bffa08ca1654dce6dae0bf8486d1dbc2b3c61a79a48d7a88ae64e",
+        "title_flow.json": "b16a0f4518ca44b47becf846eb773d9dcb1d222a3b6ee2a0d1809b5a75b92dda"
+      },
+      "split": "train",
+      "rubric_sha256": "db654dab24656066723c834e00a66126843c1aa6b1a4ff9d3e0e56d499b090e1"
+    },
+    {
+      "task": "visualnovel-grimfable",
+      "submission_sha256": "9d1be392463d647194d847795687dc9ec0062bede5ac9353461b72bd98c9b017",
+      "traces": {
+        "ending_truth.json": "c700b7f1b39543991daca664783b667a92492245313a87b0f7dceee91a68c050",
+        "examine_flow.json": "a1d1ad34c1c74d8f9d8c938055a9d0cdd99cd6e1d395e467489d45ee539655ea",
+        "title_flow.json": "9b63a5b8d3771933df067bc96fe28ceb51f62127433004b83bbd224e63728bdd"
+      },
+      "split": "train",
+      "rubric_sha256": "82ef2fc14b89e61c26307c2887d5fbac2cfd15436c4b91161ecbf5e81b735ea7"
+    },
+    {
+      "task": "platformer-iron-vanguard",
+      "submission_sha256": "cc7ce56fc652e5fcded043e6a4a6a82a08b50a1cadaf5d3b657339a777782a39",
+      "traces": {
+        "battle_combat.json": "e3b984b3537bb3d613b05f93680c823d0e66dec1e7140356288bee1a3f102b90",
+        "title_flow.json": "39d73acd9507772b4f8156b5bc2cf72c11fd6faafb5f95fa0d6334f858dd6bde",
+        "victory_result.json": "11de9b2aa2fe98e5831e7f305f4cd5f81c7c184b13388aeebd9e491d6d72fab4"
+      },
+      "split": "train",
+      "rubric_sha256": "d81e2510a7c925bb7152218adfd1a8e0c4065ec8e12473af7ea6ff0445607cdb"
+    },
+    {
+      "task": "puzzle-rule-rewrite",
+      "submission_sha256": "5bd46722dd7bb44200476409fb2331748d71aab2b5b2e8a20c582b5d9d176d5f",
+      "traces": {
+        "title_to_level1.json": "b8fc81ef0b0bb5d492a318b9f26e578b951440e98f434b7cf263010f1014569e",
+        "undo_and_break.json": "288c30449ba21bbed70d711f48499fe075c122a43bbbb588f6aa3103aff93e32",
+        "you_reassign.json": "b7849edfbbd669f678f4729d849e996a353bbb90c952793d5498a5b971a0a4ed"
+      },
+      "split": "train",
+      "rubric_sha256": "933addb574b0644a281bad196c5fb857ca2a3bce9cbafed83119e01b8b68a531"
+    },
+    {
+      "task": "roguelike-potion-craft",
+      "submission_sha256": "79f853b1cd16cce4b001a7457e77fc20725b55d2c0d5f5ab46ef0e2a89246885",
+      "traces": {
+        "brew_loop.json": "5876d5aa7277383a6af67d83156928fdfe7e9825d87e9900ee2f358aabc3aa55",
+        "result_flow.json": "02dc65b33ce3a2577b3de06b8a9aa507315674e8304bb039b368ddde519fe9e8",
+        "title_flow.json": "1413129bd3159c09d243d700a57093a11975738677d2067fc1bea5db0e4e772c"
+      },
+      "split": "train",
+      "rubric_sha256": "1f37f006204cb7fadb96026a0d988cbb83ba58edc4b0ec845e19d036d1f60338"
+    },
+    {
+      "task": "shooter-wave-commander",
+      "submission_sha256": "00e7d46480348183058d04d2b4efe2ad374e4a63205bd37c3249dbb093651a9c",
+      "traces": {
+        "battle_shop.json": "7d55e7f03ab71eccce4001a9eace989de5e7b7c6cb04012d6d0b4b57a6196bc9",
+        "boss_wave.json": "a3becc09aa0a84815000df91ecd99863a19b5f07bddaccb265b343ed23672ae5",
+        "title_flow.json": "08ecddd4769e4c29284796e8002bf1e61d4aa2bc18830ea3cfb751431a25bbf6"
+      },
+      "split": "heldout",
+      "rubric_sha256": "6a107dc7889f387a6465547bb67c82bfd30fc571cd1298d82c38e2d0bc480880"
+    },
+    {
+      "task": "strategy-kingdom-cards",
+      "submission_sha256": "1fc286179a61b4d2c30363bbea231b970ee8ab398179d2d320329ced3a12b486",
+      "traces": {
+        "battle_flow.json": "eecdfe450e124b035c3d4267c3dbb9d69b359191c5ed7b9be2a5fa67dbe6b714",
+        "title_flow.json": "a8190f0a2d150a82d379fd87f12a507a92561053fe1b4fda6d689ea62973d3f6",
+        "victory_flow.json": "60b6ccf373f1ee448a7eaf7e0a8712cc21e449b933d9c242c83226c8a82226b4"
+      },
+      "split": "train",
+      "rubric_sha256": "e38b4f7283bb7b5179000ffed32ef5e430eb141b555f674769ac0f377b86b389"
+    },
+    {
+      "task": "openworld-necromancer",
+      "submission_sha256": "5e7869e410a4ca8914330d396ecc774007477e6c9ce4d0a2728cdb7510c18f88",
+      "traces": {
+        "army_management.json": "b25df42e21f899c56865870bb5847a964cfda1f16b334cd43cce2e7859aa50ff",
+        "battle_demo.json": "1d63bf6a663733fa011fd65a1564a80fcbcc2bfd33af3430967c0e277ab4a416",
+        "title_flow.json": "c72a597bbe3d7a544dfb1aa24f2cf1e3dceb4beec10c1413d61f616065dffa29"
+      },
+      "split": "train",
+      "rubric_sha256": "ddfd33d6c6a1da32b42be3ed3826d16cb0db1a0c9ca29588967717a2f3343b75"
+    },
+    {
+      "task": "platformer-ivory-beats",
+      "submission_sha256": "41473ccd5e7f3a499fc97089226d5fae8b80fcb318641da5cda9642c9ead9eca",
+      "traces": {
+        "sprint_run.json": "6cd36b9ccefb11d2127f25a4a5c269efa16d2c2755b5ea2f3ef720ed35f2da13",
+        "survival_run.json": "319a759feaded59e60c88a3fe5a14f8438e72175229c9ab399f63f190ecc4b57",
+        "title_flow.json": "4c01a94383dac7fa648e65a4da7f52352189dd06dea9b8e589fab31fe00e6022"
+      },
+      "split": "heldout",
+      "rubric_sha256": "d55681fa5beffe6e2763819cbfb11f927255d1d7e74db847e1b84604c3c7b3e2"
+    },
+    {
+      "task": "tycoon-pirate-port",
+      "submission_sha256": "9c4d531d063aa644e0f37605c5a919326b425191be61c5db6c07678b7fbf3087",
+      "traces": {
+        "navy_siege.json": "c38eaba9a4b1cf02a3888cd734f961e90f6ec01eaf9e77ea76e08fb2fa22205b",
+        "raid_and_defend.json": "be664e3c941573a6c3d951bbc45ccc0760ce7488e6cda2a331975e5ef3b72002",
+        "title_flow.json": "110c0798a229084124f9ae8c2eb1175660ff8d58d118b40967902cf602dfb89e"
+      },
+      "split": "train",
+      "rubric_sha256": "5694e086d49f4307e70e3dcc067764cf05d5d06ca9f354331a24450e48658eb3"
+    },
+    {
+      "task": "visualnovel-lastsignal",
+      "submission_sha256": "5907645d4c8f970fc4f5cba7f5145e8a2d692549be57c0b3c1f6a25dd176950a",
+      "traces": {
+        "cold_night.json": "d713f83ceb372ce21b5898736e6d65a04fb3728d8a20a9544b07ab52a81b69d6",
+        "generous_night.json": "b87b710bfb9db9464a3b98fb75d0c573aa7acf80c7dff6d89b69c6a25d145cca",
+        "title_flow.json": "ee9b289375199af41bbc9325ecdfc995b5526806faf885d25763f382200fc1c6"
+      },
+      "split": "train",
+      "rubric_sha256": "3f2c4bd04bb1b29adc2d25325e0a0f89c695b8d7a2c9bfb4a0bbf576a131423b"
+    },
+    {
+      "task": "roguelike-rulescape",
+      "submission_sha256": "73878727e4e4dcb3ca58c061a2cda8264c26960ef019b9ee8e1b5829e4e6a4b0",
+      "traces": {
+        "escape_run.json": "2acd3c12a2e5f893b3932d3805258579f12525765169a13796f421b3f8c03afd",
+        "rule_violation.json": "3f8a535c9584ae0310b8b3058230dc2aa886e840efaa2d5784cff27246106df3",
+        "title_flow.json": "2df4490376533ef8efecc0268154637a880bcadb61efe2c79385de21c7e24b72"
+      },
+      "split": "train",
+      "rubric_sha256": "766d378a3094aa6ea957c62532a87412b62bbb784da7d7be62c3c58174cd4590"
+    },
+    {
+      "task": "strategy-plant-defense",
+      "submission_sha256": "709cd78111973f74448e274c6cc73cb790a424a9a03e96b2f173a7d74945dbce",
+      "traces": {
+        "level2_combat.json": "11602ea9ca51d41d7ca89396e7df912995df15a59f0877f5febf5053657202c7",
+        "title_to_play.json": "52874bc076bfe73829b25a8909d578151223c5a1aaac3a58b9d2240aeb3ca206",
+        "victory_flow.json": "0ae7c07cc6faced037266259e28d0c1a89a27fcaed20680dd53ef8ee09480649"
+      },
+      "split": "train",
+      "rubric_sha256": "5db122fff5665c1816795d3a64ee2b5f10c7c704d38cc91a95d15e790ab9def7"
+    },
+    {
+      "task": "tycoon-potion-shop",
+      "submission_sha256": "6992fdce94d56c4a6feceec0511847d065338c48fa6d14bf6c220834d3b374d3",
+      "traces": {
+        "brew_and_sell.json": "1cae0dd3ac0ca1d69b1b7579f28e5b32a14b5e72e25693d96398623bba9b1592",
+        "result_screen.json": "70ce30f8ca1854fda5004b21ce69ebabbf18e0b558c2065a34123d79d40b1555",
+        "title_flow.json": "90c03a46a46bdc8d67210eae9a43e5976fd891e963f41a2fbba8564854bd77e1"
+      },
+      "split": "train",
+      "rubric_sha256": "fca794294ab1b0b2b01fc84cdbf87f9e7a51cb4ebaa6532d69082fe6760983a0"
+    },
+    {
+      "task": "visualnovel-pactbound",
+      "submission_sha256": "1a5b9466327d11a1011755dfdc2d240eee19f597c8e3154907d06344db8dd627",
+      "traces": {
+        "monarch_ending.json": "c8e657fefb8cfb7e75fd800b8f6b23f0c32db19061bca34c1aa032382d40b842",
+        "title_flow.json": "1b1f451e7893482b71fa86a77cdd11184a5eee29dae29a67ea0fa3afb0f5837a",
+        "unbound_ending.json": "c9cd47324976f951462a7d7aadd9a871aba6d9208f79e9983410830e3c866726"
+      },
+      "split": "heldout",
+      "rubric_sha256": "68de73396d27a9dbb8f092837c95e0a9d69342e983cb02d240b1d39947831961"
+    },
+    {
+      "task": "openworld-racing",
+      "submission_sha256": "052a3a10232ec581b93d6c06edee2f6ecd1c88df68b6bd05a739d1815b4e5d88",
+      "traces": {
+        "coast_race.json": "f54c41b74add2d298dfea17a373789d07bc6c3f2e167ec51e170f2905611cf0e",
+        "result_screen.json": "8684eac9d5327051f5530409bddf1570374296d52108442d1376ccb6771723a3",
+        "title_flow.json": "f5d70369b2fa24bc93bdd015527c728e255d887e1bf0563fe21a86675cc3fd69"
+      },
+      "split": "train",
+      "rubric_sha256": "eed543bb163ea1790070b3ed802bf91c78a350ba6c89ec76480a900d62ceb6f2"
+    },
+    {
+      "task": "strategy-puzzle-magnet-lab",
+      "submission_sha256": "92717a77f3f0e872c178bb8723af4cc31facbb8835a334611ef87ccd72581887",
+      "traces": {
+        "explore_1.json": "e36b137cd2114b8f43dc5e1d9f53ce5a30b080861e9be68800e6be633d9bdf00"
+      },
+      "split": "train",
+      "rubric_sha256": "36219bafc1ed118f595e039f934ab0def15ddaccf55d09775ae8333d38774268"
+    },
+    {
+      "task": "visualnovel-spy-handler",
+      "submission_sha256": "c24e9a2b2ad4048439f5d24d07977f89ce8dfd192b26ceab15b0126e88141568",
+      "traces": {
+        "explore_1.json": "9e557a41f0eb75ab52721222a329da87352989b49086c2a640ad62e1bcf89728"
+      },
+      "split": "train",
+      "rubric_sha256": "c1ebeec774ada0d9666ec1b236a8fdc3b31b1ffafca7c8802b09306909699d98"
+    },
+    {
+      "task": "openworld-seasons-witch",
+      "submission_sha256": "d3bed47b0eaed17fc871566ba66abdc8a798ea96b5b3b6609592817d3dd1119a",
+      "traces": {
+        "mountain_final.json": "e390123f8100170a928eee4e92f4ab3f7196ad1a70c5c14ac7c37909dd6ac2ef",
+        "quest_flow.json": "14d9b9ca238a716d7402ed4eafc6f0b72152af040c6152325674eb2d9ddc6131",
+        "title_flow.json": "dea8970c89118a2e362b1320ebffe3d4eb84867c1c81ddc6917a9153107b74c8"
+      },
+      "split": "train",
+      "rubric_sha256": "737d05dfd4db03c04e31ded68d46a1b5e5f49ff3d122745b778073bb835a9b8f"
+    },
+    {
+      "task": "platformer-meat-gauntlet",
+      "submission_sha256": "b807f2f2bbf361d6b32c7bd991bd2c1b52d36e3697cdcdc1c28a3353c891a866",
+      "traces": {
+        "death_retry.json": "62c1406898fbd61109305e89a29fa2465be367486e260fb7ea1b624698f02743",
+        "level_play.json": "ac0a7a028cfaa019cb4a54dd9992943638bd770b057fa244692045c3e2c435f1",
+        "title_flow.json": "17d144d2f5a012e240fc67859fa1841affd3ee2e3b0663bd22576a4a1ba38b89"
+      },
+      "split": "train",
+      "rubric_sha256": "d06abbde31f7f115db90a102dd597a5ed36a2353fae42fe484e57b1dd4adb357"
+    },
+    {
+      "task": "roguelike-spelunk-depths",
+      "submission_sha256": "71ec8b8d0d9d47c09c289fa26b58187c1c308e4a4e8427d710b8863863fdbbe8",
+      "traces": {
+        "combat_flow.json": "48dab9cb2b287969262dc244cdf08c1f17b4826d13f2656ee3a287b0ff03cb76",
+        "shop_flow.json": "a8d191accc32718a4aaa1124f856b49501f83c5feb1bedd569d98b6c3fdf0e36",
+        "title_flow.json": "cf866ebd66e242761f9b0cc9068252d05ddfb2558b0b4c95a5f6db8b446f9074"
+      },
+      "split": "train",
+      "rubric_sha256": "00728b113bb2f3427b81d4818e2ccaecb1ed28d385f0792fca463a4178afa40e"
+    },
+    {
+      "task": "tycoon-space-colony",
+      "submission_sha256": "9b0735f9ebf51d325404dd0a085c05dff3b86f47e8547619fc2f1840131eb337",
+      "traces": {
+        "build_and_survive.json": "15f47433685898b5a92cf1bece0fcd8ebc57a4281c85ded44d25fccd235046d6",
+        "meteor_crisis.json": "0dea3bf16c3b978cf13a747d8b830e0a430e49c1ce205af24bce13b7b6b47c73",
+        "title_flow.json": "a69eda634c6de92724f6fdb1c4f51bf270ac1aec123063bb68838217f78e3ab5"
+      },
+      "split": "train",
+      "rubric_sha256": "d34aac0dfee315283d098c61aa223bebb6f60ddd736f696d05d5a84d7ae3967d"
+    },
+    {
+      "task": "visualnovel-time-paradox",
+      "submission_sha256": "62c45b6777900ed9bfc4399d8a6882ac67815bee4b7cf7394a0966daeb3d47bb",
+      "traces": {
+        "paradox_run.json": "9333fb2fc3c030fcca989ed54344baaa5f0d231d531598f18531650786158dec",
+        "stable_ending.json": "78b6ce96ce41a491dce30e84152fc169c65e9fbb95d8b38184931ab9dab8876b",
+        "title_flow.json": "1bc0cf03ed33937c9252b32eed99c50ed067a254167b3de149211659d67dd2ae"
+      },
+      "split": "train",
+      "rubric_sha256": "c68d7aa41368c5ba2968449ede6570022c5f069d7301554bb32f39b3aaa0e725"
+    },
+    {
+      "task": "openworld-sky-islands",
+      "submission_sha256": "fc56c09e508b8a3e42feac770d691b471b8d813ec9d7aca2a489c46b07e69db0",
+      "traces": {
+        "boss_fight.json": "f20e732391fb5d7b92ff3d0bfb537b1e0f9967b9fa62c608e47d7dcf1059ee9d",
+        "dungeon_crystal.json": "512d73f01128e9e2318cb07878a055f18302f3ed833d0333fe4b504aa17b4754",
+        "title_to_glide.json": "9c088c50b37b1451571259206aaecb95fb156edcdc269ff40c2ca0e401c85c65"
+      },
+      "split": "heldout",
+      "rubric_sha256": "20b14f4ea317594f59d545c9762c3997eccf976bc67ca55d7b8c79a3cdfb457f"
+    },
+    {
+      "task": "platformer-momentum-lab",
+      "submission_sha256": "90aa1fa0898d3ee9a469b01f6a057212dc922f43544008e9cb626e44a1f2203d",
+      "traces": {
+        "level_select_flow.json": "66c508ee4d5ba334574671e4b43892e7acd5171861cdbd4c0fc5bf059a4cfbb6",
+        "title_to_play.json": "af42bcab698f866926e736025de6faca589281e9294a94cd72b267c6d22f399e",
+        "wall_jump_chain.json": "676bd0d6113abdfa52e9a03b7542dbde4c2877086d46ee3c7f0f698f293433ab"
+      },
+      "split": "train",
+      "rubric_sha256": "940a0a79a961708c5f0977de77e3b4c90799c64d8091e34677a0adba033ff0c2"
+    },
+    {
+      "task": "roguelike-train-heist",
+      "submission_sha256": "2000ebb6903070839f25457a6f85f76eb4212ca26315c06d0bbc831f41a15da9",
+      "traces": {
+        "combat_flow.json": "d0b011e2c833159a1f64074afca219c9f5d7063870ceff63cb6b5840feab161a",
+        "market_flow.json": "71017b57db04aa622899bc9533f310f7aad3a8e5b62a094c3c42ca8682781bc2",
+        "title_flow.json": "9c784f5d14133174383bdff7ff3fdf0fcfbfff42c6a61bacdecf964c6c4c54a9"
+      },
+      "split": "train",
+      "rubric_sha256": "1f2deaadf01576adaf9c330cb6047321e7983a4dd1fadfc562e9da110036a142"
+    },
+    {
+      "task": "strategy-rogue-joker-poker",
+      "submission_sha256": "3929815bbe4c488e02742759823c03b8a579e57c4146d31c542f14d7e20f2691",
+      "traces": {
+        "boss_flow.json": "d8a162c104126dc072f95109e5772387c65e9ef4c0c8b55cea48afdd4186afea",
+        "shop_flow.json": "1e4c4d705598f7a6de9089447682b4643369bfc61e25f62610c7f616e591ac8c",
+        "title_flow.json": "523128da0796aadb1f09bfa2fac8e683b3a178a08465a0c8eac2c144cc40efe1"
+      },
+      "split": "train",
+      "rubric_sha256": "6e94602f5043c7b29a8b3f3c62ef14b635c142ebaa93243c55861e0e42d052e0"
+    },
+    {
+      "task": "openworld-submarine",
+      "submission_sha256": "4193ac5d4c3d10c95d582e8ffd69c4cb57e3f4d7a32d83ea2b849279b8d28c22",
+      "traces": {
+        "dive_and_salvage.json": "1ba598510c7466ca0b0463f2cb649aa8968d1d8b524ae1d896d9e53b95fce076",
+        "title_flow.json": "40c2d2f7f956450ec4a4495e86b89d5c759bca1b37c4340037ccb47ba5f25bd2",
+        "upgrade_shop.json": "efeb42e329d420c09045b33828513e7ca04a321546271236635d29d0a9c81a69"
+      },
+      "split": "train",
+      "rubric_sha256": "e12683d9a9f7dce9b988c405712952e72514d0b1fe8ab2c8d86c95c8ede145c0"
+    },
+    {
+      "task": "strategy-siege-engineer",
+      "submission_sha256": "f2c4ea3abcf75a204e0732d7cb8e3877c85c4b6ee9e88a9ca6001fba881337d1",
+      "traces": {
+        "drag_aim_and_fire.json": "f89ee035e2166ec4c1240004691577848f6228b93b0312911bc7ac0ad1367199",
+        "level2_wind_and_armor.json": "cddb66dbefa6157f8804a90e720bae56a4cb648647e75f170aa313045f91ca75",
+        "title_to_first_shot.json": "c5659644303d4091218fed0032df4a5350c93e88c528c79e35c125b9c87f5090"
+      },
+      "split": "train",
+      "rubric_sha256": "5a316c302ff937ca6f3d92a59fe455fa33a258f795532767a64885e8ca64c135"
+    },
+    {
+      "task": "tycoon-tiny-factory-foreman",
+      "submission_sha256": "0f7a2917b67809e4f1e066b313feb330854cb6dbc61315bbc65c99654bd62835",
+      "traces": {
+        "build_line.json": "1e079584778aabcf0ccae79a9bcc4e3000b2d7a87531cc107517d0921a38dea0",
+        "title_flow.json": "d7a83a1e6b9a46077291e0dca8495678c88c4947a5e8ca9d4d61f215b1d0e1f4",
+        "upgrade_flow.json": "3d218973d02147c01c0345141d21d18fd276880e28b809de33eca27f4ab232ec"
+      },
+      "split": "train",
+      "rubric_sha256": "9d067c79b7b9ffb5a82bb017229443e2ac4f01a41ee7e54b00b9fb75b2654942"
+    },
+    {
+      "task": "openworld-survival",
+      "submission_sha256": "88e71200a46acbd134dfb04337b16d1367f392b6499518d8c8b83b155dbfa5b5",
+      "traces": {
+        "craft_and_build.json": "3b471168fb710071f9b8934ae1dc3a87a44e4a826d26ba80acbd63eee9dde781",
+        "night_survival.json": "2f5d69225302d1e80aa79e93bf8f5c0038caf72ab360e822f4fda555d929a016",
+        "title_and_gather.json": "bcffd1e85d9462dd2d72846a8be23937f44264a0d9574a7416d9656d2aedd1e8"
+      },
+      "split": "heldout",
+      "rubric_sha256": "730b4937515340948b5c12ab5b082b7fc8795bf2c043402a15b11dff923086bd"
+    },
+    {
+      "task": "platformer-shape-shift",
+      "submission_sha256": "dc61a20373116a0778cbb8a95287082f80a6f4dd71ee268d5a3a68de8060b8e5",
+      "traces": {
+        "cube_play.json": "da7aff600511c97c694640e557dc92a33d89b7fd2b2db9d74093e22c765c8a46",
+        "sphere_play.json": "78730743a6dfdfeddd04b9ba629e0d64cc2c98cac587e80e40bdee5c9e2f8bf6",
+        "title_flow.json": "fcec42913cef684c1450aa36105a5528aa22c963e8286667a4b549128ba42d21"
+      },
+      "split": "train",
+      "rubric_sha256": "1cb64f89c92e72919ac6582d16ecb25de1c1af06f13be5eb518389ecc9a4ac0b"
+    },
+    {
+      "task": "roguelike-word-spell",
+      "submission_sha256": "b6c31e5b845a1585f2e1c122165043eb936d69aab113f981183b82be1651fe77",
+      "traces": {
+        "combat_drag.json": "f30b25c798b38a012f5ae20f562f5c2a445da849317bf52d3c7a17b9435e76d9",
+        "reward_flow.json": "96af0376415a50dabc5d3d691d78f97a12a3557c371a4497468d2d56fe2fcd6d",
+        "title_flow.json": "cb1973b5fbff197f24226a332c1f660b16e0f4015e52a1ba7475c747b6b1934f"
+      },
+      "split": "train",
+      "rubric_sha256": "8bb66b0a8a447a62b6fbf91ef0658bf466b37a4b5e2497d0eaa7cf95b5588dad"
+    },
+    {
+      "task": "strategy-signal-rail-dispatcher",
+      "submission_sha256": "aee5c5c264b72372938376902351571ed7b570f3b3d26c55a54a6a2140288229",
+      "traces": {
+        "result_flow.json": "5c560dcce5b9da903fc79d9ca9b65470cca7d650aae194451bae2a27fe08fb05",
+        "routing_play.json": "2786692d82e27c2cc5a41f3274f98046474740f8d0730f2f5e789c225964468f",
+        "title_flow.json": "c195790ac7e76a4e5865ece46e5b4b2895323c7f1d557f21ffd814e184bce843"
+      },
+      "split": "train",
+      "rubric_sha256": "9768f0f0915b95602ec4e825e97e87f38ae4a24f033e4974752a3f1999fb5ddc"
+    },
+    {
+      "task": "tycoon-trading-caravan-tycoon",
+      "submission_sha256": "e98a2522970c1bf2ea1cc574c141bf062028469ce3ebba7e0daeee4f90751c57",
+      "traces": {
+        "route_and_arrive.json": "fa5a7ce77e3a10c03880f4a799e5dbc9f21190470378737fc05f370e8d3cf8fc",
+        "title_to_first_trade.json": "1dbe337705d728833c1aba1472f10ee81a9050d7dc497c2c2d815f9be4462169",
+        "upgrade_and_victory.json": "e035a1f02e737262003bf1a63243141723174694609441e476e858bec5153f46"
+      },
+      "split": "train",
+      "rubric_sha256": "be816802660106ac902e73533879105ad4b82a3d5d6c7f731f9ba37bbf40b37d"
+    },
+    {
+      "task": "openworld-time-travel",
+      "submission_sha256": "f87d08465b5487e74b042c544355f6fecb11df0cabbc53e56d3f82d0e2485b64",
+      "traces": {
+        "butterfly_chain.json": "9b9e3ce327021788d9c49019d3d1df1a90e62321dae625f8d0e83894a8e87513",
+        "paradox_warning.json": "eee18f97486e5301fcb7c4614b93f75d247bd0ae5dc7b6bfe333b0f84116cbc6",
+        "title_flow.json": "4db877a0261e5098e6257f50b5d30b8527c077f7b4cdf4deae7cb723efe59dfa"
+      },
+      "split": "train",
+      "rubric_sha256": "e53c1e5fa4672a59b78e34d9754f7ff1941b18a720e4ef0eb6dfaf6d2a51fa04"
+    },
+    {
+      "task": "strategy-skirmish",
+      "submission_sha256": "a2978250a5d69ee5b8ca57b5c6634fe1d1980a646ac80a47a7fe6381439bbda3",
+      "traces": {
+        "battle_combat.json": "9b9d8372b0fe7494703156b58ebd14a168bd84725059ab960bb136f0052a2c49",
+        "result_win.json": "766f250976ed81f13c16fa3b72ac6d403a48c82f4190194ac18598ea8bd29b41",
+        "title_flow.json": "474fb2ae7a2ec6534b755c4ffbe2e827fcf95ffea1d513a9e11618058873deff"
+      },
+      "split": "train",
+      "rubric_sha256": "cfa488711887f1525cf7b263c0834010de29105474c9e86f0bd390be80e617b8"
+    },
+    {
+      "task": "tycoon-wildhaven",
+      "submission_sha256": "94dd6ef3941b9401d918692c208329d9dbfe713e463ebc7bd315afaaffe428de",
+      "traces": {
+        "disruption.json": "9167250048337095cc54ce404b1414fbec1a3bf9971b7eead89a65e8c7f34173",
+        "season_shift.json": "effc64456b7545dd2f10ecae8957e06b8cf77039b3f332f9cae0388b40ea4d99",
+        "title_flow.json": "3632d04309edb89218e2547678b724105051cc259675fd2909efc367331d2148"
+      },
+      "split": "train",
+      "rubric_sha256": "29549d3be81c4a867a1030dd3dc4fe4e8a0b917910aaf7830ccd1d079d2444df"
+    },
+    {
+      "task": "platformer-thunder-valkyrie",
+      "submission_sha256": "494bec8a93111e45553e3b7f22b5766346c06c46d7a85ff2ef11b2f6d3247baa",
+      "traces": {
+        "battle_dodge.json": "a57e9c56a43a03c3085217149f12d65fd1cef1e5f5fef9c0a302a5bc6d4399c0",
+        "boss_fight.json": "80f53f46b9e64038ebb89fa5712c860c18a1fec3a95d35570e384842b2046c03",
+        "title_to_hangar.json": "9d5960439c515d4ee14644658b7db8ada20d0ebab79f8519b3724c17e342bd80"
+      },
+      "split": "train",
+      "rubric_sha256": "bc2e5d94437a17b40b1a24df9d5362a12b2110a6cfa9c9711b06c0b0322d34bb"
+    },
+    {
+      "task": "strategy-spell-tactics",
+      "submission_sha256": "2c1170c47721a12fbef6e390f7a8627b9885e0baa5e2f98d39393e81334606be",
+      "traces": {
+        "explore_1.json": "916a5bcfddaa75d4840acfcdd86e76eaceebab2d3f3daabc98b8f454b5debf83"
+      },
+      "split": "train",
+      "rubric_sha256": "483002e5d17e747056ca15c6820ccb31cbb717d76a5e49225f12035dd6733a2c"
+    },
+    {
+      "task": "tycoon-zoo-keeper",
+      "submission_sha256": "08a05b11278ee92e89c61550830797c6e0010fc3860a0e30a4115bb73bfe362f",
+      "traces": {
+        "build_and_breed.json": "7d0497d0bbf8ed71dd44a435012e67e6031f7c0430c55273640b65aefd3f48af",
+        "result_screen.json": "9452e51e613fafa775a263b4689765f5b698653d811b2b70f67274124d8d2b1d",
+        "title_flow.json": "97a7e0732b6147790d0185d0ff934cad140c66f1fab2fecd4408575f231a5902"
+      },
+      "split": "train",
+      "rubric_sha256": "13c8588a1862d51cb52d3feb1d39f6f70c1605c141f3fbbc8ab0cdc2be59c14b"
+    },
+    {
+      "task": "platformer-time-loop",
+      "submission_sha256": "cb869511abef578afda521b873858c63ae08a89a1d69cd1e761e4de00be9fc31",
+      "traces": {
+        "level1_play.json": "68a951c1e26f5c8430f91d0ad2e8d3b57476e2f4a7ea35f57e6f966e55cab9c1",
+        "level2_ghost.json": "1dbb15be2c859ce4a1405933597b6460a7022954f01aec701a759084f824737e",
+        "title_flow.json": "b480725ba0752b25dae31a8bbd6c1a1d7a4ccac6626e194aa653631f52b641d0"
+      },
+      "split": "train",
+      "rubric_sha256": "c70b5ffcdca7ed47ac568457d0b1f6753a8da3708cb2f14b9d8f7087a9d418d7"
+    },
+    {
+      "task": "strategy-towerdefense",
+      "submission_sha256": "499458dd34b287df1158632380bbf5fa330dc788a357ce3378c3c4be8efc0711",
+      "traces": {
+        "battle_play.json": "32ec49f799efb7b94027122725faf12b73cddea52f05761889afc74c86d0b406",
+        "near_victory.json": "caea0f5b88b24c30c472826eac303d1bac13a61979ff0aa1a92530ee9fad557b",
+        "title_flow.json": "90daa3c34431646cd9fd03515518ddb361fc4b9d1b2c3a04a8336a0a002de348"
+      },
+      "split": "train",
+      "rubric_sha256": "a690d569641f4ab7aac5384e25e6a368dfe8ecd4e28afa66d54243ed9c4fdd4f"
+    },
+    {
+      "task": "platformer-vessel-of-hallownest",
+      "submission_sha256": "d2a48daf26ff8233b0e16d49ed1a27a53ba3379b6325639f10d5a2ed86fb7430",
+      "traces": {
+        "boss_fight.json": "39e907b90821499aef8cf117d9c3baefa3ae08cb4309297ddca6276fe9184bea",
+        "combat.json": "838fa3085a21043b88c36f619acac357737d697c7c6c208552bad0d30cbd9965",
+        "title_flow.json": "dccc60a452cd2023b46d944e04fa980150a7cd30055b5a8d366d3cf9a1f4cf6a"
+      },
+      "split": "train",
+      "rubric_sha256": "4c40d52a1e96db2f04f463ed111b5135ac71dfdf02c7560c51c9d362200d08f7"
+    },
+    {
+      "task": "platformer-wall-dancer",
+      "submission_sha256": "b5b501eb3473d3d3ac8742f2b38e5cb495d9fc2a8ee685eb921978fd61805705",
+      "traces": {
+        "chapter1_play.json": "88edbef53e4496e3cf8db750e8d1fff03af36f1b7606f7dd95a229e5d3241999",
+        "chapter2_wind.json": "63ece4375b6650449a8462c9939844e6db8a9d3bc4243e3169b44f18544abf01",
+        "title_flow.json": "e9b0f95c4d60f5a1caa8e8210da3694643b43b94c39ac05023deec0681ba54ee"
+      },
+      "split": "train",
+      "rubric_sha256": "4789be965609b1689a210d41aa52ebdc72826eccc82033f42654c3f9523b2d00"
+    }
+  ],
+  "policy_sha256": "a3ac990c35b1b115f96c7768d00bd873e908a7487de37086c076a182c6ac379d",
+  "registered_public_scopes": [
+    "cardgame-inscription-dark",
+    "horror-lighthouse",
+    "idle-dungeon-guild",
+    "idle-factory-planet",
+    "openworld-necromancer",
+    "openworld-sky-islands",
+    "platformer-cozy-harbor-delivery",
+    "platformer-echo-climb",
+    "platformer-iron-vanguard",
+    "puzzle-circuit-wizard",
+    "puzzle-rule-rewrite",
+    "racing-rocket-trials",
+    "racing-terrain-climb",
+    "rhythm-dj-arena",
+    "rhythm-note-highway",
+    "roguelike-dice-throne",
+    "roguelike-ftl-voyage",
+    "shooter-sky-duel",
+    "shooter-wave-commander",
+    "simulation-air-control",
+    "simulation-news-editor",
+    "sports-skateboard-park",
+    "strategy-spell-tactics",
+    "tycoon-pirate-port",
+    "visualnovel-detective-noir",
+    "visualnovel-time-paradox"
+  ]
+}

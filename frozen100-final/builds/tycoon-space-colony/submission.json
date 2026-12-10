@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-space-colony",
+  "files": {
+    "assets/authored/asteroid_field.svg": "5f416b480589ba05a8c4a1a2995caef178a39a66f7a0744ce945a0e02544bd1e",
+    "assets/authored/asteroid_field.svg.import": "543a39ac3424ae4d1c7fc111a2dedcc503379ac5b27a875c0ffb3111ff39e569",
+    "assets/authored/colonist.svg": "d0f22139b94032e7d371c651f19132759ba9e1024954d55c340dfea1a6345150",
+    "assets/authored/colonist.svg.import": "648b79d6fedea4b5d8a8f4c72a2c0d28e5e5f6a81760941c74813f90ff4ec71f",
+    "assets/authored/lander.svg": "4d34cd9a8d347a28e9b6ceda73871cfe4af69098d2d82fcfbb0c39fc47c83fe7",
+    "assets/authored/lander.svg.import": "817b2920bd7baa7c378bee09da06d26da7332fd2782ad08cfc0995c7c2142597",
+    "assets/authored/meteor.svg": "c8cc101466ffbe1f0f8432b0d8d83982f3fd53cce9b5a6512a8c9e0c57bc224e",
+    "assets/authored/meteor.svg.import": "5def2ea72469ff74dd9442cbe2a5f9d21e3f39fa3c1ce79850ae7a47050253c5",
+    "assets/authored/module_icons.svg": "b0803633f3768dde111436007184fb7bde9a8a571e66e84122b47b984f54d3ab",
+    "assets/authored/module_icons.svg.import": "ee63e1351d0012b960b2365537ada077cdbaed3ed5338ca30d7d46c9248de34d",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "6241751365a031f0fffdba0c967aa9af9ae516d1884387f97a5c6a4c865775f1",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "4ff706c63fbb35ba37f84d6db23fe0267695e8bfcbbd714e8fbf1b53683573c9",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "62e5fa571722d33dbfbddc7950f0321f146efd48da41ed6f20ab4e59c5bda25a",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "7724de067864d6bc01f4fc20de41c5b79dc43a40a7d96184c3c639f5b95ba8fc",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "3c3b0074a9b56d589568855b546fb79440d10d15b63c6f785e134791d8efc304",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "14079fcea6846319e5a44afe144dec6ea77f2734ff80b415c787370feaccf2de",
+    "demo_outputs/build_and_survive.json": "15f47433685898b5a92cf1bece0fcd8ebc57a4281c85ded44d25fccd235046d6",
+    "demo_outputs/meteor_crisis.json": "0dea3bf16c3b978cf13a747d8b830e0a430e49c1ce205af24bce13b7b6b47c73",
+    "demo_outputs/title_flow.json": "a69eda634c6de92724f6fdb1c4f51bf270ac1aec123063bb68838217f78e3ab5",
+    "Main.gd": "e4ed1e356eab6b791ece6ffc44ee417dd88dff90a92343d3f730358d1a6893f2",
+    "Main.gd.uid": "fe9fc53fdc3c31e78c5129aa64a063cc7ce6a554cb1035159a369962d4830f5d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "840d7386baee600f88cfd692a0dd32cc6c62224185aab412c2b3d5336d01f833",
+    "RenderKit.gd": "53702c195c5d49fa08e28903a3d863aad737659fc8a8753fbe556b48eb301c36",
+    "RenderKit.gd.uid": "893627a3096e4e156a41d1caf18feb6b59e59292e9ebc0a197d92f2dc6c819e9"
+  },
+  "traces": [
+    "build_and_survive.json",
+    "meteor_crisis.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "build_and_survive.json",
+      "meteor_crisis.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

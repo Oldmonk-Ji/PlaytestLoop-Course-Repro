@@ -1,0 +1,46 @@
+{
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 20,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 470
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 140,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "T"
+    },
+    {
+      "frame": 280,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 340,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 400,
+      "type": "key_press",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 460,
+      "type": "wait"
+    }
+  ]
+}

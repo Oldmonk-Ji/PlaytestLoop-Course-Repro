@@ -1,0 +1,49 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-puzzle-magnet-lab",
+  "files": {
+    "assets/authored/core_orb.svg": "44d1d41e32e193c3be9ab80166c7639c15185b8049e229159861fc9f666ffb37",
+    "assets/authored/core_orb.svg.import": "10eb306f5b8092cc94297c0108fe67e8def530564f2ed56a67529a12ec743cda",
+    "assets/authored/exit_gate.svg": "9aee2e511e809e322f975fb03eb81cb722bd9f3a7aec92d7a1908869250d7842",
+    "assets/authored/exit_gate.svg.import": "8696f2e4dd28b16a049c2acf439210810f3274b3d7ef2cdeea3db65dfac16f97",
+    "assets/authored/lab_backdrop.svg": "c46f76521207afa8209b8070f9186d2583b859e404bccbfceddd526d6d23b99a",
+    "assets/authored/lab_backdrop.svg.import": "28d3af6b1fc8df9b5bc5b1e1dcc9b841c1a71cfb3a3d2e72d69040473cfbfb3b",
+    "assets/authored/magnet_crate.svg": "9af8386978c8f8a3bcfeb9ab4832265819bc84bc7ed0722716b18daba8930107",
+    "assets/authored/magnet_crate.svg.import": "35a3ede85b38e7b14ba681eaf8b90475a6d8267fee448d1e7f7090a80e6d7412",
+    "assets/authored/player_rig.svg": "66274e4c8179623270db897635736a3a5107796c8aab883861dc86797ff92582",
+    "assets/authored/player_rig.svg.import": "5d6f1f65450c93bd399c723735b162c2451d9ecf820d0147e5ea041e4cec5aa0",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "6e92aa076d4185eabc4f050a0db954e80f3d10d80ff759922bb4282a417fd0ef",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "1b9859c65a2f10280d7907055787c49feb454a0d2afbc4b72ba47ae5aac8ae8f",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "12da5c3225258d821185716249360664da2fc67e138370af32a3a5dc4f641c77",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "f5da30b2283c7a82102f31e11075dcb4fdce09b22c1154a463cb4dd2331d2766",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "d146aba8dadafc408536dc17cbeb897f0edbdffd976c4c25d9b8d8d3846e4769",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "23eca56ea017b4938e5c26992c8e71a76723db37075fea43a856104680a6c949",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "c9169460baa624c5580ac238daac00a5e85d7e0380401d898e917e9526bc5fed",
+    "demo_outputs/explore_1.json": "e36b137cd2114b8f43dc5e1d9f53ce5a30b080861e9be68800e6be633d9bdf00",
+    "Main.gd": "a7204e0c889c5931f64c47873f591c8a78e5e8e4e181bb3fd968347ab620425e",
+    "Main.gd.uid": "3733e6ad7ce23c5d2885ea796d00f49051bd3487bbd8fbfdf2e148930ce5c207",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "3191c793a32aa894e695f35e3216402cd4a60dadf3485310677c8b6cba93cea4",
+    "RenderKit.gd": "88ee668d370b50886c667830fe66f1a9eb403ea0fb0cf4340a12bd38b82c86b8",
+    "RenderKit.gd.uid": "f29c7c04fb11196de9dd1f9054fd62a4620171e832af7fdf5a0bd25c999a01f1"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

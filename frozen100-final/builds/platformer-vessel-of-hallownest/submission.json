@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-vessel-of-hallownest",
+  "files": {
+    "assets/authored/cavern.svg": "e6b3d1f4814ef9232fa691b37228d2ae7a85ee91ddf33bf277d0c76a3ea3671c",
+    "assets/authored/cavern.svg.import": "5813bf34265e2cb35ec3e740169a2d3dafed2588d68b8d43e849c359750c3600",
+    "assets/authored/husk.svg": "d828a0e4c23f6f0b094b363c588c5b4de6d64a6e04a037e504c026f7140e18e0",
+    "assets/authored/husk.svg.import": "27877f75e93f856f957253c0a87e00eeb5612d7de4b9e8e7897c336d04854369",
+    "assets/authored/knight.svg": "3cde9667a0a08e59c8eb395a3740c6271d760308029cdbb7d543e98be391977e",
+    "assets/authored/knight.svg.import": "1b65034334f93b0d343b87c7ddf4a85f152e6f43c108509079516ad1f6ef7d59",
+    "assets/authored/map.svg": "f6466b4656f21534b550fc48112b60f7bbfff0c93965939bcbee958163815544",
+    "assets/authored/map.svg.import": "6203a767172f6b6927df832653840f32cdb4378dd85a299687024884cf4baa93",
+    "demo_outputs/boss_fight.json": "39e907b90821499aef8cf117d9c3baefa3ae08cb4309297ddca6276fe9184bea",
+    "demo_outputs/combat.json": "838fa3085a21043b88c36f619acac357737d697c7c6c208552bad0d30cbd9965",
+    "demo_outputs/title_flow.json": "dccc60a452cd2023b46d944e04fa980150a7cd30055b5a8d366d3cf9a1f4cf6a",
+    "Main.gd": "61fac8f112625432898823b68c2b03808a6fd528a42bb7671693e7b7a66c8328",
+    "Main.gd.uid": "58a7a3b28f67026246f46b8eaa376e14c9cda71ee7605b59d04c97c078d7e47d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "518af863e2f219bf2410bce6c64f4738f411f650e052f1f9a77ea7c59156f8dd"
+  },
+  "traces": [
+    "boss_fight.json",
+    "combat.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "boss_fight.json",
+      "combat.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "simulation-kitchen-rush",
+  "files": {
+    "assets/authored/chef.svg": "7b6a5f61f17c3785583bc6a7c7e87701978e5b3989c7400e1657c3cad6e2e028",
+    "assets/authored/chef.svg.import": "f83f93ecf4fa1e558fd97470d100e3b18a228d421d1b1dfe715a9addd7f0dd20",
+    "assets/authored/order_ticket.svg": "27a29593cf553483219ea6c6bea0a3a83ad6f57844931cc320e31af07166e53e",
+    "assets/authored/order_ticket.svg.import": "9535aa41bb5cbc1cb16e45445e96a785f1290fdd00b67fc21c480d50db0a80ba",
+    "assets/authored/station.svg": "900704b8ea4145c49ddb1c22c08ff5f10f33848969fbf7c260a393c6f1fb1f9d",
+    "assets/authored/station.svg.import": "8b73b3e5e4e1029dfe90b95f3c6b0b85b8a32c156ceef249fa7e01730bdf569b",
+    "assets/authored/storefront.svg": "a5b75e1675ac27c6b885843061acfa7085d24f3d479486cf242b6d9ee5b1651d",
+    "assets/authored/storefront.svg.import": "e400d9b108be511f2e27e411b6e7069668d9cce75cf16c323f552a80213469f8",
+    "demo_outputs/shift_play.json": "50715ab4129359762672778c635899f91cb163d46a2c7fc2a98c2eb8a72b2614",
+    "demo_outputs/shop_flow.json": "9f7176f92c58ea07f953ef611f7a587506ba663af3ef9b26442b2c1d29989371",
+    "demo_outputs/title_flow.json": "d6af928bb2610242823d360849056dc757874adc2a4029ca51195a7e86bc62c9",
+    "Main.gd": "1505f3a549fc99f4557f98923a969215492fefcd0bbe978abf8ac4bda6a1502d",
+    "Main.gd.uid": "e9dcf1ec8bfa5b568128ccbfaa59ce3e74314b9862462a3edf93d43c06a8506b",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "41706cc464b08df33d3d0f156b90507abc0063a3d1efd26709f2cef6ee8db39d"
+  },
+  "traces": [
+    "shift_play.json",
+    "shop_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "shift_play.json",
+      "shop_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

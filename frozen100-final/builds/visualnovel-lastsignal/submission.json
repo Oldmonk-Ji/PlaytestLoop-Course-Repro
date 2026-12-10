@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-lastsignal",
+  "files": {
+    "assets/authored/caller.svg": "17b41732ae77e68d9c7bdb6e76fef3b3617fa95588e09a3c4a088533d4af11cf",
+    "assets/authored/caller.svg.import": "9eae619937cd62130f2f14266fd3b7f8f0bd76c52eebbdfb0bac58e20728b2d8",
+    "assets/authored/dawn.svg": "29ce24e19b8a6585075f893a64272e26d8f8cfb83fc4d632b8b4446dc87c2a49",
+    "assets/authored/dawn.svg.import": "02819d1f55672d35a5dd1e5571e282275ea6d81db297a234b6ca61a42499442a",
+    "assets/authored/radio.svg": "e1c0b116a302a786e74f909151819d41b9a222556060d726b21d21132614948e",
+    "assets/authored/radio.svg.import": "4f0a69239bc3d2f339cfe99392b5ab705a5cc4923b3bf9a2772f0820d6b6679a",
+    "assets/authored/station.svg": "46453b50052758b49446ec6a4bedfa5c4fa250f9735b609dcc4f623e93f6ee2b",
+    "assets/authored/station.svg.import": "8a75d85c7a6e5cb5c321538018b8de701ded0cbed1a23512748088297a6a51ce",
+    "demo_outputs/cold_night.json": "d713f83ceb372ce21b5898736e6d65a04fb3728d8a20a9544b07ab52a81b69d6",
+    "demo_outputs/generous_night.json": "b87b710bfb9db9464a3b98fb75d0c573aa7acf80c7dff6d89b69c6a25d145cca",
+    "demo_outputs/title_flow.json": "ee9b289375199af41bbc9325ecdfc995b5526806faf885d25763f382200fc1c6",
+    "Main.gd": "8c5da76837c3f5ebbd28c6a5d3cb081ec319676974b67621ab8bbff0e9038efe",
+    "Main.gd.uid": "0b39191bec6532b8ebf2396fe1164ad7ec56a85c34db29c42f39d02bf4f7d427",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "95c88a98cf35fd273b3e04df83119ee0f1e656a25e4c9320f97c8c36cb8bbd1d"
+  },
+  "traces": [
+    "cold_night.json",
+    "generous_night.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "cold_night.json",
+      "generous_night.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

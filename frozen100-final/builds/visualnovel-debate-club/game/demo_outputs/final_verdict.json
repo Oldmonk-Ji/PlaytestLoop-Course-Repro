@@ -1,0 +1,39 @@
+{
+  "scenario": "finale",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 400,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 500,
+      "type": "wait"
+    }
+  ]
+}

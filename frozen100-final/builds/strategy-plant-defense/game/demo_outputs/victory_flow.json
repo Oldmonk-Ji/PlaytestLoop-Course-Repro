@@ -1,0 +1,24 @@
+{
+  "scenario": "victory",
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 570
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 220,
+      "y": 520
+    },
+    {
+      "frame": 240,
+      "type": "wait"
+    }
+  ]
+}

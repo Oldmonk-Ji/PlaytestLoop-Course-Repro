@@ -1,0 +1,61 @@
+{
+  "scenario": "camp",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "C"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 140,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 360
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "C"
+    },
+    {
+      "frame": 260,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 320,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 700,
+      "y": 400
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "C"
+    },
+    {
+      "frame": 440,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 500,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 560,
+      "y": 320
+    },
+    {
+      "frame": 560,
+      "type": "wait"
+    }
+  ]
+}

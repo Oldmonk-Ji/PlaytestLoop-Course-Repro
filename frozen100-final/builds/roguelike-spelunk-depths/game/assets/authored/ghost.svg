@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="80" viewBox="0 0 64 80">
+<defs>
+<radialGradient id="ghostg" cx="0.5" cy="0.4" r="0.6">
+<stop offset="0" stop-color="#e0f0ff" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#a0c0e0" stop-opacity="0.3"/>
+</radialGradient>
+</defs>
+<path d="M12 40 Q12 8 32 8 Q52 8 52 40 L52 68 Q46 60 40 68 Q34 60 28 68 Q22 60 16 68 L12 68 Z" fill="url(#ghostg)" stroke="#c0e0ff" stroke-width="2"/>
+<circle cx="24" cy="34" r="5" fill="#1a2a4a"/>
+<circle cx="40" cy="34" r="5" fill="#1a2a4a"/>
+<ellipse cx="32" cy="48" rx="6" ry="4" fill="#1a2a4a" opacity="0.6"/>
+</svg>

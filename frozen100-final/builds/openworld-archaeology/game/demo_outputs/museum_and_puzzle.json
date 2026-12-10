@@ -1,0 +1,65 @@
+{
+  "scenario": "museum",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "TAB"
+    },
+    {
+      "frame": 80,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 110,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 140,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 280,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 320,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "ESCAPE"
+    },
+    {
+      "frame": 440,
+      "type": "key_press",
+      "keycode": "TAB"
+    },
+    {
+      "frame": 500,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 560,
+      "type": "wait"
+    }
+  ]
+}

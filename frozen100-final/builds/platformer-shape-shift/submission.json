@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-shape-shift",
+  "files": {
+    "assets/authored/goal_crystal.svg": "6172628ee472160f26f2804a21434e7f6095a914ec628c01958ad536048d91f0",
+    "assets/authored/goal_crystal.svg.import": "624932c6934dc3f249da5733db816f67eea339f4a5c83e1d24664b829ccd157b",
+    "assets/authored/star_pickup.svg": "62d682a55d08a72d95d1d4ba6e1c2d496caf2245be26cd4897a26b246ef5ab1d",
+    "assets/authored/star_pickup.svg.import": "ac6cb8235a5088d633624480a9f21ebf91b29614144e20ae4a4bd149b44cf995",
+    "assets/authored/title_forms.svg": "af7a4acc33a104efc99b7d2bab8b8d4985d96126c1f65ab5584e4915ec41e058",
+    "assets/authored/title_forms.svg.import": "9531e4fcd4b9b83a974153b58022769fd9c326436f885c4c8d614cf7f086e275",
+    "assets/authored/world_banner.svg": "b685801344133a12d343a6c2feb8a6f2a0c5a9200fe4a047692b6b49fdf53f1b",
+    "assets/authored/world_banner.svg.import": "f88411466be645881f3ddd185db0a66931acd31f7608ecc2090c17e8868c66f4",
+    "demo_outputs/cube_play.json": "da7aff600511c97c694640e557dc92a33d89b7fd2b2db9d74093e22c765c8a46",
+    "demo_outputs/sphere_play.json": "78730743a6dfdfeddd04b9ba629e0d64cc2c98cac587e80e40bdee5c9e2f8bf6",
+    "demo_outputs/title_flow.json": "fcec42913cef684c1450aa36105a5528aa22c963e8286667a4b549128ba42d21",
+    "Main.gd": "db0341d341da4317da7b3601e009bf1db7e59877fb37bef97f0c38809240f666",
+    "Main.gd.uid": "3295c7269fc25bd2e92c8a91068866db53f397419ff06575c62ac9f463064315",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "46d997647e7c5688c88b4ff2101cb9e9df9b249102ff0b92deaa9ba4bde9cf08"
+  },
+  "traces": [
+    "cube_play.json",
+    "sphere_play.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "cube_play.json",
+      "sphere_play.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

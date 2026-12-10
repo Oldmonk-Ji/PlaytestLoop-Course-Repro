@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160">
+<defs>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c05050"/>
+<stop offset="1" stop-color="#8a2a2a"/>
+</linearGradient>
+</defs>
+<rect x="30" y="70" width="180" height="70" rx="6" fill="#d8c8a8" stroke="#6a5a3a" stroke-width="4"/>
+<polygon points="20,70 120,20 220,70" fill="url(#roof)" stroke="#5a1a1a" stroke-width="4"/>
+<rect x="60" y="90" width="30" height="50" rx="4" fill="#3a4a5c"/>
+<rect x="150" y="90" width="30" height="50" rx="4" fill="#3a4a5c"/>
+<rect x="105" y="90" width="30" height="30" rx="4" fill="#ffe9a8"/>
+<rect x="100" y="140" width="40" height="8" rx="3" fill="#6a5a3a"/>
+</svg>

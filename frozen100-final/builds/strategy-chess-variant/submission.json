@@ -1,0 +1,33 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-chess-variant",
+  "files": {
+    "assets/authored/board_frame.svg": "bab01be353c916729a0e8070d7fad42c4f40ee6b4e7d0689ad5e8d0278aa9ed6",
+    "assets/authored/board_frame.svg.import": "8975542519529641afc5fb9b9085a5218b6107d6ffca08d174ddab30f3903c0f",
+    "assets/authored/ember_king.svg": "32a73efc609f275b47326c9b5e6d029547cf8f7780c3557514e1a664d998fc23",
+    "assets/authored/ember_king.svg.import": "8682e7a551f420c9dc16a2ebf8cd4139e2112bc76be78bf639c15d80dfdb73a2",
+    "assets/authored/knight_hero.svg": "edd81ea6b519a9b414d0ba0f2c2d4bf3fd6676939e2b21cd7be4392dc9361723",
+    "assets/authored/knight_hero.svg.import": "9889eb8460411c7e334acf1dcba9e1735e641e73315614b2f328c9d97ab50f71",
+    "assets/authored/rune_banner.svg": "f98d00b216d7fd54db16bff666b94e1f2b5b5362a8be8046280aca49300e3d03",
+    "assets/authored/rune_banner.svg.import": "89fb7ba813bbf932bfb22b0a1e395b00bdaf5de2b7618dae10b9a2a1640f4c6d",
+    "assets/authored/terrain_tiles.svg": "ddde050f05789cacb7d0901490e6916e8b752a0dc690dfdff2b83e5048ead3a4",
+    "assets/authored/terrain_tiles.svg.import": "5a57b4a3f106325872c15c5321dfa1205fc63451b8d6ab227af37892b6e587f5",
+    "demo_outputs/explore_1.json": "e417a82b42b2e9ce3a8681f357cff67b12505a7a43ffc1e448b1c67ef4f6868b",
+    "Main.gd": "2882168be143ef53701b8551479c45c803ca2b92423882220279842c86def0ea",
+    "Main.gd.uid": "6c384db68c173027699152ed8606254c42b5e56545393c3f78955e2fe5accca1",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "f54f279fdc71224826f67d94d5777293eebb765dbc9105e21cfe4d41d5ad6583"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

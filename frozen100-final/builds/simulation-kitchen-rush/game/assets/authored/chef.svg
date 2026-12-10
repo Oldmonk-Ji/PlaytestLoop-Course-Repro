@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+<defs>
+<linearGradient id="hat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e0e0e0"/></linearGradient>
+<linearGradient id="coat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f8f8"/><stop offset="1" stop-color="#d0d0d0"/></linearGradient>
+</defs>
+<ellipse cx="100" cy="230" rx="70" ry="12" fill="#000000" opacity="0.2"/>
+<rect x="60" y="140" width="80" height="90" fill="url(#coat)" rx="10"/>
+<rect x="60" y="140" width="80" height="90" fill="none" stroke="#a0a0a0" stroke-width="3" rx="10"/>
+<circle cx="100" cy="170" r="6" fill="#e85a4a"/>
+<circle cx="100" cy="190" r="6" fill="#e85a4a"/>
+<circle cx="100" cy="210" r="6" fill="#e85a4a"/>
+<rect x="40" y="150" width="20" height="60" fill="url(#coat)" rx="8"/>
+<rect x="140" y="150" width="20" height="60" fill="url(#coat)" rx="8"/>
+<circle cx="100" cy="100" r="45" fill="#f0c8a0"/>
+<circle cx="85" cy="95" r="6" fill="#3a2a2a"/>
+<circle cx="115" cy="95" r="6" fill="#3a2a2a"/>
+<path d="M85 115 Q100 128 115 115" stroke="#3a2a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="55" rx="55" ry="35" fill="url(#hat)"/>
+<ellipse cx="100" cy="55" rx="55" ry="35" fill="none" stroke="#c0c0c0" stroke-width="3"/>
+<rect x="55" y="70" width="90" height="20" fill="url(#hat)" rx="4"/>
+<rect x="55" y="70" width="90" height="20" fill="none" stroke="#c0c0c0" stroke-width="3" rx="4"/>
+</svg>

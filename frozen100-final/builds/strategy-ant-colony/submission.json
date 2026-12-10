@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-ant-colony",
+  "files": {
+    "assets/authored/beetle_invader.svg": "7cecf1e25492de257861994555016ebc05207aad7054094c223205615c8e226d",
+    "assets/authored/beetle_invader.svg.import": "1618e36c4fd6315885d450ee8d2a5f8fb6ce1d61ff4422d66b91de3eed57690c",
+    "assets/authored/colony_cross_section.svg": "8df3b410d288d75fdc6f750424162c9c1d3aaccd2dc9cd6fa0623d0e73d93d65",
+    "assets/authored/colony_cross_section.svg.import": "5f19e6e7b5f7edcd8df634e03663b7eb5c487bda8d8e80feebc52a883d29e1c4",
+    "assets/authored/food_berry.svg": "a007291e36d33a35e7dc696a37cf8eec964171ba4cca30726dcd7999cd014fa2",
+    "assets/authored/food_berry.svg.import": "7a06b107caeb4709aeeeba70181346b10ea410f4f7d8f815633ad02bc9352d81",
+    "assets/authored/queen_chamber.svg": "dc0aa1d265417fbc8f5d79abf993bd9a27a93b51c789083fff01d82e9161e2ae",
+    "assets/authored/queen_chamber.svg.import": "a6c75a8284b63ec03503e8e7778bb706341c67764d70487812849cbace09eca5",
+    "assets/authored/worker_ant.svg": "151f8bb97006c5c4e323cbe26d5193912479f406a4d34ef1cae517b2068b18a4",
+    "assets/authored/worker_ant.svg.import": "c503c65402c4a1ce183ee4c84fb70b35411a011a468c063559664827a937b6a7",
+    "demo_outputs/dig_and_forage.json": "f07c1f1104f1d4c95e81f3c6e38a1035066464080228ba50a54f57d37a0a42aa",
+    "demo_outputs/invasion_defense.json": "05d0be87d4ae752c1be070db2fd9839e8b19c57af275c6dfbbdbe6c849110492",
+    "demo_outputs/title_flow.json": "5b4f3d640cde7b15b367f00bbdb57038fc069c1bc9558d9b46310385fbcc821c",
+    "Main.gd": "d2377abe98f67562e95799c2641c987ff00c388aebcd9d4b88cc77c28822d7be",
+    "Main.gd.uid": "07736b5c5ed3c5b5571a47a41d26187e014681181e98534b3b0f2f01925ed3cc",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "8649fb86a6871b0668aabd6418086b30fc0b7eafc653417a20a9bf6c152131b7"
+  },
+  "traces": [
+    "dig_and_forage.json",
+    "invasion_defense.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "dig_and_forage.json",
+      "invasion_defense.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

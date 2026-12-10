@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs>
+<linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0d12"/>
+<stop offset="1" stop-color="#161d26"/>
+</linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2f6b5a" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#0a0d12" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a4652"/>
+<stop offset="1" stop-color="#1c242c"/>
+</linearGradient>
+<radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#7fe0c0" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#7fe0c0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="640" height="360" fill="url(#room)"/>
+<rect x="0" y="0" width="640" height="200" fill="url(#glow)"/>
+<rect x="40" y="40" width="150" height="110" rx="6" fill="#05070a" stroke="#2a3540" stroke-width="4"/>
+<rect x="52" y="52" width="126" height="86" fill="#0b1016"/>
+<circle cx="150" cy="70" r="3" fill="#c9d6e0"/>
+<circle cx="120" cy="95" r="2" fill="#c9d6e0"/>
+<circle cx="80" cy="120" r="2" fill="#c9d6e0"/>
+<path d="M60 130 Q90 100 120 118 T180 90" stroke="#3a4652" stroke-width="3" fill="none"/>
+<rect x="230" y="150" width="380" height="150" rx="10" fill="url(#metal)" stroke="#0a0d12" stroke-width="4"/>
+<rect x="250" y="170" width="150" height="90" rx="6" fill="#0b1016" stroke="#2a3540" stroke-width="3"/>
+<rect x="262" y="182" width="126" height="66" fill="#0f2a24"/>
+<path d="M262 215 L300 200 L330 220 L360 195 L388 210" stroke="#7fe0c0" stroke-width="3" fill="none"/>
+<circle cx="440" cy="200" r="26" fill="#0b1016" stroke="#3a4652" stroke-width="4"/>
+<circle cx="440" cy="200" r="6" fill="#7fe0c0"/>
+<line x1="440" y1="200" x2="458" y2="182" stroke="#c9d6e0" stroke-width="3"/>
+<rect x="490" y="170" width="100" height="90" rx="6" fill="#0b1016" stroke="#2a3540" stroke-width="3"/>
+<rect x="500" y="182" width="80" height="10" rx="3" fill="#2f6b5a"/>
+<rect x="500" y="200" width="60" height="10" rx="3" fill="#2f6b5a"/>
+<rect x="500" y="218" width="70" height="10" rx="3" fill="#7fe0c0"/>
+<circle cx="320" cy="60" r="60" fill="url(#lamp)"/>
+<rect x="300" y="20" width="40" height="30" rx="4" fill="#3a4652"/>
+<rect x="310" y="50" width="20" height="14" fill="#7fe0c0"/>
+<rect x="0" y="300" width="640" height="60" fill="#0a0d12"/>
+</svg>

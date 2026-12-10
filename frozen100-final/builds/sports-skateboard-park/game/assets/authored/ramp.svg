@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="160" viewBox="0 0 260 160">
+<defs>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#c98a4b"/>
+<stop offset="1" stop-color="#8a5a2b"/>
+</linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f0b46a"/>
+<stop offset="1" stop-color="#b57a3c"/>
+</linearGradient>
+</defs>
+<path d="M10 150 L10 60 Q130 10 250 150 Z" fill="url(#face)"/>
+<path d="M10 60 Q130 10 250 150" fill="none" stroke="#5c3a1a" stroke-width="8"/>
+<path d="M40 150 L40 78" stroke="#8a5a2b" stroke-width="6"/>
+<path d="M90 150 L90 52" stroke="#8a5a2b" stroke-width="6"/>
+<path d="M150 150 L150 46" stroke="#8a5a2b" stroke-width="6"/>
+<path d="M210 150 L210 92" stroke="#8a5a2b" stroke-width="6"/>
+<rect x="10" y="146" width="240" height="12" rx="4" fill="url(#wood)"/>
+</svg>

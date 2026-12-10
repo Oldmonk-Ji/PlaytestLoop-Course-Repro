@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="180" viewBox="0 0 120 180">
+<defs>
+<linearGradient id="tunic" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d98a4a"/>
+<stop offset="1" stop-color="#a85a2a"/>
+</linearGradient>
+</defs>
+<ellipse cx="60" cy="172" rx="40" ry="8" fill="#00000033"/>
+<path d="M60 70 L92 168 Q60 178 28 168 Z" fill="url(#tunic)"/>
+<circle cx="60" cy="52" r="26" fill="#f2d3b3"/>
+<path d="M34 46 Q60 20 86 46 Q86 32 60 28 Q34 32 34 46 Z" fill="#8a5a2a"/>
+<circle cx="51" cy="54" r="3.5" fill="#2e1a4d"/>
+<circle cx="69" cy="54" r="3.5" fill="#2e1a4d"/>
+<path d="M53 64 Q60 69 67 64" stroke="#b5654a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M40 90 L20 120" stroke="#f2d3b3" stroke-width="8" stroke-linecap="round"/>
+<path d="M80 90 L100 120" stroke="#f2d3b3" stroke-width="8" stroke-linecap="round"/>
+<rect x="44" y="100" width="32" height="20" rx="4" fill="#5a3a22"/>
+<circle cx="60" cy="110" r="5" fill="#ffd166"/>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "puzzle-pipe-crisis",
+  "files": {
+    "assets/authored/gauge.svg": "253d733d48b8e7167f9706da0664e3db1e8ef1d0174d7d1018ce0e77d8cffc81",
+    "assets/authored/gauge.svg.import": "020cf543ebb1dddd16a2743e9843e1571c06e6482defb50872db09bc3f8e66de",
+    "assets/authored/pipe_icon.svg": "d5e68a43b5ac1186623a7be53e6a4e4777b374ab1ec2e4d9b6f0844ee223ebd0",
+    "assets/authored/pipe_icon.svg.import": "ac055adc9e45c00d99d09df1b72cc9e3a5db57998d6eff58da4e1c8af1fe962d",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "ad380e4db596dabeb4e77d216a487bcacc7b9be4390d63a8331b4990d1436be0",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "3b35798a2ebd5fe9cbbe22ffa5e3118d26933d355daa46975f4de917f18f593f",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "179481011629c53eaea92ec424522a49835959de1720b352dc0268b2011291d7",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "c2fe291ae0e0e63957ba0b60d7e7d1b8fac3d07aae68295d5a0b9133feae2741",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "c0112fcb4c7466cb8307e87dbedf0ca18a060de436d4d05ac68dc8dbe4a01802",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "3b00eb7f3a9256ab9d6650969cba4ecfc66ce9289e05c312117f40361c6cd441",
+    "assets/authored/title_plant.svg": "39f176ff07daf2700dbed770b65e7d4a1e007fe49ebe18b77aea959f7084a8d3",
+    "assets/authored/title_plant.svg.import": "20bc5c0173ca103c1a01561ed376f2eb159a2b9a2d1b51931f5578ce2340038a",
+    "demo_outputs/level1_solve.json": "c5b209b203362b1e82a70f0bafd4005b2b0d9907c5744ababbae7264a175dc47",
+    "demo_outputs/level2_flow.json": "78a6c924b4b6a1e346420b985fc7b35d8eeee4997919ec62cb70f38c71cdbe06",
+    "demo_outputs/title_to_play.json": "a4ea2026dac9a8454b324daee6876ba9755f24cb07b2b33f18800894bea91aa9",
+    "Main.gd": "5f698e1dd1b124064fc89b13da428df87678aed0079a8b5585e6592d31f4d92b",
+    "Main.gd.uid": "719f6fe80564ac9f4ad8b2087e9a8ec9d8495eec980bdb6beb086b7f020579ef",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b93c64b62ed8cde19664626fe074b790304e0d2de407d6b84937d9e1a36814e4",
+    "RenderKit.gd": "a2a1e226f0ad4fcc58c375d4c36acacdac7fdc538aa4d751336f711dd998a0e4",
+    "RenderKit.gd.uid": "cea9ddab9bb8bdcbb52d46a96692900547e2f8b697c0006f784370587d99f4ab"
+  },
+  "traces": [
+    "level1_solve.json",
+    "level2_flow.json",
+    "title_to_play.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level1_solve.json",
+      "level2_flow.json",
+      "title_to_play.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

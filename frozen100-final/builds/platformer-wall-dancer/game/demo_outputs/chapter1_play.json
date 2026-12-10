@@ -1,0 +1,80 @@
+{
+  "scenario": "chapter1",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 60,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 70,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 100,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 130,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 200,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 240,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 260,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 320,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 360,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 440,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 480,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 520,
+      "type": "wait"
+    }
+  ]
+}

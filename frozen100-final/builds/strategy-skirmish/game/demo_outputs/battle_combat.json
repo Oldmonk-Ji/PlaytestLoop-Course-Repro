@@ -1,0 +1,40 @@
+{
+  "scenario": "battle",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 352,
+      "y": 406
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 480,
+      "y": 342
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 400,
+      "type": "key_press",
+      "keycode": "1"
+    }
+  ]
+}

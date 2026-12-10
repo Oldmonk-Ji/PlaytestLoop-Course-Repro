@@ -1,0 +1,45 @@
+{
+  "scenario": "level_and",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 360
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 360
+    },
+    {
+      "frame": 140,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 220,
+      "type": "wait"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 400,
+      "type": "wait"
+    }
+  ]
+}

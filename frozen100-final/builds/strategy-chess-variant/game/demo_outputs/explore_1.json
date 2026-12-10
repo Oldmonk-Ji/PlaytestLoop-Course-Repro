@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "type": "key_press",
+      "keycode": "ENTER",
+      "frame": 24
+    },
+    {
+      "type": "key_press",
+      "keycode": "SPACE",
+      "frame": 39
+    },
+    {
+      "type": "key_press",
+      "keycode": "ESCAPE",
+      "frame": 54
+    },
+    {
+      "type": "key_press",
+      "keycode": "1",
+      "frame": 69
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 360,
+      "frame": 84
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 500,
+      "frame": 99
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 320,
+      "y": 360,
+      "frame": 114
+    },
+    {
+      "type": "mouse_click",
+      "button": "left",
+      "x": 940,
+      "y": 500,
+      "frame": 129
+    }
+  ],
+  "duration_frames": 164
+}

@@ -1,0 +1,91 @@
+{
+  "scenario": "sprint",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 10,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 40,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 70,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 100,
+      "type": "key_press",
+      "keycode": "S"
+    },
+    {
+      "frame": 130,
+      "type": "key_press",
+      "keycode": "F"
+    },
+    {
+      "frame": 160,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 190,
+      "type": "key_press",
+      "keycode": "K"
+    },
+    {
+      "frame": 220,
+      "type": "key_press",
+      "keycode": "L"
+    },
+    {
+      "frame": 250,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 280,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 310,
+      "type": "key_press",
+      "keycode": "S"
+    },
+    {
+      "frame": 340,
+      "type": "key_press",
+      "keycode": "F"
+    },
+    {
+      "frame": 370,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 400,
+      "type": "key_press",
+      "keycode": "K"
+    },
+    {
+      "frame": 430,
+      "type": "key_press",
+      "keycode": "L"
+    },
+    {
+      "frame": 460,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 490,
+      "type": "key_press",
+      "keycode": "D"
+    }
+  ]
+}

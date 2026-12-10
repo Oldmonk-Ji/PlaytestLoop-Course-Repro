@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8a9ab0"/>
+<stop offset="1" stop-color="#3a4458"/>
+</linearGradient>
+</defs>
+<ellipse cx="64" cy="118" rx="34" ry="8" fill="#000" opacity="0.4"/>
+<path d="M40 60 L88 60 L96 108 L32 108 Z" fill="url(#armor)"/>
+<path d="M40 60 L88 60 L84 74 L44 74 Z" fill="#5a6a80"/>
+<circle cx="64" cy="42" r="24" fill="url(#armor)"/>
+<path d="M44 42 L84 42 L80 52 L48 52 Z" fill="#1a1e28"/>
+<circle cx="56" cy="40" r="3" fill="#e8c860"/>
+<circle cx="72" cy="40" r="3" fill="#e8c860"/>
+<path d="M64 18 L64 8 L70 14 L64 18 Z" fill="#c8a860"/>
+<path d="M88 66 L108 40 L114 46 L94 72 Z" fill="#c8a860"/>
+<path d="M108 40 L114 46 L118 30 L112 28 Z" fill="#e8d9b0"/>
+<path d="M40 66 L20 40 L14 46 L34 72 Z" fill="#7a2a24"/>
+<path d="M20 40 L14 46 L10 30 L16 28 Z" fill="#a83a30"/>
+</svg>

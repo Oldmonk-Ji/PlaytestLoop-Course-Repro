@@ -1,0 +1,35 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "idle-ant-empire",
+  "files": {
+    "assets/authored/ant_icons.svg": "401cd66846f3ee6fc563419f2281438c5755b84aded6d81bb0e58faaaa6a9181",
+    "assets/authored/ant_icons.svg.import": "713edeada5ac83eec2bc028e824102488e7489444e64986e32d1900415c7a213",
+    "assets/authored/colony_cross.svg": "c6eb927735c1b1447399e4087a33be427eaa086ffd0ce80cac582b7141be6b78",
+    "assets/authored/colony_cross.svg.import": "4f1408c233c49b6212b71d236e172c80ddb793636ebf78509c356c21e60c260e",
+    "assets/authored/leaf_button.svg": "f9be3e63322f80e0d00feb4f05e405181c1af8a58c3f810213ae34a07103d093",
+    "assets/authored/leaf_button.svg.import": "6fc4db27aeff0109d4f0a45c8fbed61229420031566292edf850594229dc078d",
+    "demo_outputs/assign_roles.json": "2dd816d77c2113cab1b57d4989ba58c45cc04537fcc49aa5abbc60217969ad83",
+    "demo_outputs/prestige_flow.json": "251697cbeaa561cdf1f900109052e59d9df85e6214d86b3170359cb12ce00f0a",
+    "demo_outputs/title_flow.json": "1d449aedf8c93443d88a359ace7a2acb6e6244e821420c7845612d665bf3e92f",
+    "Main.gd": "1f28595f764db6b0a34b1cf5c0052b9bfd06d4507623cbe9a90bad8e21e9fc99",
+    "Main.gd.uid": "e1c22276ed0dde3645c70dd5ffc953ea46080b5eef1d0be121c217b2b104b208",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "28b734ffb2446934c2bdea765e7d7af76bd209504cf4dcdf3aed3d1c83c4aad3"
+  },
+  "traces": [
+    "assign_roles.json",
+    "prestige_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "assign_roles.json",
+      "prestige_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

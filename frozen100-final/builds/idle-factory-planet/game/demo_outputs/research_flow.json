@@ -1,0 +1,54 @@
+{
+  "scenario": "research",
+  "duration_frames": 400,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 228
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 316
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "ESCAPE"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 240,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 140,
+      "y": 308
+    },
+    {
+      "frame": 250,
+      "type": "mouse_move",
+      "x": 600,
+      "y": 300
+    },
+    {
+      "frame": 260,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 600,
+      "y": 300
+    },
+    {
+      "frame": 350,
+      "type": "wait"
+    }
+  ]
+}

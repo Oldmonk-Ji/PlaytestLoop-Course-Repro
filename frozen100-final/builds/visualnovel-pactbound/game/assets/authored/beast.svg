@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<defs>
+<linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6a4a8a"/>
+<stop offset="1" stop-color="#2a1a3a"/>
+</linearGradient>
+</defs>
+<circle cx="180" cy="180" r="170" fill="#1a1030" opacity="0.4"/>
+<path d="M90 120 L120 40 L160 110 Z" fill="url(#fur)"/>
+<path d="M270 120 L240 40 L200 110 Z" fill="url(#fur)"/>
+<path d="M180 90 C250 90 290 150 290 210 C290 270 250 310 180 310 C110 310 70 270 70 210 C70 150 110 90 180 90 Z" fill="url(#fur)"/>
+<path d="M120 200 C130 180 150 180 160 200 C150 220 130 220 120 200 Z" fill="#ffd27a"/>
+<path d="M240 200 C230 180 210 180 200 200 C210 220 230 220 240 200 Z" fill="#ffd27a"/>
+<path d="M150 250 L180 270 L210 250 L180 240 Z" fill="#e08a3a"/>
+<g fill="#0e0818">
+<path d="M140 190 L160 190 L150 210 Z"/>
+<path d="M220 190 L200 190 L210 210 Z"/>
+</g>
+<g stroke="#c9a0e0" stroke-width="4" opacity="0.6">
+<path d="M100 160 L80 140"/>
+<path d="M260 160 L280 140"/>
+<path d="M180 90 L180 60"/>
+</g>
+</svg>

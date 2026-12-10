@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-archaeology",
+  "files": {
+    "assets/authored/archaeologist.svg": "f0819003f1ecdfaaea63ab14eb272ee08a8078119d6825c40d7ece5553660f64",
+    "assets/authored/archaeologist.svg.import": "455c3943ff0344ce84a1758686db0766823e6832b660b06a2ccaf6393e998738",
+    "assets/authored/artifact_idol.svg": "9c55b5b53381d686bc65404b0dad19d6e02b3b856cdad57bf520a9de1d409fb6",
+    "assets/authored/artifact_idol.svg.import": "f2534d9edac60770a355b6ab06f214c952a555c6ee1bdc58b195dc3d016b51ac",
+    "assets/authored/dig_site.svg": "12c783407df249978d5dcf3d144ad0d32eeea9e5200f1f82579e3e62fa0f53a3",
+    "assets/authored/dig_site.svg.import": "c19ddc61d1a3b28cd4fb2279075b0fcb6f7fe7e2b71784cd51889c82640ec12b",
+    "assets/authored/museum_tent.svg": "26ab20db1963619519b8e5b5f777673e06f4caa4cf49f026c252b2ab7be706e3",
+    "assets/authored/museum_tent.svg.import": "ef47bccee3ca0bae87054c1a5a91f55ee01ae9350a54e4da8d2a1325e6fb97b8",
+    "assets/authored/title_temple.svg": "fca0b28af832a78483f0c8ed8107bd3a95331f0442b6aaeb8b22470e1bce26c4",
+    "assets/authored/title_temple.svg.import": "77c5e05f3d792043dae5e033dfc99d0b895621ae009ad93d89c2c36e6860d92a",
+    "demo_outputs/hazard_retreat.json": "e92c20c4294ac51b37cbcb3bf0d83a6498862cd46eb46860084f710334b5ecbe",
+    "demo_outputs/museum_and_puzzle.json": "169de11e6fc48ffcd470e9d38b10f2825ef12d7c0ea120a27be3d4de2a6c0451",
+    "demo_outputs/title_to_first_dig.json": "e2a5480e7db4a49633687b57789b285563c9c34f156bc16a2bc5588e54e613bb",
+    "Main.gd": "cef97becdd24ad3879198e3523b75c091e8e879118aac89caa5b9bb89dc69b26",
+    "Main.gd.uid": "21dfc8b35ea99276b7c089c04907a6bde8904834e7164488e0dd9b327107f838",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "41a5b7faf8acf60e48fa01820b4a2fcd522bf1f377704cdc834c8cc66be823dc"
+  },
+  "traces": [
+    "hazard_retreat.json",
+    "museum_and_puzzle.json",
+    "title_to_first_dig.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "hazard_retreat.json",
+      "museum_and_puzzle.json",
+      "title_to_first_dig.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

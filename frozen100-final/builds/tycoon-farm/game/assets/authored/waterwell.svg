@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<defs>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#b9c2c9"/>
+<stop offset="1" stop-color="#7d8890"/>
+</linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7fd0e8"/>
+<stop offset="1" stop-color="#3a8fb0"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="200" height="200" fill="#8fbf5a"/>
+<ellipse cx="100" cy="150" rx="80" ry="30" fill="#6fa544"/>
+<rect x="40" y="90" width="120" height="60" rx="10" fill="url(#stone)" stroke="#5a646b" stroke-width="5"/>
+<ellipse cx="100" cy="92" rx="60" ry="20" fill="url(#water)" stroke="#5a646b" stroke-width="5"/>
+<rect x="46" y="40" width="10" height="60" fill="#8a6a3a"/>
+<rect x="144" y="40" width="10" height="60" fill="#8a6a3a"/>
+<polygon points="30,44 170,44 150,20 50,20" fill="#c0563a" stroke="#6e2c1c" stroke-width="4"/>
+<rect x="94" y="60" width="12" height="30" fill="#6e2c1c"/>
+<circle cx="100" cy="60" r="8" fill="#8a6a3a"/>
+</svg>

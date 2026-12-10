@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "simulation-air-control",
+  "files": {
+    "assets/authored/plane.svg": "11f713dad4050cb48587c2eda8cbc0125a4dbd8ceddc19d01bfb3b3f4df4e9ea",
+    "assets/authored/plane.svg.import": "6044f7cf5e45c496705f9c56959ee42842417e498a1a6206c00cfcb0399e1971",
+    "assets/authored/radar.svg": "ac45de31de499efa161ea36eb09b406d962bf6c6886c0534025e60fc487865da",
+    "assets/authored/radar.svg.import": "f6416bb81c33a659fb37195dbf43e294d31e07cbc34e1eb86aa1e1fedc19964f",
+    "assets/authored/runway.svg": "2c216b86abef2c4d8b85176a3b777e63124a3097cceae70806267116b2b8c01a",
+    "assets/authored/runway.svg.import": "b028f3d0ab71763960ded674260f749dedd004415ae03ae1d68441ea17b1c43e",
+    "assets/authored/tower.svg": "db030774b02b9210fd27ba803e4638f81cfc4539509815546ad738aede6ce721",
+    "assets/authored/tower.svg.import": "390f079055d91bc9193193a873e74ef28710033c12bf408120f012219fd1f803",
+    "demo_outputs/level_summary.json": "849e874c3f90a33727da676d923a613d5b4d0ea5283d04a0d6c935f0d46bdfe9",
+    "demo_outputs/near_miss_and_weather.json": "52043f65d197c44c829623decaf3f8183c8687a310947a8d130bb5510fe5f302",
+    "demo_outputs/title_to_landing.json": "0f82c081e9e5848f6f558897c768a9486a8be634c4643c89d99d9082c53d6d01",
+    "Main.gd": "e3edecaa8c411c3fb69385c802f74cdd6dc86eaccfee700dd24a0402f9625765",
+    "Main.gd.uid": "9d3fa9ba39649476bc6bada3311193d73b078893cc4bff7e3f8a07af96d56461",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "e344c2cd737334c655fbe8190a4c6528c4b582f6d7fb43b52205c7d993f2c8ad"
+  },
+  "traces": [
+    "level_summary.json",
+    "near_miss_and_weather.json",
+    "title_to_landing.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level_summary.json",
+      "near_miss_and_weather.json",
+      "title_to_landing.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

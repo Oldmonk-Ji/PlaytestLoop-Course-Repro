@@ -1,0 +1,40 @@
+{
+  "scenario": "shop",
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 80,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 130,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "ESCAPE"
+    },
+    {
+      "frame": 210,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 250,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 270,
+      "type": "wait"
+    }
+  ]
+}

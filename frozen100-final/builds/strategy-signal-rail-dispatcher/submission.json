@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-signal-rail-dispatcher",
+  "files": {
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "0c30cd1179d753d24604c3636a9b10aa21d2f371218a19d84e1458dc70466158",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "173fe6fcf6eacea9534f04cefb509e1454906b346f253b7f0f30d51c2a024de5",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "c20c44cce9aec8ab94b091256f58648dfa55f5138010c6119d99233b7299ad1b",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "8c546f0b5dfe79cdbaed001df484da03994925272637e99d0f0ac8fb83575f63",
+    "assets/authored/signal_box.svg": "a43004260b8a65e9b46baa76b0b1e863a20b729506a996673530e0d7ff5cb0b9",
+    "assets/authored/signal_box.svg.import": "ddae3ad28a4980cea0d4df7b14b6e1cd8b2a5e2a3fb4cc273fbd487cff980efd",
+    "assets/authored/signal_post.svg": "624c28a797779e2f17caaac6e6ea0437821ad4508cf746acacc1df126fe67869",
+    "assets/authored/signal_post.svg.import": "3be189631baa05f4eb0bf011b536aa5de6c8cc0291693e51ffdd94b188b9df14",
+    "assets/authored/station.svg": "06742d7765d135208d2583cb60550cc9251fe12e6c74d8dee967cca1220e494a",
+    "assets/authored/station.svg.import": "a83801b5d06340039d113dfdfee24fcbfc9f145e97270c32d787961b313bcfdd",
+    "assets/authored/train_icon.svg": "cb0781e3815ea4111d320aa449b9127a9007dba1d9b942be9f42738f7f20fef3",
+    "assets/authored/train_icon.svg.import": "f2d5ae68d0bc7a21d38725d668ae8c545d1c65ab07bc6559be194362f12e0b8f",
+    "demo_outputs/result_flow.json": "5c560dcce5b9da903fc79d9ca9b65470cca7d650aae194451bae2a27fe08fb05",
+    "demo_outputs/routing_play.json": "2786692d82e27c2cc5a41f3274f98046474740f8d0730f2f5e789c225964468f",
+    "demo_outputs/title_flow.json": "c195790ac7e76a4e5865ece46e5b4b2895323c7f1d557f21ffd814e184bce843",
+    "Main.gd": "d4584ba1816c5889063569c880d73fd44e9245d01f5946254c443d081732328f",
+    "Main.gd.uid": "2295d1a059785a20dc4f493ed02cc53a25d1303ce416036852a8a0e267b1ddd6",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "9075de303e78010f864c4371ef72b91aba4d8ff1be885dc39d898fb71dce1ef6",
+    "RenderKit.gd": "f2e2b1f2a7a5c9dcd9fba7aa574d9cdb76e946ced7b547da6059f3946f276b72",
+    "RenderKit.gd.uid": "9f66ad63a846cd79c6a642d39258d08df83c704f33930a1c6081fb6e2ec63cf3"
+  },
+  "traces": [
+    "result_flow.json",
+    "routing_play.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "result_flow.json",
+      "routing_play.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-momentum-lab",
+  "files": {
+    "assets/authored/exit_door.svg": "d9b00374787508269e3f718231a71ee288a9861687807efc5a239f269123e778",
+    "assets/authored/exit_door.svg.import": "64d968b3b634916f1d14977142a47d059079ebe385ccd36485f601cbcefa816a",
+    "assets/authored/gold_coin.svg": "7d5fed6eb6f11b35c61eb5392c7d56299f2989847796c112484c5fdcf8cd93ba",
+    "assets/authored/gold_coin.svg.import": "cfcc3b91001d383d40d838db21334d448f84ca6ef99df597546515e4834f31c4",
+    "assets/authored/gold_key.svg": "10183dd5945958f8e6ca175f2db4114247d02907b44df7e607d961821020039e",
+    "assets/authored/gold_key.svg.import": "727e5a862ffac5326ca5b4051df0018c06af36d356c47d4d5472b1da6d83363e",
+    "assets/authored/lab_backdrop.svg": "5328d85cf841acad713ad3a1ce67f8c9c277ec3fed3af580a02cd73b5f467526",
+    "assets/authored/lab_backdrop.svg.import": "4a501fa7e50ed694b075421b35bb852c740dfb0b895eacdc5a69d6a96994a73a",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "28583efa3d97fdb284c3fa12340505db349253fb6586b95c82ba82ee5d2406c2",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "7b364d49f8819c6137ae81c9e36db813507aae450483c01adbec3d90e9fab7f5",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "9553910857c1abdf0d62305556267add41d5e3c502c46af141845d961a6cf685",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "3399c0e7257c972588d38d7894a663dfa525083364973aa6c8bd2ed67e6ed0d8",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "e337e86f2493763845397dd48d78d0c72c234a2636ba3c32ad8973498fc84f81",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "bfc4a21c45cba9225c8cb987d1151a21d16eb1eb93d6459a34f0929005f0de5f",
+    "assets/authored/runner_capsule.svg": "f325c11323d83e47ed5e0dfe5bbf73b7ae5f0bf8adb17d0d250625e77d1a4853",
+    "assets/authored/runner_capsule.svg.import": "31ac321384a74c48f114a966fcc93572c15fd9842410eb85664755a58cc7d7a2",
+    "demo_outputs/level_select_flow.json": "66c508ee4d5ba334574671e4b43892e7acd5171861cdbd4c0fc5bf059a4cfbb6",
+    "demo_outputs/title_to_play.json": "af42bcab698f866926e736025de6faca589281e9294a94cd72b267c6d22f399e",
+    "demo_outputs/wall_jump_chain.json": "676bd0d6113abdfa52e9a03b7542dbde4c2877086d46ee3c7f0f698f293433ab",
+    "Main.gd": "0548ce78fe083a799064c61e94a1438da586871e00d96fe6579b16a4cb25b21b",
+    "Main.gd.uid": "202f5d52f4c922e88be0e5f27c8822488f021809065f445506a7937c9b1a58e5",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "d7eab6cc6f28f340fb67e00cbc52a0b15c903def2c056e06333d842985d47413",
+    "RenderKit.gd": "9ad6747ee98ab5d8b78b7893c9ec1aa8362a7674d2352f0b9613281144ebb668",
+    "RenderKit.gd.uid": "289c6f6ad7e3df32939b9a7fdfac57a75e7087a5d0e52cad1523519767b01bbe"
+  },
+  "traces": [
+    "level_select_flow.json",
+    "title_to_play.json",
+    "wall_jump_chain.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level_select_flow.json",
+      "title_to_play.json",
+      "wall_jump_chain.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

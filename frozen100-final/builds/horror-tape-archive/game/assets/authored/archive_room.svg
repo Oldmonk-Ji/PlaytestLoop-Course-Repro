@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a1c1a"/>
+<stop offset="1" stop-color="#0a0b0a"/>
+</linearGradient>
+<radialGradient id="lamp" cx="0.5" cy="0.3" r="0.7">
+<stop offset="0" stop-color="#ffd98a" stop-opacity="0.28"/>
+<stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#14140f"/>
+<stop offset="1" stop-color="#080806"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="url(#wall)"/>
+<rect x="0" y="520" width="1280" height="200" fill="url(#floor)"/>
+<g stroke="#22241f" stroke-width="3" opacity="0.6">
+<line x1="0" y1="560" x2="1280" y2="560"/>
+<line x1="0" y1="620" x2="1280" y2="620"/>
+<line x1="0" y1="680" x2="1280" y2="680"/>
+<line x1="200" y1="520" x2="120" y2="720"/>
+<line x1="500" y1="520" x2="470" y2="720"/>
+<line x1="800" y1="520" x2="830" y2="720"/>
+<line x1="1080" y1="520" x2="1160" y2="720"/>
+</g>
+<rect x="0" y="0" width="1280" height="720" fill="url(#lamp)"/>
+<rect x="60" y="120" width="300" height="380" rx="8" fill="#0d0e0c" stroke="#2a2c26" stroke-width="4"/>
+<g stroke="#1e201b" stroke-width="3">
+<line x1="60" y1="200" x2="360" y2="200"/>
+<line x1="60" y1="280" x2="360" y2="280"/>
+<line x1="60" y1="360" x2="360" y2="360"/>
+<line x1="60" y1="440" x2="360" y2="440"/>
+</g>
+<rect x="900" y="90" width="320" height="420" rx="8" fill="#0d0e0c" stroke="#2a2c26" stroke-width="4"/>
+<g stroke="#1e201b" stroke-width="3">
+<line x1="900" y1="180" x2="1220" y2="180"/>
+<line x1="900" y1="270" x2="1220" y2="270"/>
+<line x1="900" y1="360" x2="1220" y2="360"/>
+<line x1="900" y1="450" x2="1220" y2="450"/>
+</g>
+<rect x="380" y="470" width="520" height="40" rx="6" fill="#2a1e12" stroke="#120c06" stroke-width="4"/>
+<rect x="380" y="500" width="520" height="20" rx="4" fill="#1a120a"/>
+</svg>

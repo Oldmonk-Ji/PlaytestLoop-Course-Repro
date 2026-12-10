@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<radialGradient id="lampglow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff6d0"/>
+<stop offset="0.5" stop-color="#ffcf5a"/>
+<stop offset="1" stop-color="#a86a10" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="160" height="160" fill="#0d1626"/>
+<circle cx="80" cy="80" r="70" fill="url(#lampglow)"/>
+<rect x="50" y="40" width="60" height="80" rx="8" fill="#2b303a" stroke="#8a94a6" stroke-width="5"/>
+<rect x="60" y="50" width="40" height="60" rx="4" fill="#ffe9a8"/>
+<circle cx="80" cy="80" r="14" fill="#fff6d0"/>
+<path d="M50 40 L30 20 M110 40 L130 20 M50 120 L30 140 M110 120 L130 140" stroke="#8a94a6" stroke-width="5"/>
+</svg>

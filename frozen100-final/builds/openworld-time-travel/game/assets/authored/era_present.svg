@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="prsky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8a7a6a"/>
+<stop offset="0.6" stop-color="#c8a880"/>
+<stop offset="1" stop-color="#6a5a4a"/>
+</linearGradient>
+<linearGradient id="prground" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a5048"/>
+<stop offset="1" stop-color="#2a2420"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#prsky)"/>
+<circle cx="1050" cy="160" r="60" fill="#e8c890" opacity="0.7"/>
+<g fill="#4a4038">
+<rect x="80" y="280" width="120" height="200"/>
+<rect x="220" y="320" width="90" height="160"/>
+<rect x="340" y="260" width="140" height="220"/>
+<rect x="520" y="300" width="100" height="180"/>
+<rect x="660" y="240" width="130" height="240"/>
+<rect x="820" y="310" width="110" height="170"/>
+<rect x="960" y="270" width="120" height="210"/>
+<rect x="1110" y="330" width="100" height="150"/>
+</g>
+<g fill="#c87a3a" opacity="0.7">
+<rect x="100" y="300" width="20" height="20"/>
+<rect x="140" y="340" width="20" height="20"/>
+<rect x="360" y="290" width="20" height="20"/>
+<rect x="400" y="330" width="20" height="20"/>
+<rect x="680" y="270" width="20" height="20"/>
+<rect x="720" y="310" width="20" height="20"/>
+<rect x="980" y="300" width="20" height="20"/>
+</g>
+<path d="M0 480 L1280 480 L1280 720 L0 720 Z" fill="url(#prground)"/>
+<g fill="#3a3028">
+<rect x="0" y="500" width="1280" height="8"/>
+<rect x="0" y="560" width="1280" height="8"/>
+</g>
+<g fill="#8a6a3a">
+<rect x="580" y="440" width="120" height="40" rx="4"/>
+<rect x="600" y="400" width="80" height="40" rx="4"/>
+</g>
+</svg>

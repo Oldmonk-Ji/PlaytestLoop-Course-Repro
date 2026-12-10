@@ -1,0 +1,80 @@
+{
+  "scenario": "hazard",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 80,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 100,
+      "type": "mouse_move",
+      "x": 660,
+      "y": 410
+    },
+    {
+      "frame": 120,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 660,
+      "y": 410
+    },
+    {
+      "frame": 160,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 200,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 220,
+      "type": "mouse_move",
+      "x": 660,
+      "y": 410
+    },
+    {
+      "frame": 240,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 660,
+      "y": 410
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ESCAPE"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "TAB"
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 480,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 540,
+      "type": "wait"
+    }
+  ]
+}

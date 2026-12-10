@@ -1,0 +1,136 @@
+{
+  "scenario": "colony",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 180,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 210,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 240,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 270,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 300,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 330,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 360,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 390,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 420,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 450,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 480,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 510,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 540,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 570,
+      "type": "wait"
+    }
+  ]
+}

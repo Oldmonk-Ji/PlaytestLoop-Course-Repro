@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220">
+<defs>
+<linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a4a5a"/>
+<stop offset="1" stop-color="#0a1420"/>
+</linearGradient>
+<radialGradient id="air" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#9ff7ff" stop-opacity="0.8"/>
+<stop offset="1" stop-color="#9ff7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<path d="M0 0 L300 0 L300 60 Q250 40 220 80 Q180 120 140 90 Q100 60 60 100 Q30 130 0 110 Z" fill="url(#rock)" stroke="#050a10" stroke-width="4"/>
+<path d="M0 220 L300 220 L300 160 Q250 180 220 140 Q180 100 140 130 Q100 160 60 120 Q30 90 0 110 Z" fill="url(#rock)" stroke="#050a10" stroke-width="4"/>
+<ellipse cx="150" cy="110" rx="60" ry="40" fill="url(#air)"/>
+<circle cx="150" cy="110" r="20" fill="#d6fbff" opacity="0.6"/>
+<path d="M40 60 L60 80 L50 100" stroke="#5a6a7a" stroke-width="4" fill="none"/>
+<path d="M260 160 L240 140 L250 120" stroke="#5a6a7a" stroke-width="4" fill="none"/>
+<circle cx="90" cy="150" r="6" fill="#c9a24a"/>
+<circle cx="210" cy="70" r="6" fill="#c9a24a"/>
+</svg>

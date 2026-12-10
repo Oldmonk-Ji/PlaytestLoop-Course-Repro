@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-survival",
+  "files": {
+    "assets/authored/berry_bush.svg": "216f3395d322bac62329d7dc71869fca7448be76d10e971e4aa561a44995b8b5",
+    "assets/authored/berry_bush.svg.import": "a03dd1d9e701c2205b3342e04411816a17145c67af62ce0ccb946b46b7caef2e",
+    "assets/authored/player_sprite.svg": "65f1a3d364236ed7cd4fc85046901f78c40e11ddd110ac7801c27f66d1ecc9c7",
+    "assets/authored/player_sprite.svg.import": "9f3495499dd7237f6887abd393c2fdcc571fc1f869b34204ef7fc43d591800db",
+    "assets/authored/rock_prop.svg": "550c390e7d9fc642ba2c413f26a3ee0925f2bf95128254f55741f3f68e50b21c",
+    "assets/authored/rock_prop.svg.import": "965ac8125f8b96d0c795b5d86ba160e02e4bfb4e6e1f0896ed270ced3faa29c8",
+    "assets/authored/title_vista.svg": "8f9535062e525f27ad1a0866bc2caae44e54824be34f9140b383bafb4903d1e4",
+    "assets/authored/title_vista.svg.import": "725cd715be285d2a44b6db12bf13198b8f251b24f5a7d2f87a5f47a35e46250d",
+    "assets/authored/tree_prop.svg": "4c4bb9dd25a6b9ad6cc00c0243ba988ef8e84cbf10d02a4be9715de26cb27963",
+    "assets/authored/tree_prop.svg.import": "6e932c43569e6be0dad63d1611fa596e753801487d01a6f8c5c641074050d6ee",
+    "demo_outputs/craft_and_build.json": "3b471168fb710071f9b8934ae1dc3a87a44e4a826d26ba80acbd63eee9dde781",
+    "demo_outputs/night_survival.json": "2f5d69225302d1e80aa79e93bf8f5c0038caf72ab360e822f4fda555d929a016",
+    "demo_outputs/title_and_gather.json": "bcffd1e85d9462dd2d72846a8be23937f44264a0d9574a7416d9656d2aedd1e8",
+    "Main.gd": "6c743bc9600c61f28c1352d8b70402457672cbf620257d4729415226cea94d2d",
+    "Main.gd.uid": "96dab95704f118860ea50cf23ef2f1285c7f4a9bc0bb07c551235e48def24c62",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b3198e7d29b5e5f05f366184d99f9024d7ed4795fc7c59e85bcd52591e2d1c53"
+  },
+  "traces": [
+    "craft_and_build.json",
+    "night_survival.json",
+    "title_and_gather.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "craft_and_build.json",
+      "night_survival.json",
+      "title_and_gather.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

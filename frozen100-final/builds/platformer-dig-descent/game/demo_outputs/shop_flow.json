@@ -1,0 +1,50 @@
+{
+  "scenario": "shop",
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 20,
+      "type": "wait"
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 180,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 880,
+      "y": 400
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 300,
+      "type": "key_down",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 360,
+      "type": "key_up",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 419,
+      "type": "wait"
+    }
+  ]
+}

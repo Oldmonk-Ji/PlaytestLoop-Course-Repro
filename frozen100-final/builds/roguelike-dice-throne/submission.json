@@ -1,0 +1,45 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-dice-throne",
+  "files": {
+    "assets/authored/die.svg": "634029cdbe3040fe1061e6a51aa3f161b22d4ea22295b6683540e50d157c3753",
+    "assets/authored/die.svg.import": "c10b618eaccdd0915fb2617fa5b62aaa60480f45a97d3bfb106e88cfb16dfe8b",
+    "assets/authored/dungeon.svg": "6f4d6010880f318c6fa9c981379c3624479210fedc559ba59eb74c79c14f1f20",
+    "assets/authored/dungeon.svg.import": "9a1b9d03fd3d967b3f874ec31fc9e338c53b724fc02ac6d202131a9c5b6ed0f7",
+    "assets/authored/goblin.svg": "29740399fc170aac7af9e004e1aa4bc43aa3e9aac6cd1ff413c8cb4bda780a2f",
+    "assets/authored/goblin.svg.import": "4b90f352c1b9a6e87aa6ac0ec10b9657f4a2076050e2f6ba98ef2fb677e54f87",
+    "assets/authored/hero.svg": "d3831014fc5533a6106aca782c64e6052812391b7d45ddfeb540d115d2d50935",
+    "assets/authored/hero.svg.import": "8bff48a7857a6944ad1bf0ec4dab768801eddd3da319ccbccbd60258458fc6d9",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "08072b0ef2fd15aa9d3da87e756f2eddc287651bf4ab1627cd1b8866bdef812b",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "e94bd9c3a530f98e0a29557d736f49437321cc72a5c2870554735c8173dbc280",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "064984c1705a49c79d80f2b07db6c55aba3922819dd0e79df562005ec8ee80e4",
+    "demo_outputs/combat_reroll.json": "9cd979609a4f7c9eb826c3a78e9d7815a85319f48d5635af1713dd0d5a9c86f4",
+    "demo_outputs/loot_and_map.json": "e150f5642d19db5f1cfc079813fab288a4e2d35a2feaa26986000f434770f9bf",
+    "demo_outputs/title_to_combat.json": "f5579c772821f4d76a6805fb354e7fc1704bcd38d2a5b17134c77b02cabd9ff4",
+    "Main.gd": "a661931bd7bcd113d96792816e78220cf1e249c2ace6334174bd9d9368bb6dd2",
+    "Main.gd.uid": "196f809f013889eecd742c2eb65c5da8e89fb4da5d319217b35a4adfb37c59db",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "13e86b67411c2cbf7dafa4e0ad0fef9cc52128b9b273c506990e06188a8f4c37",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "4466640fec6a88ea239dd5be7e30b98908571c53e015b67b8a874c7046e76f1b"
+  },
+  "traces": [
+    "combat_reroll.json",
+    "loot_and_map.json",
+    "title_to_combat.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_reroll.json",
+      "loot_and_map.json",
+      "title_to_combat.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

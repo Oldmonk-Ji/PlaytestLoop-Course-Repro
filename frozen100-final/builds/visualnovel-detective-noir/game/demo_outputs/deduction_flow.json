@@ -1,0 +1,59 @@
+{
+  "scenario": "deduction",
+  "duration_frames": 400,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 190,
+      "y": 200
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 230,
+      "y": 480
+    },
+    {
+      "frame": 100,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 480,
+      "y": 200
+    },
+    {
+      "frame": 130,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 610,
+      "y": 480
+    },
+    {
+      "frame": 170,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 770,
+      "y": 200
+    },
+    {
+      "frame": 200,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 990,
+      "y": 480
+    },
+    {
+      "frame": 250,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 1120,
+      "y": 670
+    },
+    {
+      "frame": 320,
+      "type": "wait"
+    }
+  ]
+}

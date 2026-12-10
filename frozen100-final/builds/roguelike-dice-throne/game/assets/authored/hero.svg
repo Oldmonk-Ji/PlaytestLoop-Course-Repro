@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="260" viewBox="0 0 220 260">
+<defs>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a2f4a"/><stop offset="1" stop-color="#3a1224"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe7f2"/><stop offset="1" stop-color="#7d8aa0"/></linearGradient>
+<linearGradient id="ember" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#e8622a"/></linearGradient>
+</defs>
+<ellipse cx="110" cy="244" rx="78" ry="12" fill="#000" opacity="0.35"/>
+<path d="M110 60 L168 96 L176 210 L44 210 L52 96 Z" fill="url(#cloak)" stroke="#1c0a14" stroke-width="4"/>
+<path d="M110 70 L150 100 L156 200 L64 200 L70 100 Z" fill="#4a1a2e" opacity="0.6"/>
+<circle cx="110" cy="52" r="34" fill="#e8c39a" stroke="#1c0a14" stroke-width="4"/>
+<path d="M76 46 Q110 6 144 46 L144 34 Q110 -2 76 34 Z" fill="url(#steel)" stroke="#1c0a14" stroke-width="3"/>
+<path d="M110 18 L110 44" stroke="#1c0a14" stroke-width="4"/>
+<circle cx="98" cy="54" r="4" fill="#1c0a14"/>
+<circle cx="122" cy="54" r="4" fill="#1c0a14"/>
+<path d="M100 68 Q110 76 120 68" stroke="#1c0a14" stroke-width="3" fill="none"/>
+<path d="M150 120 L196 60 L206 70 L162 132 Z" fill="url(#steel)" stroke="#1c0a14" stroke-width="3"/>
+<path d="M196 60 L206 70 L214 52 L204 44 Z" fill="url(#ember)" stroke="#1c0a14" stroke-width="3"/>
+<path d="M40 130 L20 190 L34 194 L52 138 Z" fill="url(#steel)" stroke="#1c0a14" stroke-width="3"/>
+<circle cx="110" cy="150" r="16" fill="url(#ember)" stroke="#1c0a14" stroke-width="3"/>
+<path d="M110 138 L110 162 M98 150 L122 150" stroke="#3a1224" stroke-width="3"/>
+</svg>

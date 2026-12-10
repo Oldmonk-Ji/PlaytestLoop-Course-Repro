@@ -1,0 +1,50 @@
+{
+  "scenario": "dungeon",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 130,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 160,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 200,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 300,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 380,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 440,
+      "type": "wait"
+    }
+  ]
+}

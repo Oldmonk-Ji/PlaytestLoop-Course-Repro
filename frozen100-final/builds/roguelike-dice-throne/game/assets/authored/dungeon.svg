@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1024"/><stop offset="0.6" stop-color="#2a1830"/><stop offset="1" stop-color="#120a18"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#ff9a4a" stop-opacity="0.35"/><stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/></radialGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a44"/><stop offset="1" stop-color="#22162c"/></linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<rect width="1280" height="720" fill="url(#glow)"/>
+<g opacity="0.5">
+<rect x="0" y="0" width="1280" height="90" fill="url(#stone)"/>
+<rect x="0" y="630" width="1280" height="90" fill="url(#stone)"/>
+<rect x="0" y="0" width="70" height="720" fill="url(#stone)"/>
+<rect x="1210" y="0" width="70" height="720" fill="url(#stone)"/>
+</g>
+<g opacity="0.35" fill="#0a0610">
+<rect x="90" y="110" width="120" height="60" rx="6"/>
+<rect x="240" y="110" width="120" height="60" rx="6"/>
+<rect x="920" y="110" width="120" height="60" rx="6"/>
+<rect x="1070" y="110" width="120" height="60" rx="6"/>
+<rect x="90" y="550" width="120" height="60" rx="6"/>
+<rect x="1070" y="550" width="120" height="60" rx="6"/>
+</g>
+<g opacity="0.6">
+<circle cx="200" cy="200" r="6" fill="#ffb060"/>
+<circle cx="1080" cy="200" r="6" fill="#ffb060"/>
+<circle cx="200" cy="520" r="6" fill="#ffb060"/>
+<circle cx="1080" cy="520" r="6" fill="#ffb060"/>
+</g>
+<path d="M0 360 Q320 320 640 360 T1280 360" stroke="#ff9a4a" stroke-width="2" fill="none" opacity="0.15"/>
+</svg>

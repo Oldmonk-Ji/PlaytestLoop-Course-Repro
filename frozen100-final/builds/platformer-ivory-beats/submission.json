@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-ivory-beats",
+  "files": {
+    "assets/authored/grid_backdrop.svg": "4277788de2b6050ff0e8425ae2e4fcfe84c7bf30162af9fd7f16da747896a4dd",
+    "assets/authored/grid_backdrop.svg.import": "5e57f6e9b2839738a7857d5024b25d0c3c3e9c7fe406c7bc3f90932c6cac87e8",
+    "assets/authored/lane_icon.svg": "2bd516f46647b88d6b46caa61dd7d5886e492900cc8c302951824b6d5fc99725",
+    "assets/authored/lane_icon.svg.import": "ec1d584291f5fafa09afdc5dbb8ab29e0982b33b8667c6b7ccea716bc6813a06",
+    "assets/authored/record_badge.svg": "242644cfb1b02387881346bf360d5a614cc63c82e29ea39696833b3e68460227",
+    "assets/authored/record_badge.svg.import": "9cab25ec98670fb5ebf3b0e1592e098865896674f3006b9c37a977e674b7f2f8",
+    "assets/authored/strike_line.svg": "eb7ee5d141aa10f290728fe1784019015cff9ca576aa800ed4b2696f7e3d93bc",
+    "assets/authored/strike_line.svg.import": "786c5c981e74f5eaf4c194caa6428524985f8a27f1e839ea7fe933a40ca7234e",
+    "assets/authored/tile_shard.svg": "17d860316a9c33bf4ad9f4150d16e6ff800206dded8d6eef265db973027a3f7f",
+    "assets/authored/tile_shard.svg.import": "98fe8beae7f6df323341b4fa2bf6dcc82cf9a347c426f840a414a9bdf69ee13a",
+    "demo_outputs/sprint_run.json": "6cd36b9ccefb11d2127f25a4a5c269efa16d2c2755b5ea2f3ef720ed35f2da13",
+    "demo_outputs/survival_run.json": "319a759feaded59e60c88a3fe5a14f8438e72175229c9ab399f63f190ecc4b57",
+    "demo_outputs/title_flow.json": "4c01a94383dac7fa648e65a4da7f52352189dd06dea9b8e589fab31fe00e6022",
+    "Main.gd": "97162660308e0daa835e9c2b7d6dc1696e5f82bfc9d4670a69164b56d10526b3",
+    "Main.gd.uid": "e7ab6afdcf6fa332316d4312051048aadd836e4edcb55eb84e27f9dab87ade79",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "30eb3df7cc0ab4e5cf9f9344575ebab98bf70e170c4ae927497a422e4faeed60"
+  },
+  "traces": [
+    "sprint_run.json",
+    "survival_run.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "sprint_run.json",
+      "survival_run.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

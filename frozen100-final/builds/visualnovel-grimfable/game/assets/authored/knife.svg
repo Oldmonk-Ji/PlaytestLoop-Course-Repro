@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+<linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#e8e8f0"/>
+<stop offset="0.5" stop-color="#a0a0b0"/>
+<stop offset="1" stop-color="#606070"/>
+</linearGradient>
+<linearGradient id="handle" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4a2a1a"/>
+<stop offset="1" stop-color="#2a1a0a"/>
+</linearGradient>
+</defs>
+<g transform="rotate(-30 200 200)">
+<path d="M120 180 L280 160 L300 180 L280 200 L120 220 Z" fill="url(#blade)"/>
+<path d="M120 180 L280 160 L300 180" stroke="#f0f0f8" stroke-width="2" fill="none"/>
+<rect x="80" y="175" width="50" height="50" rx="6" fill="url(#handle)"/>
+<circle cx="105" cy="200" r="8" fill="#8a6a4a"/>
+<circle cx="105" cy="200" r="4" fill="#c4a060"/>
+<path d="M240 175 Q260 170 270 180" stroke="#8a1a1a" stroke-width="3" fill="none"/>
+<circle cx="255" cy="178" r="4" fill="#8a1a1a"/>
+<circle cx="265" cy="185" r="3" fill="#8a1a1a"/>
+</g>
+</svg>

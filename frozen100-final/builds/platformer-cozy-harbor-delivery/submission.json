@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-cozy-harbor-delivery",
+  "files": {
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "704d48ab7f9d548b6a48e18c8d45b7e25dd8a2f22c045bc4fa7bc8e5dcf442be",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "58ad3c5e0fba76678813c52b1eaa7a11900c780c1a2073731c9ed62fb4fd5f06",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "eafcc1bddecb2f26cdaab45892614f418f9878d50f68802b0149a2c4816b0643",
+    "demo_outputs/delivery_run.json": "d2146ec5e1876931510efbb8d5ca78059298ba28723eec7e7d246184367e97bc",
+    "demo_outputs/title_flow.json": "e7a43c2806223fb1ade21351336f3861c0da7efa5b607d06e4a9309b49c7da4c",
+    "demo_outputs/upgrade_flow.json": "dbb40141713b987b887558d7a149ef97b3f7e7446ca20c963bf24df3ee3c1c08",
+    "Main.gd": "8e477c92c4c057e5175d859f116b642fa3bab2f7af1aede5fbfe5bdd257c8b6d",
+    "Main.gd.uid": "01ac22e4c2e50e0e97d07e3dae6f026a8159f26e7a41bde6939695d79a29ea56",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c70805780ff0b98baa27e25ea2fdee24a2eabb9412cd1242ca4e8be50af7c5ec",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "8d391c776c794966208f205d3f0c9b3fc815b7850574e8e40fb0d89115a76632"
+  },
+  "traces": [
+    "delivery_run.json",
+    "title_flow.json",
+    "upgrade_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "delivery_run.json",
+      "title_flow.json",
+      "upgrade_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

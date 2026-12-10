@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "sports-boxing-gym",
+  "files": {
+    "assets/authored/bell.svg": "965f7f07217126a6540cc7dcda5bb5f6bb036463ff2addb6528f05a3a71fa61d",
+    "assets/authored/bell.svg.import": "4b540a53a4f7d3501f81b37e90c48ad1c67adfa01af120c8b90e59f15e5404d1",
+    "assets/authored/boxer.svg": "e93ac09189d49824f1aeb29b6a329cadaced478edb390aa2d941f9cf0f8ecdd8",
+    "assets/authored/boxer.svg.import": "c2f0d607c3a3ab191518b8262972e93a2b72919f8f93c953c74ea57ce98d30e2",
+    "assets/authored/glove.svg": "19251c6730c6ed487a584af592be166d74255222b937d463fd18c3b7b27fd2f3",
+    "assets/authored/glove.svg.import": "31ae34076ececcc7b9f96ac1e7e23bd3ae438e97a59681b7884c680232caf1f8",
+    "assets/authored/opponent.svg": "2a8e8fd962cf2403b73d091d993603563cc6dd2d352c266ade7172fc7cbed2a1",
+    "assets/authored/opponent.svg.import": "eaac2f5a132c2a51ac6452be649178384d267722aebfcfc589cbce2bce78088b",
+    "assets/authored/ring.svg": "13a7b948956d33c60e6db56ab9222dbc59f765e2238edfb4a518890a733835be",
+    "assets/authored/ring.svg.import": "f1e419089cde884da7fe1608e3edafe1b499eaa6b655cf9815e86cf5576084aa",
+    "demo_outputs/fight_demo.json": "7c78c1b23bd4c41a1a6735f5d084c987b41a2626b5e82b4964c560bd6bc35830",
+    "demo_outputs/title_flow.json": "d60d703dd56f13f499dddb0872fcadaff217b506b3ade044889e9de4799ac515",
+    "demo_outputs/training_demo.json": "9e847be9c61add956b85b80b825330ab86eb03cf18519c6623e3eb888d035829",
+    "Main.gd": "fee82a73221a4c5f5d2693452f54efd7f8f707291d6cac9f96d1e99cdc52710b",
+    "Main.gd.uid": "410c958ec2061530ac74e3020bc6fdb5d84c4b7d6167e1b3b0030f7253d38d8b",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "bd9abaae08b0b8125cd78dd46d7a3ba34b42b0c4d6c87cac0b0e81cac98798e7"
+  },
+  "traces": [
+    "fight_demo.json",
+    "title_flow.json",
+    "training_demo.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "fight_demo.json",
+      "title_flow.json",
+      "training_demo.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "scenario": "play",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 520,
+      "y": 342
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "C"
+    },
+    {
+      "frame": 180,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 1080,
+      "y": 345
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "B"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 360,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 424,
+      "y": 534
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

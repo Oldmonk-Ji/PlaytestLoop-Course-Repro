@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8b0a0"/><stop offset="1" stop-color="#6e6656"/></linearGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8a090"/><stop offset="1" stop-color="#5a5244"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3a2a"/><stop offset="1" stop-color="#4a1a10"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="480" height="320" fill="none"/>
+<g stroke="#2a2418" stroke-width="4" stroke-linejoin="round">
+<rect x="40" y="180" width="400" height="120" fill="url(#wall)"/>
+<rect x="40" y="160" width="400" height="24" fill="url(#wall)"/>
+<g fill="url(#wall)">
+<rect x="40" y="140" width="40" height="24"/><rect x="100" y="140" width="40" height="24"/>
+<rect x="160" y="140" width="40" height="24"/><rect x="220" y="140" width="40" height="24"/>
+<rect x="280" y="140" width="40" height="24"/><rect x="340" y="140" width="40" height="24"/>
+<rect x="400" y="140" width="40" height="24"/>
+</g>
+<rect x="20" y="100" width="80" height="200" fill="url(#tower)"/>
+<rect x="380" y="100" width="80" height="200" fill="url(#tower)"/>
+<path d="M20 100 L60 40 L100 100 Z" fill="url(#roof)"/>
+<path d="M380 100 L420 40 L460 100 Z" fill="url(#roof)"/>
+<rect x="200" y="220" width="80" height="80" fill="#3a2a18"/>
+<path d="M200 220 L240 180 L280 220 Z" fill="#3a2a18"/>
+<g fill="#2a2418">
+<rect x="40" y="200" width="16" height="24"/><rect x="80" y="200" width="16" height="24"/>
+<rect x="120" y="200" width="16" height="24"/><rect x="160" y="200" width="16" height="24"/>
+<rect x="300" y="200" width="16" height="24"/><rect x="340" y="200" width="16" height="24"/>
+<rect x="380" y="200" width="16" height="24"/><rect x="420" y="200" width="16" height="24"/>
+</g>
+</g>
+</svg>

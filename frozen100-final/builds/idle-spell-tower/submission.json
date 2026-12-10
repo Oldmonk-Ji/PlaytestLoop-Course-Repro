@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "idle-spell-tower",
+  "files": {
+    "assets/authored/crystal.svg": "23ebf7be20324e86b2f5712c781b930fbee7afda2effa2a01c4f7ee7def1b232",
+    "assets/authored/crystal.svg.import": "ffd7e6976e9ae8a0185dba0b44c78fcb9c822f182f46d1bcb49b989befc8f040",
+    "assets/authored/monster.svg": "3d7f6942821c7f5e0e8a09f744175a2e48979575a1718698871882f66c465cd3",
+    "assets/authored/monster.svg.import": "f29a487074751cc6d04cef8012bbd9d9db4adb5e6b21547277e3a9d52abe1f68",
+    "assets/authored/spellbook.svg": "73f215a6b42a77e25265a741f6088b650c9a49b70a15a25eee673e2684ad2226",
+    "assets/authored/spellbook.svg.import": "c007d9f9df1d3b90712ef5f39bbb611945a7909c78a0b7e01dfd15d888807648",
+    "assets/authored/tower.svg": "818cd484cd662ba7fc0818776f39de3c15c0071762c4a5b2d3e1328346aeff7d",
+    "assets/authored/tower.svg.import": "66cdbb09f9845428210fe4ce85ea4eea59d98ca40dad9c03a5bc90d506103817",
+    "demo_outputs/prestige_flow.json": "bfb01685a7f104e7682a991339e2117597126de11065521f35b72145e932b51b",
+    "demo_outputs/research_and_build.json": "da16d14545f332ffeb9b0cde01b226d2e51ea501242cd5d8fdb6ede9c91779f3",
+    "demo_outputs/title_flow.json": "ed50d60d60a6db0e8163eb6bf124bb683f03f269a42d323f626a53a14ba2fe2c",
+    "Main.gd": "f9fc21a044f08caccd480a053b1779d27fd502d520c9c89c2f75b7e94be3fc6b",
+    "Main.gd.uid": "193abdcb6ed97598d7996134c42e33f188383be23b3e5263679416cc3ad9313e",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "0eb929afd45672f8cdd28d611dbdb1b676c47ca97657ee540feded4a5d83bf43"
+  },
+  "traces": [
+    "prestige_flow.json",
+    "research_and_build.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "prestige_flow.json",
+      "research_and_build.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

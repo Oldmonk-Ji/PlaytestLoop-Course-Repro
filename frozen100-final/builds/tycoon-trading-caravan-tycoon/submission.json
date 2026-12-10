@@ -1,0 +1,53 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-trading-caravan-tycoon",
+  "files": {
+    "assets/authored/caravan.svg": "af7ae98f638a1c5b3ce579f5f59e6cdc4c91725161edd2ab55874b767c286893",
+    "assets/authored/caravan.svg.import": "fad76dd736b29494e401112d6c588ce71e6c295953b2f5c6461a3b352eb8f869",
+    "assets/authored/coin.svg": "2fac0fa8e4b4b5d099d72ff699ce5beb4e8148482fdb8b202f2366df2a9c4e51",
+    "assets/authored/coin.svg.import": "6a907a3b4edafca9f0c84cf1b794bc0def342bd2a5b63b374473f1a0a66fdab1",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "d292478e4b7e85c5dc2bd1b2c4df3ba4581eaaec971806f0e0ca465400ee76b7",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "905fb6a91a60ecf8f667744f9d14f5c8b51956963b9b267aa25db1dff62f8c0f",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "a7c38bdfb5e75cc43db4a3c56ff7d1ef05d2c8ce3a666a99a28072db3cbb51ae",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "150af8a6ab7a16010f2e08f92cc19a889ad64a0baef7363b303654d2ff634d40",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "8dca36d6139c5d4a4274e4db13e5327f31c272a91a00cb856cdc9c149719901b",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "e69503de340ec9d114314afdf5fdeb0ba671752d88f548a82d9890919a370616",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "89427b4d61a6aaa87b7ad787d60ca7d963e81c8609f1b8b700fa5cae04778e9b",
+    "assets/authored/scroll.svg": "fb4ed5b86d06ccd21361292130725938e09f6c4208ed9a10b348969fcab30203",
+    "assets/authored/scroll.svg.import": "35f89e7bced72924194142a79dbe23f90460425fb4de1674a8ce571b933bc51a",
+    "assets/authored/town.svg": "119471892c969a63d7217236009ac6bea7cb1252e3a6ebbed433785fe2824bc6",
+    "assets/authored/town.svg.import": "9b4d74d7da8a718c4ac164bfcbba4055bdf01d150c6cdbfb60d01c5ce4f64313",
+    "demo_outputs/route_and_arrive.json": "fa5a7ce77e3a10c03880f4a799e5dbc9f21190470378737fc05f370e8d3cf8fc",
+    "demo_outputs/title_to_first_trade.json": "1dbe337705d728833c1aba1472f10ee81a9050d7dc497c2c2d815f9be4462169",
+    "demo_outputs/upgrade_and_victory.json": "e035a1f02e737262003bf1a63243141723174694609441e476e858bec5153f46",
+    "Main.gd": "e5f1e8ec8a99676855a8936ba21274dc6b43fbd5af4fc6077ae98c407057630b",
+    "Main.gd.uid": "6d74bad3fea0bf1dfd757e486a03244edd0c4db8014c9bbeaa7cd194e2f8e922",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "e0abdb54fbfff043695b2ab9f2a962e93fc0df5374da65149e1cea63a3e539c2",
+    "RenderKit.gd": "7a1613679a908bb7086673c97706c0701f65551a28bc748f32f0d4b6d35026c3",
+    "RenderKit.gd.uid": "fd45c8acee76143dff85c1ae195ec37115dd2ac07ca5e3d6daf3567cd31b7664"
+  },
+  "traces": [
+    "route_and_arrive.json",
+    "title_to_first_trade.json",
+    "upgrade_and_victory.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "route_and_arrive.json",
+      "title_to_first_trade.json",
+      "upgrade_and_victory.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

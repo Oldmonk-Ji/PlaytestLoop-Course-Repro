@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-breach-tactics",
+  "files": {
+    "assets/authored/alien_invader.svg": "23227ac19cb34c92dda6b54cc0bc6f4ac44a9a9f3dda4816e12da959c6ca8c39",
+    "assets/authored/alien_invader.svg.import": "6ef4972e294eb5004db2cd40153aa1faae9a22b72c6c515e45084ceb0291c291",
+    "assets/authored/city_grid.svg": "3553209192b3f15f1122cdf25e649f4e711e1287879e111801334701fea9866f",
+    "assets/authored/city_grid.svg.import": "9813e412e132fd70b1ca1d2d804a3cfc51435660a3704d7880607f23664bc2ad",
+    "assets/authored/mech_squad.svg": "6cdc5528c20ba47d7255d673329ae0e0aa4a339507d88c2d40e4a93c5acbaa59",
+    "assets/authored/mech_squad.svg.import": "097ba76aae613dbfd365015fa21479f1abfbd0be3074e74cb9e9c614847557a6",
+    "assets/authored/reactor_core.svg": "c1f67204ac5c8183b25309b77f1f2b25a5b402d5a5a01fffb32138c9c4b09135",
+    "assets/authored/reactor_core.svg.import": "4b5b4e26b2dc1861726f05a40a1f727d21c5671d73c0250871d60c508386bc0d",
+    "demo_outputs/battle_actions.json": "18389ace02bbe0476c3322dd4921971ad773c16e43f80d0c3a78d65feb0299e3",
+    "demo_outputs/title_to_battle.json": "04ccec41c66b383dcba671162fe07ea3b149ddc7a0ab5816a975e08814423805",
+    "demo_outputs/upgrade_flow.json": "3389595fa78a98d83be8e506c6f1dc27c3279b30469ad5afef71d2b2b3b2f350",
+    "Main.gd": "94c5a0de7ad970302440f567b13b00a417cdad6715033570c1ae092f67898136",
+    "Main.gd.uid": "77a7918ce79f17de71f0635aadc3572709835527fe9b137902770460b66ab300",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "3ab339aa4fbb6fbe15b1c206dd2ac1d7377742a8bb2a7f7049f5e3c7e0e68827"
+  },
+  "traces": [
+    "battle_actions.json",
+    "title_to_battle.json",
+    "upgrade_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_actions.json",
+      "title_to_battle.json",
+      "upgrade_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

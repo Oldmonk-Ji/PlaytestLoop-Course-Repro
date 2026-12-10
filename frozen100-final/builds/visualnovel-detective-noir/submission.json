@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-detective-noir",
+  "files": {
+    "assets/authored/detective.svg": "dc8f90cf2c6e160eafd54b9aa153a871b5f3a8c897f69e4c0ea0c5d2d27c1808",
+    "assets/authored/detective.svg.import": "7b80a34713c519fccff02d5d2a0ebf7176f068c38d55db2a4ad6b633f944f33f",
+    "assets/authored/evidence_board.svg": "8a14d5c0216748cbb18bc1548f6ddffabc5c58f38a1c193e96b48e83aa6a25d9",
+    "assets/authored/evidence_board.svg.import": "fc9d2b4ac259881b3632ce03dafa68697ba1fd573af42f097013c342ee84c607",
+    "assets/authored/notebook.svg": "3793fe648b097cd412c452f382b02173c29bdb4b00a5969f825a22e931b60ae4",
+    "assets/authored/notebook.svg.import": "3cc644130087f1147afc726ca9d106ecfb0da28664373d0f4ff1929a570f6113",
+    "assets/authored/rain_city.svg": "fd049346ae5e0ff48a1130e5bcba86fd8fced335504997096fdea02942ffdffc",
+    "assets/authored/rain_city.svg.import": "b0bda75ac57c6ae210eba68ca213a004369a242e6f13865a10bb3360487df30f",
+    "assets/authored/suspect.svg": "12292bee796c8a87dff33a516cf699cc3e9f18bde6b89bd64e2b6b39b0a7266a",
+    "assets/authored/suspect.svg.import": "99f8bc83500c2f4a35e1033b2ae0094105560872d3ef0f2cb6eb77d7e1abef08",
+    "demo_outputs/accuse_win.json": "36f9b7f3699d0faa3ec2e7dea2245e9ce46b1ba1eb64cd1824ed3682acdb9c2a",
+    "demo_outputs/deduction_flow.json": "fde18d1c0c46afffb050da36b07221a6ab22ec463890a1c4b0f37024f50b797d",
+    "demo_outputs/title_to_case.json": "7098751a88118f76c33db411b1cb9cb6db608e76be09f4b2a32d2a9a9fb62b9c",
+    "Main.gd": "05313e88dabd7eea2affb300a299b77e9c2423ca5650a2345b717bd5424673b1",
+    "Main.gd.uid": "a3e5076accd25ea2849cd2708d08425e277e14109dad16b9602fb4db28aca05c",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "2118cc1ca71f39191fd7849a7b2ecd214920782d69243b9cdd4a570059a37de7"
+  },
+  "traces": [
+    "accuse_win.json",
+    "deduction_flow.json",
+    "title_to_case.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "accuse_win.json",
+      "deduction_flow.json",
+      "title_to_case.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

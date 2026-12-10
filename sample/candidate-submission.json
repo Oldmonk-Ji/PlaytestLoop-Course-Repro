@@ -1,0 +1,41 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "cardgame-autobattler",
+  "files": {
+    "assets/authored/creature_beast.svg": "622b7738ea3d27674771c7b9b0f4207d28b3482cfdeb97b9f1cdec6e48cdf8be",
+    "assets/authored/creature_beast.svg.import": "8a590f9cc449ffe8e223ed7d42e0c411c61f01be506d7cb3e64d0313a7834fb4",
+    "assets/authored/creature_dragon.svg": "31efb17eb9b5ca0f77660bd460ef29649a9a8dff99b7dc4124bca1b77fd579ce",
+    "assets/authored/creature_dragon.svg.import": "ff6cc92af87f9a8af3fb8d5e08879a29d962d4f390b6efd9bcea4e8e6d33b9e2",
+    "assets/authored/creature_elemental.svg": "3f510735f84c912bd0fa2a749c18d10f26be93cb356b1e49a84da29a673ce546",
+    "assets/authored/creature_elemental.svg.import": "7166d8331aff052135a8ef37236b8fed40c4a8ab20fb00cc99e28e11d11d2f5c",
+    "assets/authored/creature_mech.svg": "d524e8d4e9320be56834f48dd1b5445b668bddea7ff3631ddae99ce8fba63efe",
+    "assets/authored/creature_mech.svg.import": "5ad2a84d4a446247c0b9bd2aac70abc5ef1c8104f741164cd9a165f2f137e7f4",
+    "assets/authored/creature_undead.svg": "f71a7882aa3f2b642240d573308d2392e066ebe63803e34563f74fd479a0d57a",
+    "assets/authored/creature_undead.svg.import": "d4dbcd3b21becacbce32b887c04e7eba2b2162c879f882f5211dd5a5ef787bac",
+    "assets/authored/tavern_bg.svg": "9cf4fefb662672e6d003718c2a7f8c9bf79fb0e3ea495030575d34bda19e110e",
+    "assets/authored/tavern_bg.svg.import": "68ae7e2a3bcecbc3469e8eb2f331720d1f3553bb66d3a0f73945c6fb3ab83a2c",
+    "demo_outputs/battle_demo.json": "728953af8955955e6d8e9c696ef8d0895812edb73c6e2d61739d59f690f987c2",
+    "demo_outputs/late_game.json": "a91ce3d46304c99ae42046f42dae95e830f107ad24f7b7ca7a5ec43d50282058",
+    "demo_outputs/title_flow.json": "1155206e9d3ddbabf794c22a43813d0844080ba33cfcc4ad4e2936ee9aed5175",
+    "Main.gd": "cf0d77de07412943bb05e9c8cc8a76379e90d00f643c543b07e4f911de89c805",
+    "Main.gd.uid": "e16f21dc7eff3258a66fe21df6164b8e7e5bfec4b5c9410373396aca5b6fca87",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "22782b17eef24797c4fcf3b0605a72a7be7bb36352aa908e71223f0277c648ee"
+  },
+  "traces": [
+    "battle_demo.json",
+    "late_game.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_demo.json",
+      "late_game.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

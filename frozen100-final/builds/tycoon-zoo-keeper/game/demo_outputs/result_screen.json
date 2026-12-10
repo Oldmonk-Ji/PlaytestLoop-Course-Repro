@@ -1,0 +1,20 @@
+{
+  "scenario": "result",
+  "duration_frames": 240,
+  "events": [
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 180,
+      "type": "wait"
+    }
+  ]
+}

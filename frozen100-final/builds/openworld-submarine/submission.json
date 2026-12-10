@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-submarine",
+  "files": {
+    "assets/authored/cave.svg": "9ec323a8c933503296c0706001a1c93d2ae891e33532fac797677974ef71bbf4",
+    "assets/authored/cave.svg.import": "7282e37a7e4c7f39be3c526c1a7afa0de675a1fa88f384a77c075fb7948bd80e",
+    "assets/authored/creature.svg": "2c48439948858a17b183099434abc1a72227d9bbcfe5873e4d0b4bfe48f1ddec",
+    "assets/authored/creature.svg.import": "fe51b06cc92f636496a8bf0197c1d728e39406d160a40ab931c358ba08fbe40a",
+    "assets/authored/submarine.svg": "1f8978479b4a3eceef5fe1017898cd3119bdd47373113882a6bea48dde4ff5fa",
+    "assets/authored/submarine.svg.import": "c8f4621d90ea236531ad20a3b6e6ab6441eb53d0203ba9b18358b00ae36ab079",
+    "assets/authored/upgrade_icon.svg": "84c3a76c03b898b308810c1cd9ca17b6b85688ad671cb997fbfb81ea02a1fe38",
+    "assets/authored/upgrade_icon.svg.import": "ad4293e7964b357eb96a65f1d61755028f28d3fcbf449242cb8914f3d2c4aebb",
+    "assets/authored/wreck.svg": "bdab891103380426c649db5faa600ce2658a2399d91516c4bcd5d02af500680b",
+    "assets/authored/wreck.svg.import": "da038c56e4b87a2dc1895392c9debcf3f634b565c16248c785609dddb4e067da",
+    "demo_outputs/dive_and_salvage.json": "1ba598510c7466ca0b0463f2cb649aa8968d1d8b524ae1d896d9e53b95fce076",
+    "demo_outputs/title_flow.json": "40c2d2f7f956450ec4a4495e86b89d5c759bca1b37c4340037ccb47ba5f25bd2",
+    "demo_outputs/upgrade_shop.json": "efeb42e329d420c09045b33828513e7ca04a321546271236635d29d0a9c81a69",
+    "Main.gd": "7ed101727475aa6a33cad417300966646da9bdbd616b9e23e6a072e0d47fe0de",
+    "Main.gd.uid": "77906e0a7784359555f084ea7e8193917b2f753b94a922d62c062747c592f0d3",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "9a1fd1657139debc65a65c89fbab5e1f5e384dd7ea5a51ec018c5173d55a694b"
+  },
+  "traces": [
+    "dive_and_salvage.json",
+    "title_flow.json",
+    "upgrade_shop.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "dive_and_salvage.json",
+      "title_flow.json",
+      "upgrade_shop.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

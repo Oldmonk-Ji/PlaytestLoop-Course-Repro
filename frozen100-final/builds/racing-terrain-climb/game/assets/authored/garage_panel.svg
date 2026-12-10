@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="gbg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1c1428"/>
+<stop offset="1" stop-color="#0e0a16"/>
+</linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6a4a2a"/>
+<stop offset="1" stop-color="#3a2614"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#gbg)"/>
+<g opacity="0.15" stroke="#ffd98a" stroke-width="2">
+<line x1="0" y1="120" x2="1280" y2="120"/>
+<line x1="0" y1="600" x2="1280" y2="600"/>
+</g>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="url(#wood)" stroke="#ffd98a" stroke-width="4"/>
+<rect x="60" y="60" width="1160" height="600" rx="12" fill="#241a30" opacity="0.6"/>
+<g fill="#ffd98a" opacity="0.5">
+<circle cx="120" cy="120" r="6"/><circle cx="1160" cy="120" r="6"/>
+<circle cx="120" cy="600" r="6"/><circle cx="1160" cy="600" r="6"/>
+</g>
+</svg>

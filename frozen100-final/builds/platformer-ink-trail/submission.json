@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-ink-trail",
+  "files": {
+    "assets/authored/exit_gate.svg": "2961d8ad9c5db136680616cd103529a6c4f4a784b032359eab9136c53d490eb3",
+    "assets/authored/exit_gate.svg.import": "3231094d4027d3ab53d2e40c36e1af0b9976b90c1a219d2fe0ba25c8fbf85911",
+    "assets/authored/ink_drop.svg": "1dd13bc5f5d51c6403b3ddaa6b9af828f1428a6535e56109e2f6e678bc1cb5b6",
+    "assets/authored/ink_drop.svg.import": "4196097852c7aaa5352642019d391898c9c67c80a8a487ac1c4f51c935359c95",
+    "assets/authored/ink_spirit.svg": "c94e4a1e6dd5852bdf33b5bf879d585894a90062e94f7b80fe0682d9c8a5d655",
+    "assets/authored/ink_spirit.svg.import": "ec86d187b8c30e4d059fbcee03de3fc4449087ce9c421f7e1e70afc0016f5332",
+    "assets/authored/ink_well.svg": "7d5ad424006ed2dd21b1c7fd5ae1146978d6f064bf770c8f7ab6445c5742a50e",
+    "assets/authored/ink_well.svg.import": "ab3d1c3c55fa241ed3d6a61d2d7821ff09c2e967df404f9341172e235dd5d7a2",
+    "demo_outputs/level_play.json": "05a70d6d9d2b154c543c1f2e6b3a844bbb7af237dd0eeea3fe5eb7ddcd1812bc",
+    "demo_outputs/title_to_play.json": "599393493f275a03f0b90dd362bbd0e4d74f7bc05f051fa2eaf78d20d5d75df1",
+    "demo_outputs/world_select.json": "40339feb98d9cb9e132c74011da2fc88f1ce27fe735527115ab585f90ef8db21",
+    "Main.gd": "b20f578bacd8f08b42ce96caaea1c47c7e57d9ac687572a52435eed662ae28f1",
+    "Main.gd.uid": "1b78a231fd8d8fc4235e53da6eaf2b6091a090f0c9de76c9c981642106db9a35",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "79cfc1cb43b240fd5a3e49dde40059abd44f139fb71be57134dbe948071844dc"
+  },
+  "traces": [
+    "level_play.json",
+    "title_to_play.json",
+    "world_select.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level_play.json",
+      "title_to_play.json",
+      "world_select.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-thunder-valkyrie",
+  "files": {
+    "assets/authored/boss.svg": "3506a7cafb07c8701794d0cb74861c5b03c2b3659903eee1acdf75ea874104d7",
+    "assets/authored/boss.svg.import": "60bf25a4a2f71f726182962dc4a19b7723ab2c6e5eba654b7c34428b26fe995a",
+    "assets/authored/crystal.svg": "20fd16f42f0aad72941042b3b459b85a7d16911a21a788e7fb094879de570ccb",
+    "assets/authored/crystal.svg.import": "9236400add6017c3cabe6081e059f20ab0cb22192ce984cc8731c75103a8b292",
+    "assets/authored/interceptor.svg": "a7e7d6e27e2a5b8914808a94e3792651cb06d1dc2a831226501246af576f7f5c",
+    "assets/authored/interceptor.svg.import": "774cca6f208380a69eeed71ed2910959281888950c6ff34eb57ccf7b8b7724e9",
+    "assets/authored/nebula.svg": "a1b925c45e707c3bafd1ae7802981942488f9ca585b2fa69bd2729f9e98610e6",
+    "assets/authored/nebula.svg.import": "e45d9013e5b165bc04b3303952699d68c060971a89d80ceabbee05abe0b17c34",
+    "assets/authored/valkyrie.svg": "2b8094f2b14ef1fed2daf89eb3d3ffa29971c679fe3f0d17b78746d6a8312c0d",
+    "assets/authored/valkyrie.svg.import": "9f9f4678b79ad526b1c6bed5abb5871ed1b195dad0d8db976a7e5797a5f5edf5",
+    "demo_outputs/battle_dodge.json": "a57e9c56a43a03c3085217149f12d65fd1cef1e5f5fef9c0a302a5bc6d4399c0",
+    "demo_outputs/boss_fight.json": "80f53f46b9e64038ebb89fa5712c860c18a1fec3a95d35570e384842b2046c03",
+    "demo_outputs/title_to_hangar.json": "9d5960439c515d4ee14644658b7db8ada20d0ebab79f8519b3724c17e342bd80",
+    "Main.gd": "66a2b19941c1cb74f6660292ffa70c459dd652ffb724abe352dc61c8c012190d",
+    "Main.gd.uid": "99899ae72d907b5b368e7c4df4c3cba10666ebe14e5222b8badb3f6925133c37",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b0f8dfc20702c9e1a9b3b9032c47ba20c98dd88007a8daf323a45c62bbfe431a"
+  },
+  "traces": [
+    "battle_dodge.json",
+    "boss_fight.json",
+    "title_to_hangar.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_dodge.json",
+      "boss_fight.json",
+      "title_to_hangar.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "rhythm-note-highway",
+  "files": {
+    "assets/authored/gem.svg": "326738abfc6f07ef6d60d29af47e500013d5070958af571e9eee41b9526fae64",
+    "assets/authored/gem.svg.import": "df87b481dfa19649517e08f2e0c5be651e0f91d16d8f8e2a90adfcc65156154c",
+    "assets/authored/judge_bar.svg": "55955bd513ff253c29d198ab7d224493d7b36ffaba80a7e9a20bb578b726d57e",
+    "assets/authored/judge_bar.svg.import": "94b6362fd3a55af326a4e16e4fa39f8de95146a1dd55cd5eb10f115b7c6d0540",
+    "assets/authored/panel.svg": "738e3f6b38c3d9e29bdcd593fe8ab1fda969b83c4b7c792f0a2fe8948a915b1a",
+    "assets/authored/panel.svg.import": "33c7c2db798312ffbc70744408273bd19f30f5f2240ae948ad4fbd4aa7947fb5",
+    "assets/authored/stage.svg": "20f3e81a5a06c4e2510cf5c66bd1c73ec019c10c1f7c43725ed13b9f23d1ce35",
+    "assets/authored/stage.svg.import": "f4b3fa2dc03fb88939b05113918a334e17b6517714c4396759a64e6aa0a3d1e3",
+    "demo_outputs/results_screen.json": "8a7ecb0eaf320dc30d09fbce07c44acdd321d428c339be1068768bcdf90e7239",
+    "demo_outputs/song_select_flow.json": "dcca6e4d562644bdfca1989a8d5f8fee7cd3bffc1434364e9d2b0ae3a5688211",
+    "demo_outputs/title_to_play.json": "ee01857da707831cbfea905e707124d5402261d0075675a3669b7980db81215b",
+    "Main.gd": "2feb141c066d09b6b1e1cbf81f2b29179431afa4383bbde629b1882b99b193e2",
+    "Main.gd.uid": "383e78a6ac4441e38a18c7b8e123de3874ecef2095b438653fd6a64b4786c8a8",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "8e3d08cc753edbe988748e91105a7603fed3d6c729a84b8a75fa4e87a274262d"
+  },
+  "traces": [
+    "results_screen.json",
+    "song_select_flow.json",
+    "title_to_play.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "results_screen.json",
+      "song_select_flow.json",
+      "title_to_play.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

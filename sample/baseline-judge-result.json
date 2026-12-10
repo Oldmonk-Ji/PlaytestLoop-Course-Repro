@@ -1,0 +1,404 @@
+{
+  "status": "scored",
+  "evaluation_kind": "Internal GPT-6 Sol via ChatGPT subscription; not the official leaderboard",
+  "task": "cardgame-autobattler",
+  "model": "gpt-6-sol",
+  "auth": "chatgpt",
+  "benchmark": "d64cc5d817bd331a840a378e6e42c873b1139055",
+  "submission_sha256": "aeb0477c04eb427fcb8ac69893d37351042ff3c27a21b129de85bf4274b3e47e",
+  "rubric_git_sha256": "dd4b8c0c721c9ec3719edb61fcc8cb26b949f6dffb2ed8ee62dcd9cb91feb48c",
+  "reward": 0.19770833333333335,
+  "formula": "BUILD * (0.15*((M1+M2+M3)/3) + 0.35*((D1+D2+D3+D4)/4) + 0.15*((V1+V2+V3)/3) + 0.35*((A1+A2+A3+A4)/4))",
+  "metrics_100": {
+    "M": 31.66666666666667,
+    "D": 18.75,
+    "V": 15.555555555555555,
+    "A": 17.5,
+    "Overall": 19.770833333333336
+  },
+  "requirements": [
+    {
+      "id": "M1",
+      "agg": "max",
+      "aggregated": 0.35,
+      "per_demo": {
+        "battle_demo": 0.35,
+        "late_game": 0.3,
+        "title_flow": 0.2
+      },
+      "rationales": {
+        "battle_demo": "The shop, gold, board, bench, and timer are visible, but buying, selling, and placement are not demonstrated.",
+        "late_game": "A shop, board, bench, gold, and timer are visible, but buying, selling, and placement are not shown.",
+        "title_flow": "The shop, gold, board, bench, and timer appear, but no buying, selling, or placement is shown."
+      }
+    },
+    {
+      "id": "M2",
+      "agg": "max",
+      "aggregated": 0.2,
+      "per_demo": {
+        "battle_demo": 0.2,
+        "late_game": 0.0,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "Combat shows health bars and defeated units, but attacks, targeting, and abilities are not visible.",
+        "late_game": "No combat appears in the recording.",
+        "title_flow": "No combat appears in the recording."
+      }
+    },
+    {
+      "id": "M3",
+      "agg": "max",
+      "aggregated": 0.4,
+      "per_demo": {
+        "battle_demo": 0.4,
+        "late_game": 0.15,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "Player HP and the alive count fall between rounds, but the wider elimination format and final ranking are not shown.",
+        "late_game": "HP and an alive count are visible, but damage, elimination, and final ranking are not shown.",
+        "title_flow": "Player HP and eight surviving players are shown, but damage, elimination, and rankings are not."
+      }
+    },
+    {
+      "id": "D1",
+      "agg": "max",
+      "aggregated": 0.25,
+      "per_demo": {
+        "battle_demo": 0.25,
+        "late_game": 0.2,
+        "title_flow": 0.2
+      },
+      "rationales": {
+        "battle_demo": "All five tribes appear in the synergy panel, but tier progression and combat bonuses are not demonstrated.",
+        "late_game": "All five tribes appear in the tracker, but tier thresholds and combat bonuses are not demonstrated.",
+        "title_flow": "Five tribes appear in the tracker, but tiers and combat bonuses are not demonstrated."
+      }
+    },
+    {
+      "id": "D2",
+      "agg": "max",
+      "aggregated": 0.1,
+      "per_demo": {
+        "battle_demo": 0.0,
+        "late_game": 0.1,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "The recording does not show fifteen creatures with unique art and abilities.",
+        "late_game": "Several named creatures have different stats and icons, but fifteen types and unique art are not demonstrated.",
+        "title_flow": "Only three named creature types appear, with no evidence of fifteen unique illustrated sprites."
+      }
+    },
+    {
+      "id": "D3",
+      "agg": "max",
+      "aggregated": 0.2,
+      "per_demo": {
+        "battle_demo": 0.2,
+        "late_game": 0.1,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "Gold, level, and streak indicators appear, but income, interest, and levelling effects are not demonstrated.",
+        "late_game": "Gold and level are visible, but income, streaks, interest, and levelling effects are not shown.",
+        "title_flow": "Gold and a partly obscured level button appear, but income, streaks, interest, and levelling effects are not shown."
+      }
+    },
+    {
+      "id": "D4",
+      "agg": "max",
+      "aggregated": 0.2,
+      "per_demo": {
+        "battle_demo": 0.2,
+        "late_game": 0.2,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "The board indicates a front row, but rearrangement and position-dependent combat are not shown.",
+        "late_game": "The board has two rows, but rearrangement and position dependent combat are not shown.",
+        "title_flow": "Two board rows appear, but rearranging creatures and position effects are not shown."
+      }
+    },
+    {
+      "id": "V1",
+      "agg": "mean",
+      "aggregated": 0.31666666666666665,
+      "per_demo": {
+        "battle_demo": 0.35,
+        "late_game": 0.35,
+        "title_flow": 0.25
+      },
+      "rationales": {
+        "battle_demo": "The main shop information is visible, though board cards overlap controls and labels.",
+        "late_game": "The main shop information is present, but board cards overlap labels and buttons.",
+        "title_flow": "The core shop information appears, but board slots obscure controls and labels, and the UI relies largely on simple shapes."
+      }
+    },
+    {
+      "id": "V2",
+      "agg": "mean",
+      "aggregated": 0.0,
+      "per_demo": {
+        "battle_demo": 0.0,
+        "late_game": 0.0,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "The sampled combat frames do not show animated attacks, ability effects, or smooth health changes.",
+        "late_game": "No attacks, ability effects, health bar changes, or deaths are visible.",
+        "title_flow": "No combat visuals are shown."
+      }
+    },
+    {
+      "id": "V3",
+      "agg": "max",
+      "aggregated": 0.15,
+      "per_demo": {
+        "battle_demo": 0.15,
+        "late_game": 0.0,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "A combat-to-shop transition appears, but most required screens and transitions are absent.",
+        "late_game": "Only one shop phase is shown, so the game loop cannot be verified.",
+        "title_flow": "The title transitions to the shop; the rest of the game loop is not shown."
+      }
+    },
+    {
+      "id": "A1",
+      "agg": "max",
+      "aggregated": 0.5,
+      "per_demo": {
+        "battle_demo": 0.0,
+        "late_game": 0.0,
+        "title_flow": 0.5
+      },
+      "rationales": {
+        "battle_demo": "No title screen appears in the recording.",
+        "late_game": "No title screen appears.",
+        "title_flow": "The styled title screen has a working start transition and a tavern-like background made from simple shapes."
+      }
+    },
+    {
+      "id": "A2",
+      "agg": "mean",
+      "aggregated": 0.15,
+      "per_demo": {
+        "battle_demo": 0.15,
+        "late_game": 0.3,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "The warm palette is consistent, but much of the board and interface consists of plain geometric fills.",
+        "late_game": "The warm palette is consistent, but the board and panels are mostly plain fills and outlines.",
+        "title_flow": "The visible board, cards, and background rely on untextured geometric shapes."
+      }
+    },
+    {
+      "id": "A3",
+      "agg": "mean",
+      "aggregated": 0.049999999999999996,
+      "per_demo": {
+        "battle_demo": 0.0,
+        "late_game": 0.15,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "Creature icons are present, but the board is untextured and the UI relies on simple shapes.",
+        "late_game": "Cards have creature icons, but the board lacks texture and the assets appear simple.",
+        "title_flow": "The board is a plain fill, and distinct illustrated creature art is not evident."
+      }
+    },
+    {
+      "id": "A4",
+      "agg": "mean",
+      "aggregated": 0.0,
+      "per_demo": {
+        "battle_demo": 0.0,
+        "late_game": 0.0,
+        "title_flow": 0.0
+      },
+      "rationales": {
+        "battle_demo": "The visible round transition is a hard cut, with no smooth animation demonstrated.",
+        "late_game": "The visible sequence shows only a countdown and no required animation or transition.",
+        "title_flow": "The title-to-shop transition is a hard cut, and the other requested animations are not shown."
+      }
+    }
+  ],
+  "demos": {
+    "battle_demo": {
+      "frame_count": 40,
+      "video_sha256": "bc4b001b51c6287a567d5eb236e945dc11ea94d93274f4a4ca6cc8aae4313d8e",
+      "frame_sha256": [
+        "4fd0414a75fbc181a18a5e07211f3c349afaa0aa7c1f918ee9c8cbc501483ec3",
+        "942a31820c1ad3976e6d573b88d51604dbb07a8e74e924c13ac13d4d72ebf9af",
+        "b3fa4987ef560c08f908b5b6b17e2ba1a415a835b6700b7d9ea0d82c63a0c056",
+        "b3fa4987ef560c08f908b5b6b17e2ba1a415a835b6700b7d9ea0d82c63a0c056",
+        "6f295e0ab3c8ef0b72a53f5050de7869f5d2c64e0057ab5dd52e32a71dc1a233",
+        "39ba5f42a2c4b2336e6dd9f227c0133b6c2f833c522b9ce6ec613f270d5a323b",
+        "4b6b853bcfd7c26dfe1767b3de598248ced3ff3aea73cf0c17d0e1df525c01a8",
+        "4b6b853bcfd7c26dfe1767b3de598248ced3ff3aea73cf0c17d0e1df525c01a8",
+        "fc9b5054cbe520499be1e5faa4c48cb2274da18fd333b0436d524384530db3a4",
+        "fc9b5054cbe520499be1e5faa4c48cb2274da18fd333b0436d524384530db3a4",
+        "95ac5c7cdef9cbeafe3fcde09418fe477e9e211a985866cd6860629f983497db",
+        "95ac5c7cdef9cbeafe3fcde09418fe477e9e211a985866cd6860629f983497db",
+        "19b8bbb8e39ead2b6ac53ba223879e9df20b75aab0cc02a6de6d19fed2f054bc",
+        "19b8bbb8e39ead2b6ac53ba223879e9df20b75aab0cc02a6de6d19fed2f054bc",
+        "32a5393cab23261371cbe1aed59be561057e05b153f0c4428dc4fbe57592c248",
+        "32a5393cab23261371cbe1aed59be561057e05b153f0c4428dc4fbe57592c248",
+        "a98e3518310c9d0de9c9b9707272e1ab188d704b5361d1e8fe3cd3b3bcdf646c",
+        "5be484d12b3ca7489198ca659078536508f69b3e0bc881d935771f931e2d06e4",
+        "f98e3aced3421ac8d858c15fe59a9031a3456a70d89a5f998c7e5988da3d1bc5",
+        "f98e3aced3421ac8d858c15fe59a9031a3456a70d89a5f998c7e5988da3d1bc5",
+        "64f607f4d798df9bdcbc5f5751860cc3836785fd5326b0f1cf25967743023148",
+        "64f607f4d798df9bdcbc5f5751860cc3836785fd5326b0f1cf25967743023148",
+        "4116bb68823baa09728859409ca9dd1d8f41c58a26f1ee60b64305d9d3a6dd16",
+        "4116bb68823baa09728859409ca9dd1d8f41c58a26f1ee60b64305d9d3a6dd16",
+        "c7ae337f333125b1fb48eda4db98f903cc0e04a54c2eb911ba4fc71d8afa2510",
+        "c7ae337f333125b1fb48eda4db98f903cc0e04a54c2eb911ba4fc71d8afa2510",
+        "4350c315f7ecffce6e9ca3455298f7c711ac279b69c89c9db7b548bf5d5f8459",
+        "4350c315f7ecffce6e9ca3455298f7c711ac279b69c89c9db7b548bf5d5f8459",
+        "454cb3fdced051dc7693c76e18e456d9aafadece6ba9dff55da4476fac8e8a41",
+        "454cb3fdced051dc7693c76e18e456d9aafadece6ba9dff55da4476fac8e8a41",
+        "abb8bd84ca025487c2b38c51459165d3577ab50508a1e33bee49f6cbef961f97",
+        "abb8bd84ca025487c2b38c51459165d3577ab50508a1e33bee49f6cbef961f97",
+        "4b6e9451baef5267c0229afe1b043b5cdb7a442e51702589c18f29368e90e20c",
+        "240f55ff0b60d7612f9a396209f2e16f0f9bda23ec0e44bcf11e5dd46b7aba54",
+        "fa60ec1027f73035b6c855195aa4b70e9cea5d474488184603470827d68b36a8",
+        "fa60ec1027f73035b6c855195aa4b70e9cea5d474488184603470827d68b36a8",
+        "9fd7fa6baea8d307a4e17cd457078d114d74e69627a86683e840cfaee07b32e7",
+        "9fd7fa6baea8d307a4e17cd457078d114d74e69627a86683e840cfaee07b32e7",
+        "31a0e0a655cf1156afa335815c73222ddd56ffbd24e69f1a8da2ba7b1b5b3489",
+        "31a0e0a655cf1156afa335815c73222ddd56ffbd24e69f1a8da2ba7b1b5b3489"
+      ],
+      "usage": {
+        "input_tokens": 38625,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 846,
+        "reasoning_output_tokens": 349
+      }
+    },
+    "late_game": {
+      "frame_count": 40,
+      "video_sha256": "e6628a9b3532bab6f9724f6fc0ee8a1c37c1fc78c3d1d9615dce7e829f959550",
+      "frame_sha256": [
+        "04ef59d3ee5af016cbb3438024773a2510e4515f8cc9790995cf49ad0255d6fc",
+        "b907db7b60a75e0d9159822855198d84982bc2413f00ac770ca654f9576d6a6c",
+        "b907db7b60a75e0d9159822855198d84982bc2413f00ac770ca654f9576d6a6c",
+        "fbb94add73fb2c41532438fec5c4136fd28d392421fe6296d8661ce53abad8a1",
+        "fbb94add73fb2c41532438fec5c4136fd28d392421fe6296d8661ce53abad8a1",
+        "239163ca08637936ad6e8b4888913f006e61b7122b3b4eac099505000df1b5f9",
+        "239163ca08637936ad6e8b4888913f006e61b7122b3b4eac099505000df1b5f9",
+        "a9620f9201a81a034bca78c34469d2f4f7f1d4af06c4610cf93e107a4ea96f8b",
+        "a9620f9201a81a034bca78c34469d2f4f7f1d4af06c4610cf93e107a4ea96f8b",
+        "503baa832a6273574b647698690b8d24fac185e69c533d98e345fbf94d740a1a",
+        "503baa832a6273574b647698690b8d24fac185e69c533d98e345fbf94d740a1a",
+        "b65b2d38b89c7613fb15319d20799e68a0abbeae335020bcd83539f74ae3c18c",
+        "b65b2d38b89c7613fb15319d20799e68a0abbeae335020bcd83539f74ae3c18c",
+        "0cf72d683456cd5c3465e064faa608020ae087c31aa08e27b84c55b78c45d7c2",
+        "0cf72d683456cd5c3465e064faa608020ae087c31aa08e27b84c55b78c45d7c2",
+        "29d39a9f0b6be2bd1090372a5f32bf00336eb18b30fa79e984e319c84167cacf",
+        "29d39a9f0b6be2bd1090372a5f32bf00336eb18b30fa79e984e319c84167cacf",
+        "121110d8573885d72f21c62f4b6afc914280ac94945772a543253f7b67c556da",
+        "121110d8573885d72f21c62f4b6afc914280ac94945772a543253f7b67c556da",
+        "aa57b708489949890a715bef4332bd5f9b59458b07e9b3eb506b5bb408d63525",
+        "aa57b708489949890a715bef4332bd5f9b59458b07e9b3eb506b5bb408d63525",
+        "58246c4bc921761e6edbeecfe7992914bee63c1489fa1809533901b267a52971",
+        "58246c4bc921761e6edbeecfe7992914bee63c1489fa1809533901b267a52971",
+        "d02977bd91b64a427bcc718c20121509796bbc314ad6cc4543577a8dd7d3ed12",
+        "d02977bd91b64a427bcc718c20121509796bbc314ad6cc4543577a8dd7d3ed12",
+        "281bf6d8779d79e2287213bc1107eda2b02639cf54310f4a6704a58bd4e058cb",
+        "281bf6d8779d79e2287213bc1107eda2b02639cf54310f4a6704a58bd4e058cb",
+        "c2119bff1ab6ad017651d6d354e807a63ea8580f93b11063659914a0be96f346",
+        "c2119bff1ab6ad017651d6d354e807a63ea8580f93b11063659914a0be96f346",
+        "53c313a669921307b25a2e943d8cf64b8778e6e39ab1ecdfa43c1f4afe26b8fd",
+        "53c313a669921307b25a2e943d8cf64b8778e6e39ab1ecdfa43c1f4afe26b8fd",
+        "d0ce88c788d0b161db0966d45cb0a6f912844d2d3e7bcfb83894d3cd9c246f0e",
+        "d0ce88c788d0b161db0966d45cb0a6f912844d2d3e7bcfb83894d3cd9c246f0e",
+        "e87409e4c1287aca82b593613deccc603a250159e19ae5c7b1acbd26cf0642ee",
+        "64bf4a41722f1872a558294051bc9283842d7c36cbb130452858acb46fad15fe",
+        "d39f6d61d151c7856401021177b33caec639d1b90202df591ad40fef9201258c",
+        "d39f6d61d151c7856401021177b33caec639d1b90202df591ad40fef9201258c",
+        "4aa3b39e7a9e66df8d69179a423eacc04a5a005b1e8be301df8ac131cff3bcae",
+        "4aa3b39e7a9e66df8d69179a423eacc04a5a005b1e8be301df8ac131cff3bcae",
+        "2468fc421f51e0b4adab39c6ab1979294e2da063366118523a34fe34892804d7"
+      ],
+      "usage": {
+        "input_tokens": 38625,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 729,
+        "reasoning_output_tokens": 255
+      }
+    },
+    "title_flow": {
+      "frame_count": 40,
+      "video_sha256": "726f8c14f8c75227e80e00d075d1a314427db0588fea05d2c9fabb94f3419022",
+      "frame_sha256": [
+        "a2f66678a1905beaf8d80719bfb3a723c99e143efdbe688e61b3676beb006882",
+        "e4051b2541634a2a483d81214c4aa09d895196fb159d9881266eb691e38f02a7",
+        "e4051b2541634a2a483d81214c4aa09d895196fb159d9881266eb691e38f02a7",
+        "e4051b2541634a2a483d81214c4aa09d895196fb159d9881266eb691e38f02a7",
+        "e4051b2541634a2a483d81214c4aa09d895196fb159d9881266eb691e38f02a7",
+        "9f5a12b4d4e17e4bf41184a137ef7b33358690798be8fc9684c138d284127540",
+        "2c999d07d6ff9d84efa24b993aeaa77421a30f27558b2c8097f2a02c171d6162",
+        "3d9fed096c71a51d3eab3abd0eaa813b9b442b65077415ca9fb2a9f4fd2e8cbc",
+        "3d9fed096c71a51d3eab3abd0eaa813b9b442b65077415ca9fb2a9f4fd2e8cbc",
+        "c8bbd666ff152e4b6f3c8541c6e910866587f8a29a87132974634eb85e071a66",
+        "c8bbd666ff152e4b6f3c8541c6e910866587f8a29a87132974634eb85e071a66",
+        "3216e6fae84373d7fee072f8ad4a6672bf0af2267cb6d85fcfcb933fe4c54472",
+        "3216e6fae84373d7fee072f8ad4a6672bf0af2267cb6d85fcfcb933fe4c54472",
+        "7cd474af3bc627244e5089cf40040ceeca6f3f9cfc39c2b0352e0c7a68ed29cb",
+        "7cd474af3bc627244e5089cf40040ceeca6f3f9cfc39c2b0352e0c7a68ed29cb",
+        "d2470792477e7f25c646e023ef1e22e47def3f1a117d68a03bc74d82cc42db74",
+        "d2470792477e7f25c646e023ef1e22e47def3f1a117d68a03bc74d82cc42db74",
+        "a6aeed2ddf4f65386d97fc55b02b69b835162f3ee5147b6585a7cfc98e7bf6f9",
+        "a6aeed2ddf4f65386d97fc55b02b69b835162f3ee5147b6585a7cfc98e7bf6f9",
+        "7aca9dde5ff99e0dd02a872b8b2e4f564c83784c6b75e219149cba1dd3e8e1f1",
+        "7aca9dde5ff99e0dd02a872b8b2e4f564c83784c6b75e219149cba1dd3e8e1f1",
+        "36a545617598490e29be860a0ac3df7e4623919f5b4558dbd53725ea3507f098",
+        "36a545617598490e29be860a0ac3df7e4623919f5b4558dbd53725ea3507f098",
+        "9c9edca4ee3ebc073618e2a2956c33854d0ac0735115e591c4231daeadbde01c",
+        "9c9edca4ee3ebc073618e2a2956c33854d0ac0735115e591c4231daeadbde01c",
+        "2a8e9c74b52c073c424f0b6632cd9ac9f997e0fa2d1b2aa4f900b13f256556d3",
+        "2a8e9c74b52c073c424f0b6632cd9ac9f997e0fa2d1b2aa4f900b13f256556d3",
+        "04335ff6d52357f8ee83618da65655c98f2622195eab9640f25b78ed1b33c4e6",
+        "04335ff6d52357f8ee83618da65655c98f2622195eab9640f25b78ed1b33c4e6",
+        "9f61bd30cbf1c4a1194396c4c1dc4473b2f3f51acb626dc4077d2f82a7c583ac",
+        "9f61bd30cbf1c4a1194396c4c1dc4473b2f3f51acb626dc4077d2f82a7c583ac",
+        "376fc9d088e46813a0ba691dc8fda2c2c489c3e1119eb24f9c45f45e4fe56a35",
+        "376fc9d088e46813a0ba691dc8fda2c2c489c3e1119eb24f9c45f45e4fe56a35",
+        "394dbfe6319f598bdbc2e8e763ecf81e0b136e8eb5ab85e6d53c1c775667f9e0",
+        "90dd38e07f592df54701c0ecac0220f66e8f3436ac2ccbe14a6d8b310524e8ef",
+        "f971f0325825505a95716ebb7d5d564b41a75125f89ae4a0a73a0605f7d0df23",
+        "f971f0325825505a95716ebb7d5d564b41a75125f89ae4a0a73a0605f7d0df23",
+        "97d98380da8c88bea38a88a827d20e99f0d0e3919840cd10bcc3d55e03700914",
+        "97d98380da8c88bea38a88a827d20e99f0d0e3919840cd10bcc3d55e03700914",
+        "935baf04726beefe18f514b7e2985afcd89bd75bd4b4567d11d30421c5a2132c"
+      ],
+      "usage": {
+        "input_tokens": 38625,
+        "cached_input_tokens": 13184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 752,
+        "reasoning_output_tokens": 263
+      }
+    }
+  },
+  "token_totals": {
+    "input_tokens": 115875,
+    "cached_input_tokens": 39552,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2327,
+    "reasoning_output_tokens": 867,
+    "total_tokens": 118202
+  },
+  "billing": {
+    "openai_api_charge_usd": 0,
+    "basis": "ChatGPT subscription authentication; CLI token counts are usage, not an API bill."
+  }
+}

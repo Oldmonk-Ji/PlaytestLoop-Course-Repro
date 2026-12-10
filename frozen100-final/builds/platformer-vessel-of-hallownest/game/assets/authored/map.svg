@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a2438"/>
+<stop offset="1" stop-color="#0a1018"/>
+</linearGradient>
+<radialGradient id="node" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#8fe3ff" stop-opacity="0.6"/>
+<stop offset="1" stop-color="#8fe3ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#parch)"/>
+<g stroke="#2a3a52" stroke-width="3" fill="none" opacity="0.7">
+<path d="M200 140 Q400 200 640 180 Q880 160 1080 220"/>
+<path d="M200 300 Q420 340 640 320 Q860 300 1080 360"/>
+<path d="M200 460 Q420 500 640 480 Q860 460 1080 520"/>
+<path d="M200 600 Q420 620 640 600 Q860 580 1080 620"/>
+</g>
+<circle cx="200" cy="140" r="60" fill="url(#node)"/>
+<circle cx="640" cy="180" r="60" fill="url(#node)"/>
+<circle cx="1080" cy="220" r="60" fill="url(#node)"/>
+<circle cx="200" cy="300" r="60" fill="url(#node)"/>
+<circle cx="640" cy="320" r="60" fill="url(#node)"/>
+<circle cx="1080" cy="360" r="60" fill="url(#node)"/>
+<circle cx="200" cy="460" r="60" fill="url(#node)"/>
+<circle cx="640" cy="480" r="60" fill="url(#node)"/>
+<circle cx="1080" cy="520" r="60" fill="url(#node)"/>
+<circle cx="200" cy="600" r="60" fill="url(#node)"/>
+<circle cx="640" cy="600" r="60" fill="url(#node)"/>
+<circle cx="1080" cy="620" r="60" fill="url(#node)"/>
+</svg>

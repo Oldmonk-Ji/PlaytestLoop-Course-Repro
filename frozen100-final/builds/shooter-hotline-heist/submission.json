@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "shooter-hotline-heist",
+  "files": {
+    "assets/authored/floor_plan.svg": "7392e06a632ad5da55c7232e64a36b3bc87ffaaad19b41815b55b07141c2b54d",
+    "assets/authored/floor_plan.svg.import": "9fe4fc50e54e89342fab872c86505135c2d77bb6ea3b85309605caa8521cb6df",
+    "assets/authored/guard_sprite.svg": "82a4b3a3f354c20d08ad0694e3668dd5ca05543d5591f4cf250380747c9020b0",
+    "assets/authored/guard_sprite.svg.import": "b6ca04ecec9c38e5d6dc2c3bd1b4b6ceb23b01564c7e9c031100bd12ab687292",
+    "assets/authored/player_sprite.svg": "8b68df7fc28d9dc9364aea5a6f0fcf276dd1b0ae8612f79e3f9b92079942fa61",
+    "assets/authored/player_sprite.svg.import": "3f33fb8cc31c5979f73a69cbdd62ece634d4bb6db76cd8da8e7950d85ca369ac",
+    "assets/authored/title_art.svg": "f79aec957434c6b487f1f6e2766005b8597d963ba75c246db50388a9d04f4856",
+    "assets/authored/title_art.svg.import": "0dd70fa5ada06929a3e149b26d10e11dc02e71ad1b9f6b09d45016244a09b0ff",
+    "assets/authored/weapon_icons.svg": "dab66699ce53ea521d8d3d005918900b69f2399917258365f1677c2d83f703ac",
+    "assets/authored/weapon_icons.svg.import": "75325d5810560fe35e408884c8d50203fea6958213e387a29263b0eaa64a1163",
+    "demo_outputs/combat_floor1.json": "39ec36294dad06bcfab2fee3cb9768846f1ef5dc67816f57d7720960b12c2e9e",
+    "demo_outputs/floor_select.json": "dfbc973dff1c59923837c1e0732d3f11146456e896edb49bb98435d00941fa77",
+    "demo_outputs/title_flow.json": "c4fb1394fcdb48984634bf9f7d86eb73cb8baaac3074e2cd462f57c42a448513",
+    "Main.gd": "730222a1bceaf6afb6d0f6aebab25df07a1fbb20acc9114c9624089bc756bdf3",
+    "Main.gd.uid": "d90da4c31f96570b8252ede55b43de2b1538f80990f5d093ca2158ec8b5ed76d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "a6ae6d556a60cbe4f8b7ef16d3d9d00e77f531d38ada08303b327adbd31815c3"
+  },
+  "traces": [
+    "combat_floor1.json",
+    "floor_select.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_floor1.json",
+      "floor_select.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scenario": "market",
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 330,
+      "type": "key_press",
+      "keycode": "SPACE"
+    }
+  ]
+}

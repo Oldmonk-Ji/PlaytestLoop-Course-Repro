@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-dungeon-shop",
+  "files": {
+    "assets/authored/adventurer.svg": "1b2de6a3b72b27726d84978bc3d0ef52e29c55cb45edc04d867915e8ea90514b",
+    "assets/authored/adventurer.svg.import": "6e08cefbba5bdb168745d69664aecf90f67844592b37c377528fdeb5c1e17a4a",
+    "assets/authored/coin_purse.svg": "e0184af90df9069242db587fd0f57f08b149e57b0ab21d074188d36077053066",
+    "assets/authored/coin_purse.svg.import": "77d929ae75ac0c73a317aefad41603bcaaddb044c153063aab744fd2c233a757",
+    "assets/authored/dungeon_corridor.svg": "e28727f5a4f65ccaec8299c29adda7c457b34a9234dd785a8f94f5df87dc4b4c",
+    "assets/authored/dungeon_corridor.svg.import": "24922d408beb24fe482674d9f3fc61a7ea5343317a3701202ad5d18ad94a8729",
+    "assets/authored/shop_interior.svg": "13edaa7574a9f5d400b927aa9367b232d2467901347e0b0cd8d2d1b59442da23",
+    "assets/authored/shop_interior.svg.import": "ac687fc83d5e8be224e74b10a1d3d30356bb82c644f8b7af998a5181f2e967e2",
+    "assets/authored/thief.svg": "a4a4a15bb3f7c879d1e9b083581ab386217802e938e6474afa52107edce3666a",
+    "assets/authored/thief.svg.import": "d5edc160c783bbaad15d0235775dc832d625ef1a468794becb40d326f632d493",
+    "demo_outputs/dungeon_run.json": "2d550fb91692af8ac86efb40a4e6f595b461e893b60e82aa919ef6ffccd3b6b1",
+    "demo_outputs/shop_pricing.json": "6b7dfe8d092ccb54608bca201910d2c2d3a03c76c35636cad4a916bb80695bc0",
+    "demo_outputs/title_to_shop.json": "f8f88e7d14e3b2b9164e86f5f39fbb6baef87f822de6e139cc761565d431edc2",
+    "Main.gd": "e2710c09a1a7d969b4a6c755d9da65af0b95853261dd16a049f97fe5f3140158",
+    "Main.gd.uid": "d816e1ff1ee8ea1e8d46b2773174e275daa6e235fc5696da5252ca3a7067bf16",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "34fbb5cef710426661a23b912e919939462af9403468a08c2a9245b1cdf863c8"
+  },
+  "traces": [
+    "dungeon_run.json",
+    "shop_pricing.json",
+    "title_to_shop.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "dungeon_run.json",
+      "shop_pricing.json",
+      "title_to_shop.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

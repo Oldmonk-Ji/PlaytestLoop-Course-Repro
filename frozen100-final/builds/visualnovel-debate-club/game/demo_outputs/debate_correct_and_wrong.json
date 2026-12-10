@@ -1,0 +1,48 @@
+{
+  "scenario": "debate",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 380,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 440,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 520,
+      "type": "wait"
+    },
+    {
+      "frame": 580,
+      "type": "wait"
+    }
+  ]
+}

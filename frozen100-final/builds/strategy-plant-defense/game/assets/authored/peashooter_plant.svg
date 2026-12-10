@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="220" viewBox="0 0 200 220">
+<defs>
+<linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#6fc24a"/>
+<stop offset="100%" stop-color="#2c6b22"/>
+</linearGradient>
+</defs>
+<path d="M100 210 C92 170 108 150 100 120" stroke="#3f8a2e" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M100 180 C70 172 58 150 64 132 C84 138 96 158 100 180 Z" fill="url(#leaf)"/>
+<path d="M100 160 C130 152 144 132 138 114 C118 120 106 138 100 160 Z" fill="url(#leaf)"/>
+<circle cx="100" cy="90" r="46" fill="url(#leaf)"/>
+<path d="M100 44 C120 30 150 34 158 52 C140 60 116 58 100 44 Z" fill="#6fc24a"/>
+<circle cx="86" cy="82" r="9" fill="#f4ffe8"/>
+<circle cx="86" cy="82" r="4" fill="#1a2a10"/>
+<circle cx="114" cy="82" r="9" fill="#f4ffe8"/>
+<circle cx="114" cy="82" r="4" fill="#1a2a10"/>
+<path d="M100 96 L100 118" stroke="#2c6b22" stroke-width="10" stroke-linecap="round"/>
+<circle cx="100" cy="122" r="12" fill="#2c6b22"/>
+<circle cx="100" cy="122" r="6" fill="#8ae05a"/>
+</svg>

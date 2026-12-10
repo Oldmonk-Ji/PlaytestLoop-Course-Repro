@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+frozen100/
+*.mp4
+*.avi
+*.sqlite3
+.env

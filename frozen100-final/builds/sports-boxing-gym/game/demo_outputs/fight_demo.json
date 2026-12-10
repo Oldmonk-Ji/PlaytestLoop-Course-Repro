@@ -1,0 +1,55 @@
+{
+  "scenario": "fight",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "S"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 330,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "S"
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 460,
+      "type": "wait"
+    }
+  ]
+}

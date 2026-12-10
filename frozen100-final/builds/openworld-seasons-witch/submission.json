@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-seasons-witch",
+  "files": {
+    "assets/authored/cottage.svg": "468e4d3d154aca7f00fc8d2e749b038be799e42fb6d23b4e940c86df5f95ec3a",
+    "assets/authored/cottage.svg.import": "3598070c1bdb7ffe47cfe9485094290b6d6bbd92c36abd11d2870414a115f19d",
+    "assets/authored/season_wheel.svg": "276e8c9708b2e28450e390edae7647548ad2280611d50752508be77d9d542989",
+    "assets/authored/season_wheel.svg.import": "e68fdfa818479d72c2b8767a3a17bc1fb37450f5778fca6785da1b3ead1d6fa8",
+    "assets/authored/tree.svg": "0172233c9e0bdcbbb658635c46954f3054e1cd8b1f6431c72c128a9132fd1940",
+    "assets/authored/tree.svg.import": "45ecc684166f4fdadf9baecf2f6341e82dab1e836a53652ff36f961b0eb90f0b",
+    "assets/authored/villager.svg": "7c6c10e727547cd8283c0b1b637f0c54e738e0e6a8f82cf41eb3980a2d17d05f",
+    "assets/authored/villager.svg.import": "8eaf89cbe23e2d02fdc8efa2acd33398369ec871cdd94042fbf453602979c89f",
+    "assets/authored/witch.svg": "be48508bf1b5e2bda0830cfdb815fa94c376c4b5a09ea73ca88f12d351c56287",
+    "assets/authored/witch.svg.import": "ab702652e66ce30ef1b309815ff45faed894d2cea245ecd927051fc162b0ca75",
+    "demo_outputs/mountain_final.json": "e390123f8100170a928eee4e92f4ab3f7196ad1a70c5c14ac7c37909dd6ac2ef",
+    "demo_outputs/quest_flow.json": "14d9b9ca238a716d7402ed4eafc6f0b72152af040c6152325674eb2d9ddc6131",
+    "demo_outputs/title_flow.json": "dea8970c89118a2e362b1320ebffe3d4eb84867c1c81ddc6917a9153107b74c8",
+    "Main.gd": "eed9c20690086ebbcb8d69b8c3a0b7c9dbf75140ac366b7e750599b341cba254",
+    "Main.gd.uid": "7c3728b1da452bee25e5447cd6259fff38bd4d59c9a0ff6937f7cf454c8ccefb",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c6ea6d239dd90e4e1819d38645c59608826d01c7f5b634ad1b445adc726a9c76"
+  },
+  "traces": [
+    "mountain_final.json",
+    "quest_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "mountain_final.json",
+      "quest_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

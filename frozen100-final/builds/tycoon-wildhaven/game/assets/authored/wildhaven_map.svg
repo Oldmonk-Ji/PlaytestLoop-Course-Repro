@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e2b3"/>
+      <stop offset="1" stop-color="#e9c98a"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f8fa8"/>
+      <stop offset="1" stop-color="#2f6478"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f6b3a"/>
+      <stop offset="1" stop-color="#274a26"/>
+    </linearGradient>
+    <linearGradient id="clearing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a86a"/>
+      <stop offset="1" stop-color="#a8874c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sky)"/>
+  <path d="M0 300 Q 200 250 420 300 T 900 290 T 1280 320 L1280 720 L0 720 Z" fill="url(#forest)"/>
+  <path d="M0 420 Q 260 380 520 430 T 1000 420 T 1280 450 L1280 720 L0 720 Z" fill="url(#clearing)"/>
+  <path d="M700 470 Q 820 430 980 470 T 1280 500 L1280 720 L700 720 Z" fill="url(#lake)"/>
+  <g fill="#1f3d1e" opacity="0.85">
+    <path d="M120 340 l30 -70 l30 70 z"/>
+    <path d="M200 330 l26 -60 l26 60 z"/>
+    <path d="M300 350 l34 -80 l34 80 z"/>
+    <path d="M420 340 l28 -66 l28 66 z"/>
+    <path d="M540 350 l30 -72 l30 72 z"/>
+    <path d="M660 340 l26 -60 l26 60 z"/>
+  </g>
+  <g fill="#8a6a3a">
+    <rect x="360" y="470" width="90" height="60" rx="6"/>
+    <path d="M350 470 L405 430 L460 470 Z" fill="#6b4a24"/>
+    <rect x="380" y="500" width="20" height="30" fill="#3a2a14"/>
+  </g>
+  <g fill="#e8d9a8" opacity="0.9">
+    <circle cx="820" cy="560" r="6"/>
+    <circle cx="900" cy="600" r="5"/>
+    <circle cx="1000" cy="540" r="7"/>
+    <circle cx="1120" cy="590" r="5"/>
+  </g>
+  <g stroke="#f6e2b3" stroke-width="4" fill="none" opacity="0.6">
+    <path d="M760 520 q 40 -14 80 0"/>
+    <path d="M860 560 q 40 -14 80 0"/>
+    <path d="M980 500 q 40 -14 80 0"/>
+  </g>
+</svg>

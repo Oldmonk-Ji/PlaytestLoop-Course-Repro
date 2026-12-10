@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "cardgame-spire-descent",
+  "files": {
+    "assets/authored/enemy.svg": "bb212da4a4615e58f7f52180bc045f54fd8b0e7a4c8fd9965c31ec4f48004cbf",
+    "assets/authored/enemy.svg.import": "ea935214bd081c12e4bd480c4ddaa91155bbec84bb414fc5b5de4b220a8d2b69",
+    "assets/authored/mage.svg": "5ffd361d1f1e02da0848c3228d3c82bcb65acc9cc60ccfbeddb2350500d49c43",
+    "assets/authored/mage.svg.import": "46ce49bdeb769fa0bc45ffb7fefe4b11378e25af00de83f80d15fad46a805c27",
+    "assets/authored/rogue.svg": "522a8dbaea5d0aa2c9d990426b747564945a5d93290e10513e1e540328444d88",
+    "assets/authored/rogue.svg.import": "6994bf2df140becd99520a9609ccd6f8f88e52fd8e209da5faa885cf393d6732",
+    "assets/authored/spire.svg": "ae0c453ab1c7e6e11c056f0d7173b8531d84e75fe35453e5e552c1b380648a17",
+    "assets/authored/spire.svg.import": "ca804f905d23365cea7ded50e5e4c7943f688d6f1dffe262907b77d21a4a50d7",
+    "assets/authored/warrior.svg": "23e46a9c24570f6eab12469d955f27a50e5148c9100be92a26d1fa52b6c591f5",
+    "assets/authored/warrior.svg.import": "f3961909ed0cb6d8d62663147e74a8a8b11f0049329682aa251696494b32703d",
+    "demo_outputs/combat_flow.json": "ed8e2f8382158dc87c959befa219d545eebb3a791a29613b87ddb05cb91aa339",
+    "demo_outputs/reward_and_map.json": "00bc751d59cb60fb7d409dde93eea7eb5e2350686f2d7884c77edd3b7d7f1875",
+    "demo_outputs/title_to_combat.json": "df5c8a3db1d77c1ce5006d92199e548281761810707194920fe3d60ac1246df6",
+    "Main.gd": "3c099c6bf57399cb79e110cbaa76ea4599db3e562b27bdad99e719e951c55663",
+    "Main.gd.uid": "8bc7ae961d47e001c28ee6a4ad7ce97e12b23232a31a4ce8cc38f0a4fdd80cdd",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "cdc4c142da997ebe074ee99b7286de2320df0b67e8042e6554b85fd7c95a9c0e"
+  },
+  "traces": [
+    "combat_flow.json",
+    "reward_and_map.json",
+    "title_to_combat.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_flow.json",
+      "reward_and_map.json",
+      "title_to_combat.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

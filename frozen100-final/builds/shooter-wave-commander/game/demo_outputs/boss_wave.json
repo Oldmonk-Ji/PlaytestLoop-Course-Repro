@@ -1,0 +1,65 @@
+{
+  "scenario": "boss",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "mouse_move",
+      "x": 900,
+      "y": 360
+    },
+    {
+      "frame": 40,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 900,
+      "y": 360
+    },
+    {
+      "frame": 200,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 900,
+      "y": 360
+    },
+    {
+      "frame": 220,
+      "type": "key_down",
+      "keycode": "W"
+    },
+    {
+      "frame": 260,
+      "type": "key_up",
+      "keycode": "W"
+    },
+    {
+      "frame": 280,
+      "type": "mouse_move",
+      "x": 400,
+      "y": 500
+    },
+    {
+      "frame": 300,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 400,
+      "y": 500
+    },
+    {
+      "frame": 420,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 400,
+      "y": 500
+    },
+    {
+      "frame": 460,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 540,
+      "type": "wait"
+    }
+  ]
+}

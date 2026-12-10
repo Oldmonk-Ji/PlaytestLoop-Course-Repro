@@ -1,0 +1,71 @@
+{
+  "scenario": "battle",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 200,
+      "y": 620
+    },
+    {
+      "frame": 45,
+      "type": "mouse_move",
+      "x": 300,
+      "y": 500
+    },
+    {
+      "frame": 60,
+      "type": "mouse_move",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 75,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 180,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 240,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 300,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 360,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

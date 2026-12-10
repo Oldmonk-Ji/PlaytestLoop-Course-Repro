@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-escape-room",
+  "files": {
+    "assets/authored/door_exit.svg": "b0e8f9916a81918872b9400a77afc9820eb82167bdf5889ed1619984ad552ff2",
+    "assets/authored/door_exit.svg.import": "38b347db95db6dcaccdaf6f6e66f610a9112a76ed34b11dbb2167c1d3a41dbad",
+    "assets/authored/key_brass.svg": "eefb1c8eb6e28cc1e66f599846f4ec11b39528122e48d33dc3b145865efb057a",
+    "assets/authored/key_brass.svg.import": "b6572dfbcc7a728964fdab4d6f91790244f06e1b77135784d24161e577556477",
+    "assets/authored/note_parchment.svg": "86510be716c7697439d7eeabf409cce22e4207797dd61c39ff7b773a572099c6",
+    "assets/authored/note_parchment.svg.import": "667e33f531f87cfd4fe6ff8161bf98d4c2f97362c4040e756afd81dafed0b7a0",
+    "assets/authored/portrait_watcher.svg": "ac1356671015301eec2c9e126057332eabed205d21c73cbaebcbc7894678c9b2",
+    "assets/authored/portrait_watcher.svg.import": "6dfa3c45bec56ef1d3f18c77b628d58d9f89ffdd554bd9a1d9b5f8ed4388af37",
+    "assets/authored/room_study.svg": "18a48146c81aa694e0e7b356760d4a78fa267196b0e3abf2339fc7e82570b867",
+    "assets/authored/room_study.svg.import": "2d1ee147f66b9ed2286597c2f5280c7305521bca01d3b77c55ab9b3117cb48a8",
+    "demo_outputs/ending_flow.json": "1888aab64f3bf0b149350597532f699d47cb3b98d486374eff7b192770adf057",
+    "demo_outputs/room1_puzzle.json": "5a9b022bdca67438967eb5a754eda4b381aa120ef5b7ca1e473373a20d3f39d9",
+    "demo_outputs/title_flow.json": "0d8a9f01e8e6ea5d28770eb147b5e892e257ff3f578a0ba0e41a2be4df6662e5",
+    "Main.gd": "eb97da13bb7e097b1ff3722b70e8df7fdb9b6757a42e72afaee20f82282bd09b",
+    "Main.gd.uid": "19b80f3d404b5fcaab216ef3add8d66c23592896ae170bdae6fcc20bc31b7907",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "0248bd851c7b9e4b56ee86b77da23da1e0cb8d108d5af819530afbf0a737bab8"
+  },
+  "traces": [
+    "ending_flow.json",
+    "room1_puzzle.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "ending_flow.json",
+      "room1_puzzle.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

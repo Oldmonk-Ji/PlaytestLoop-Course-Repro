@@ -1,0 +1,40 @@
+{
+  "scenario": "low_sanity",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ESCAPE"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 420,
+      "type": "wait"
+    }
+  ]
+}

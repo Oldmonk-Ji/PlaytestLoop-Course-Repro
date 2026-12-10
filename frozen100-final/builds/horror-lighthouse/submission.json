@@ -1,0 +1,45 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "horror-lighthouse",
+  "files": {
+    "assets/authored/creature.svg": "8910efc185ddd09166803f8b4b0501a3a58a76cb2a32f3be9da8842608406d06",
+    "assets/authored/creature.svg.import": "53d5336aa92fbe5cc73410a7e809bd35f26b32cc9464783f200b19450b41c30c",
+    "assets/authored/lamp.svg": "767bdd7653c44fa48970d42e32ee7399e06b17af9f15903192ef9577e18134e4",
+    "assets/authored/lamp.svg.import": "c889f9eb4a6e6d42988a754d0f39ecbde5c16d0352c6031a96cb282fc38ce6ea",
+    "assets/authored/lighthouse.svg": "2040cd822e434ab9daf6b8da2fe633a22367c5b35bb6ebcca7edb058b6e0f6ce",
+    "assets/authored/lighthouse.svg.import": "96e951b3a3a5beac938adc74c6ea1e495340d528ba02aac56cb09a529014af0d",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "8e85bcf185f99dfba706fc3d470f22419fd1c5e2d0293e87c553c3bf54c0a0a2",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "6e6b2c1c015f0ee50ea28a91d5af88d68167c51de36e05b8cd2a15f32edac7cb",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "67ec1fb571098daf8e61b7d9f0b508de00c91384c305ca574f5e33ae99690691",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "e904f05cfb2c36bbedb1d4011f7f2bbd09e64acb6f00b65a528f01e4e2d5c78d",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "5fd7bfb7b785ce7b896908055a09b64b98746ff8df420e1d852ca9566e583a8e",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "b1b75149619d4aef33926b0c453175da85c88281ac482f6f45552ef861eb2ec0",
+    "assets/authored/ship.svg": "b65ab2ffa2f4c2c89c0b5f79efef5fcb22bed3926e7cfd5ffe6fd2c05c99718e",
+    "assets/authored/ship.svg.import": "5efe8cdae9fa9218b6bc6c8911956efb59fd2ff739e372a41a86038aad5827c5",
+    "demo_outputs/explore_1.json": "70ff0aa4d8bc7d672aa2d7f408782c85aca7019a7094267780029501002980f4",
+    "Main.gd": "de3c94ef4cbee34b0c2e20032f9ea633b1705f0566b3af70b1ae0502f52cdf72",
+    "Main.gd.uid": "055309f0c835948fd75cba83d7d0a6aa747262fb9b70a130f927220f88ed891a",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "4880be86f2774cd4c1e880e57e387a41c27f0d420ed25de6be57e99d04c738f0",
+    "RenderKit.gd": "48168918ed92db90b00d1a80e558087bbc0e22acef993c0433681fe234219c0f",
+    "RenderKit.gd.uid": "9cc2f3f72884f1771ba1301a0f8d76e597083873d4fd606f0fe671b701fe2d02"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

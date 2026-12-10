@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs>
+<linearGradient id="p1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a3a4a"/>
+<stop offset="1" stop-color="#141c26"/>
+</linearGradient>
+<linearGradient id="p2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a2a2a"/>
+<stop offset="1" stop-color="#1c1414"/>
+</linearGradient>
+<linearGradient id="p3" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a3a2a"/>
+<stop offset="1" stop-color="#141c14"/>
+</linearGradient>
+</defs>
+<g>
+<rect x="10" y="10" width="280" height="280" rx="14" fill="url(#p1)" stroke="#5a7a9a" stroke-width="4"/>
+<circle cx="150" cy="110" r="60" fill="#c9a88a"/>
+<path d="M 90 110 Q 150 40 210 110 L 210 90 Q 150 20 90 90 Z" fill="#3a2a1a"/>
+<rect x="110" y="170" width="80" height="90" rx="10" fill="#4a6a8a"/>
+<circle cx="130" cy="105" r="8" fill="#1a1a1a"/>
+<circle cx="170" cy="105" r="8" fill="#1a1a1a"/>
+<path d="M 130 135 Q 150 145 170 135" stroke="#7a4a3a" stroke-width="4" fill="none"/>
+<rect x="60" y="250" width="180" height="30" rx="6" fill="#0a0f16"/>
+<text x="150" y="272" text-anchor="middle" fill="#8ab4d8" font-family="sans-serif" font-size="20" font-weight="bold">NURSE VALE</text>
+</g>
+<g>
+<rect x="310" y="10" width="280" height="280" rx="14" fill="url(#p2)" stroke="#9a5a5a" stroke-width="4"/>
+<circle cx="450" cy="110" r="60" fill="#b89878"/>
+<path d="M 390 110 Q 450 30 510 110 L 510 80 Q 450 10 390 80 Z" fill="#1a1a1a"/>
+<rect x="410" y="170" width="80" height="90" rx="10" fill="#6a3a3a"/>
+<circle cx="430" cy="105" r="8" fill="#1a1a1a"/>
+<circle cx="470" cy="105" r="8" fill="#1a1a1a"/>
+<path d="M 430 135 Q 450 145 470 135" stroke="#7a3a3a" stroke-width="4" fill="none"/>
+<rect x="360" y="250" width="180" height="30" rx="6" fill="#0a0f16"/>
+<text x="450" y="272" text-anchor="middle" fill="#d88a8a" font-family="sans-serif" font-size="20" font-weight="bold">JANITOR KRELL</text>
+</g>
+<g>
+<rect x="610" y="10" width="280" height="280" rx="14" fill="url(#p3)" stroke="#5a9a5a" stroke-width="4"/>
+<circle cx="750" cy="110" r="60" fill="#d8b898"/>
+<path d="M 690 110 Q 750 40 810 110 L 810 90 Q 750 20 690 90 Z" fill="#4a3a2a"/>
+<rect x="710" y="170" width="80" height="90" rx="10" fill="#3a6a3a"/>
+<circle cx="730" cy="105" r="8" fill="#1a1a1a"/>
+<circle cx="770" cy="105" r="8" fill="#1a1a1a"/>
+<path d="M 730 135 Q 750 145 770 135" stroke="#7a4a3a" stroke-width="4" fill="none"/>
+<rect x="660" y="250" width="180" height="30" rx="6" fill="#0a0f16"/>
+<text x="750" y="272" text-anchor="middle" fill="#8ad88a" font-family="sans-serif" font-size="20" font-weight="bold">DR. ASH</text>
+</g>
+</svg>

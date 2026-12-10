@@ -1,0 +1,45 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-ftl-voyage",
+  "files": {
+    "assets/authored/crest.svg": "17b1f83bedaca7e4dc1fc289fc8d6d74a4f1104466621cc0e336f23a519b680e",
+    "assets/authored/crest.svg.import": "eb2f6657f20af1e973f8b6572d5acc6010fb207d07480604b24f473bf1e32ddf",
+    "assets/authored/enemy.svg": "0c11dedd9f3fa078ced6cffbad70c71abbb165e7abafbfd8ea14d9cbc56a4edb",
+    "assets/authored/enemy.svg.import": "1ab8bc3d1c38f6e31edf710d7445109e78cc844a15e7cc5fc9c0d140fbbb8a36",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "45f202e46fcf7dfd19c4a6cef30d5f584d29352757c63e6bc2eeab63964e6460",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "b55198fb68547cc240fe3fca5fc43ea46eb97747b8333c1eaa96516acf14d5fb",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "b4302b32206e3447870a8dfe82aeaeee717201d504e61864783a6193e282fbc8",
+    "assets/authored/starfield.svg": "a7d021786dbbd7d94db22ac398bb0aed51ba4b677e0e2f92742b40d380eb1e95",
+    "assets/authored/starfield.svg.import": "1bc1476094b80b31b460b6b89e5d416f59f4a3bd0c3fcbfd62de23ee2022a779",
+    "assets/authored/starship.svg": "eb74d87af7afd38b37fffc4d6f66ab2a6ad4322d160174a2a9038144909313ac",
+    "assets/authored/starship.svg.import": "c7e80413d443ff4a30a56d2ae76c2da3bd433829426d0e7b14d75d46eba6d0c4",
+    "demo_outputs/combat_demo.json": "edbd49d20f42ba5b6d02584e3c5f93fc3fc526ee8170e7dc32c718296d0d3109",
+    "demo_outputs/shop_demo.json": "b8a1ba38ba411df014ce0c4e482f9202ebaddf925a20b6131e1a59ce5c81babc",
+    "demo_outputs/title_flow.json": "c68593af75597fd62f751aa41c46e0a6ba9010e7ec7e55706f472f6fd00ebc99",
+    "Main.gd": "e3f420ac165cce4b2e9e84db35d66301cd30d98e6283589dbb9c3432cbb042ad",
+    "Main.gd.uid": "cba28469c347b35f4cac7af6f10a7e5f0d90d677ba248f40cf575061e38602cd",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "325364ce01a334d08bc45577c778802c950d1969c512253a380970071b2620ed",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "d8000dbea11626351bb3ae6dd7391f6093d0d2c7608a7d6c76229063ee0e79df"
+  },
+  "traces": [
+    "combat_demo.json",
+    "shop_demo.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_demo.json",
+      "shop_demo.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

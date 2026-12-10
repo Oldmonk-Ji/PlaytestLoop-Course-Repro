@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<defs>
+<radialGradient id="alienGlow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ff4080" stop-opacity="0.6"/>
+<stop offset="1" stop-color="#ff4080" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="alienBody" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c040a0"/>
+<stop offset="1" stop-color="#602060"/>
+</linearGradient>
+</defs>
+<circle cx="100" cy="100" r="90" fill="url(#alienGlow)"/>
+<ellipse cx="100" cy="110" rx="45" ry="55" fill="url(#alienBody)"/>
+<ellipse cx="100" cy="80" rx="35" ry="30" fill="#a03080"/>
+<ellipse cx="85" cy="75" rx="10" ry="12" fill="#ff80c0"/>
+<ellipse cx="115" cy="75" rx="10" ry="12" fill="#ff80c0"/>
+<ellipse cx="85" cy="75" rx="5" ry="7" fill="#200020"/>
+<ellipse cx="115" cy="75" rx="5" ry="7" fill="#200020"/>
+<path d="M70 130 Q100 160 130 130" stroke="#ff80c0" stroke-width="4" fill="none"/>
+<path d="M60 100 Q40 90 30 110" stroke="#a03080" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M140 100 Q160 90 170 110" stroke="#a03080" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M75 155 L65 180" stroke="#602060" stroke-width="6" stroke-linecap="round"/>
+<path d="M125 155 L135 180" stroke="#602060" stroke-width="6" stroke-linecap="round"/>
+</svg>

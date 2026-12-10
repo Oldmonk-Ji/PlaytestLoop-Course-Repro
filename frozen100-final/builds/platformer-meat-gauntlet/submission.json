@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-meat-gauntlet",
+  "files": {
+    "assets/authored/arena_frame.svg": "d27d76f9ce6cd47409056dc35d7bf033977ff46463078e6797cf333318076c9a",
+    "assets/authored/arena_frame.svg.import": "a06bd79df6409d65cdc0a4b57a208dda2d0bc497645f56f2b91c68531ed0de0e",
+    "assets/authored/ghost_meat.svg": "d4091fa6d10cc22712e3c9241fd71a6285851e6dcc04481edb2e3c90035fd838",
+    "assets/authored/ghost_meat.svg.import": "95686c0ac17d65ad0b87380b6f77fe297da231abcbac35c5d02eda8d5c1f70a5",
+    "assets/authored/meat_hero.svg": "1504d3743364c3cf6d80c6befe40f105b4878a00bea41ff3ae24c0350934723f",
+    "assets/authored/meat_hero.svg.import": "8df8f2a1b7b8c591a9a557b2281c32ce8ab08d015ab2334fb99a8e62f07f4e1a",
+    "assets/authored/saw_blade.svg": "ccd26175812f80de1c5149feb31e3fb0c78dea1308934c8c6f4d65ed9e7b1f6c",
+    "assets/authored/saw_blade.svg.import": "9ad5bb53fb820bd9f45842377774f80f4fd33e8979a0fe5f9d4034837dcc3408",
+    "assets/authored/spike_trap.svg": "8b6cb662d5d01b4bfbd48a0bf1dfacfcc234c29a140393b86efee5e598a4ac2c",
+    "assets/authored/spike_trap.svg.import": "0c989712753a22a33bab51bba7fe71d1fa8029ae129305f47a851b32e91a32ab",
+    "demo_outputs/death_retry.json": "62c1406898fbd61109305e89a29fa2465be367486e260fb7ea1b624698f02743",
+    "demo_outputs/level_play.json": "ac0a7a028cfaa019cb4a54dd9992943638bd770b057fa244692045c3e2c435f1",
+    "demo_outputs/title_flow.json": "17d144d2f5a012e240fc67859fa1841affd3ee2e3b0663bd22576a4a1ba38b89",
+    "Main.gd": "e6b90eecf663e5472558048518b56e15f38f120fbf438212839d03f2e79b6612",
+    "Main.gd.uid": "9c639e5b0d8b4e586f11a8ceb5f53794b243a970c48b2c6c87ae4b8c5fa91853",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b894ab09a6133f3ff44027230bf945ff51c031afea6ce0e58e1d578db1b68c74"
+  },
+  "traces": [
+    "death_retry.json",
+    "level_play.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "death_retry.json",
+      "level_play.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-pirate-port",
+  "files": {
+    "assets/authored/port_island.svg": "ee963b6e4eec1e079c6f74d3962608ec2aa50ac1c7b11c7675b07024289d364f",
+    "assets/authored/port_island.svg.import": "4c05dac4de716c48346aff3c66739acf33402b4b3543e9d812b6861a1674a5f6",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "a3883274d8f46c2af4ea1c7bb69e87147595b7943d6705eaf2c769256d286d3e",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "810e5c968f3f6df396e585155151c74a879604c71afaae64f548dfc5d5d971f4",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "6480bea8784fcccd90a7a1ff541d82ccecdbfbef6ca860f271832a902533b630",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "839157a07301da1b0635a572752fe2c5176bbf348e28f24ee7ac17099651deee",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "922c8ad43e8d6eb9f21d1e9293d1f5bbbc91cdd4bdae2611d31a7753144471ec",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "5e336773418f4251d3b5a2f53ab12873de21ef9c4a7d3f9b7e86291af593f501",
+    "assets/authored/ship_icon.svg": "b3c0b2de4029659e37642ab2849d453ff2b1d082893792e4ed79ace8249d80f6",
+    "assets/authored/ship_icon.svg.import": "df102d87cf4d61f94770b6b7353d285a697b5df9da54c06cbcae5a81d9137991",
+    "assets/authored/tavern_icon.svg": "a471d007c3a7ed501b834eb3704f00a08ed6c29b561a6d618ddbc37a8006cd72",
+    "assets/authored/tavern_icon.svg.import": "e1419a6430026f33942ddd409e702238ade3d1627f6d25545b1ca8330dab97f6",
+    "assets/authored/title_banner.svg": "a3d59e4747ee9b631c22c748927e057423d6a6301bf23095633b9f24f76e2551",
+    "assets/authored/title_banner.svg.import": "3dccbe3ca49810cbbd361bb02e384492f8f8ff4e5a1a09b416da64497501b5e7",
+    "demo_outputs/navy_siege.json": "c38eaba9a4b1cf02a3888cd734f961e90f6ec01eaf9e77ea76e08fb2fa22205b",
+    "demo_outputs/raid_and_defend.json": "be664e3c941573a6c3d951bbc45ccc0760ce7488e6cda2a331975e5ef3b72002",
+    "demo_outputs/title_flow.json": "110c0798a229084124f9ae8c2eb1175660ff8d58d118b40967902cf602dfb89e",
+    "Main.gd": "c1dcc5f3a825bc6c17f2350b5f7dd7c3e7deebb07ca16bbf0081a4f5bb95fad9",
+    "Main.gd.uid": "2bdbc50a1bfdd445e7d7fb7b2f9f04620360c2959448f92e575a3ac96f9dfc01",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "2801176487dacbb019825471e098d1ec17ac94159a3384501f0d4e8c37821be4",
+    "RenderKit.gd": "f25c1cc5227378a2998c994ecb37d49ba8beef6fd4af669f0a91c3fe09ada8e1",
+    "RenderKit.gd.uid": "0c989638bdfa5fa8fd7782c05c9c602eb9cd7e65c5037d2c0321dae74c67bd7b"
+  },
+  "traces": [
+    "navy_siege.json",
+    "raid_and_defend.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "navy_siege.json",
+      "raid_and_defend.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

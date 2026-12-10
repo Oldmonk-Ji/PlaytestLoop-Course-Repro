@@ -1,0 +1,36 @@
+{
+  "duration_frames": 360,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 515
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "TAB"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 300,
+      "type": "wait"
+    }
+  ]
+}

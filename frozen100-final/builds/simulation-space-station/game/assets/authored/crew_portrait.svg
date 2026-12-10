@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="helmet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f4ff"/>
+      <stop offset="1" stop-color="#8fb4d6"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a4f"/>
+      <stop offset="1" stop-color="#0d141d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="74" fill="#16202e" stroke="#3a4a63" stroke-width="6"/>
+  <circle cx="80" cy="80" r="58" fill="url(#helmet)"/>
+  <path d="M40 78 Q80 40 120 78 Q120 118 80 128 Q40 118 40 78 Z" fill="url(#visor)"/>
+  <circle cx="62" cy="82" r="7" fill="#7fe3ff"/>
+  <circle cx="98" cy="82" r="7" fill="#7fe3ff"/>
+  <path d="M64 104 Q80 114 96 104" stroke="#7fe3ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="70" y="18" width="20" height="14" rx="4" fill="#ff7b3d"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a1428"/>
+<stop offset="1" stop-color="#0f0a18"/>
+</linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a3520"/>
+<stop offset="1" stop-color="#2a1e12"/>
+</linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3d1f1f"/>
+<stop offset="1" stop-color="#1f0f0f"/>
+</linearGradient>
+<radialGradient id="window" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffd88a"/>
+<stop offset="0.6" stop-color="#e8a040"/>
+<stop offset="1" stop-color="#8a5020"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#night)"/>
+<circle cx="200" cy="120" r="50" fill="#d4c4a0" opacity="0.7"/>
+<path d="M0 600 Q320 560 640 590 Q960 620 1280 580 L1280 720 L0 720 Z" fill="#0a0610"/>
+<rect x="440" y="320" width="400" height="280" fill="url(#wall)"/>
+<path d="M400 340 L640 180 L880 340 Z" fill="url(#roof)"/>
+<path d="M400 340 L640 180 L880 340" stroke="#5a2a2a" stroke-width="4" fill="none"/>
+<rect x="560" y="440" width="80" height="160" fill="#1a0f08"/>
+<circle cx="625" cy="520" r="6" fill="#c4a060"/>
+<rect x="480" y="380" width="70" height="70" fill="url(#window)"/>
+<rect x="730" y="380" width="70" height="70" fill="url(#window)"/>
+<line x1="515" y1="380" x2="515" y2="450" stroke="#2a1e12" stroke-width="4"/>
+<line x1="480" y1="415" x2="550" y2="415" stroke="#2a1e12" stroke-width="4"/>
+<line x1="765" y1="380" x2="765" y2="450" stroke="#2a1e12" stroke-width="4"/>
+<line x1="730" y1="415" x2="800" y2="415" stroke="#2a1e12" stroke-width="4"/>
+<rect x="680" y="240" width="40" height="80" fill="#2a1e12"/>
+<path d="M680 240 Q700 220 720 240" fill="#3d1f1f"/>
+<g opacity="0.4">
+<ellipse cx="640" cy="620" rx="350" ry="30" fill="#1a1428"/>
+</g>
+</svg>

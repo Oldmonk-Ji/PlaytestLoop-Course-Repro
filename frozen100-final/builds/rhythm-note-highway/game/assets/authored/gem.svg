@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ff6ab0"/>
+<stop offset="1" stop-color="#c01060"/>
+</linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6ae0ff"/>
+<stop offset="1" stop-color="#1080c0"/>
+</linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffe86a"/>
+<stop offset="1" stop-color="#c09010"/>
+</linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a06aff"/>
+<stop offset="1" stop-color="#6010c0"/>
+</linearGradient>
+</defs>
+<g transform="translate(0,0)">
+<polygon points="60,10 100,40 100,80 60,110 20,80 20,40" fill="url(#g1)" stroke="#ffd0e8" stroke-width="4"/>
+<polygon points="60,25 85,45 85,75 60,95 35,75 35,45" fill="#ffd0e8" opacity="0.4"/>
+</g>
+</svg>

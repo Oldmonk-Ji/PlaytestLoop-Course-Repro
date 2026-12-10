@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+<defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2c14e"/>
+<stop offset="0.5" stop-color="#d99a2b"/>
+<stop offset="1" stop-color="#8a5a12"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#9ff7ff" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#9ff7ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse cx="160" cy="80" rx="150" ry="60" fill="url(#glow)"/>
+<path d="M40 80 Q40 40 110 40 L230 40 Q290 40 290 80 Q290 120 230 120 L110 120 Q40 120 40 80 Z" fill="url(#hull)" stroke="#3a2408" stroke-width="4"/>
+<rect x="120" y="30" width="70" height="20" rx="8" fill="#c98a24" stroke="#3a2408" stroke-width="3"/>
+<rect x="130" y="34" width="50" height="12" rx="4" fill="#7fd6e0"/>
+<circle cx="90" cy="80" r="22" fill="#7fd6e0" stroke="#3a2408" stroke-width="4"/>
+<circle cx="90" cy="80" r="12" fill="#d6fbff"/>
+<circle cx="90" cy="80" r="5" fill="#1a3a44"/>
+<path d="M290 80 L320 60 L320 100 Z" fill="#c98a24" stroke="#3a2408" stroke-width="3"/>
+<rect x="150" y="70" width="90" height="20" rx="6" fill="#8a5a12"/>
+<circle cx="170" cy="80" r="4" fill="#ffe9a8"/>
+<circle cx="195" cy="80" r="4" fill="#ffe9a8"/>
+<circle cx="220" cy="80" r="4" fill="#ffe9a8"/>
+<path d="M60 120 L40 150 L80 150 Z" fill="#8a5a12" stroke="#3a2408" stroke-width="3"/>
+</svg>

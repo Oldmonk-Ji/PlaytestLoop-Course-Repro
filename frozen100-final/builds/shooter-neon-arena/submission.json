@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "shooter-neon-arena",
+  "files": {
+    "assets/authored/arena_frame.svg": "b4be1e921f8850f59a049b09dc0578c83772eef18809daa262ccba82cc61da23",
+    "assets/authored/arena_frame.svg.import": "1d63aed4eaa7d16b9d89f25c43c2139c4579c257b392699a368c14e2b77723bd",
+    "assets/authored/enemy_dart.svg": "1cfcfb9f4f1423244e27e137bb612b742d788dd94a01d1ce7d3711e7a6c1f72c",
+    "assets/authored/enemy_dart.svg.import": "e5ff992716c1503b5e52303963122b5e3f3d6407745dcfc3e268493e6df2b458",
+    "assets/authored/enemy_hex.svg": "584fb26e8553bcbd0033d0c96b4734c835613f77246f5f34b85d47045a32c50f",
+    "assets/authored/enemy_hex.svg.import": "6931b3a6602dc913f724b9ac7de3fd897ba49b7b29a47888bc0195dbfc91c03b",
+    "assets/authored/ship.svg": "ac558132617e2ba9b90df77590a2d78794c2d682d5fb5d943596597dfed1790f",
+    "assets/authored/ship.svg.import": "d7f764b96a865bc4cc3c57958804a3fb73dd014e755979ea0fc6a11aa8dfdf22",
+    "demo_outputs/combat_chain.json": "2f58482a65c33f736eafe70ff043b7ca822230b63c725e78c3aee0d4a709e62d",
+    "demo_outputs/title_flow.json": "7fe857ebb582eaa3d58cf5e4520d21658705d2cc2a23eaf73dcc4a67d1fd5dd5",
+    "demo_outputs/upgrade_and_result.json": "8a3a37f51813274ff41b4c55856962ccc032ba0828c6c0b34eeb9969d31707e7",
+    "Main.gd": "89f19648915a49fc91b686a4c2fc52bcd788f2805c28224010f33db83f25466c",
+    "Main.gd.uid": "f63ffb1b57ce4c34c3e58fa13777f69ce42b6583c801a06f2974987334918a1f",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "68fcdd2b4de5a4121d5c3d41fdf4e1af5e68255a77a58a7a3f84114510b8bd20"
+  },
+  "traces": [
+    "combat_chain.json",
+    "title_flow.json",
+    "upgrade_and_result.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_chain.json",
+      "title_flow.json",
+      "upgrade_and_result.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<defs>
+<linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a2438"/>
+<stop offset="0.5" stop-color="#7a4a3a"/>
+<stop offset="1" stop-color="#ffb070"/>
+</linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff2c0"/>
+<stop offset="1" stop-color="#ffb070" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="640" height="360" fill="url(#dsky)"/>
+<circle cx="320" cy="240" r="120" fill="url(#sun)"/>
+<circle cx="320" cy="240" r="50" fill="#fff2c0"/>
+<g fill="#0e1626">
+<path d="M0 280 L80 250 L160 275 L240 245 L330 278 L420 248 L520 280 L640 255 L640 360 L0 360 Z"/>
+</g>
+<g fill="#131d30">
+<path d="M0 320 L100 295 L200 315 L300 290 L400 318 L500 292 L640 315 L640 360 L0 360 Z"/>
+</g>
+<g stroke="#0e1626" stroke-width="3" fill="none">
+<path d="M120 300 L120 260 M140 300 L140 270 M160 300 L160 265"/>
+</g>
+</svg>

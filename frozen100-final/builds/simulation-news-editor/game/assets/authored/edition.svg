@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="np" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6e6"/>
+      <stop offset="1" stop-color="#e6dcc0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="344" height="224" rx="6" fill="url(#np)" stroke="#b8a878" stroke-width="3"/>
+  <rect x="24" y="24" width="312" height="34" rx="3" fill="#2b2f3a"/>
+  <text x="180" y="48" font-family="Georgia, serif" font-size="22" fill="#e8c96a" text-anchor="middle" font-weight="bold">THE DAILY PRESS</text>
+  <rect x="24" y="70" width="150" height="90" rx="3" fill="#d8ccae"/>
+  <rect x="34" y="80" width="130" height="10" rx="2" fill="#3a4150"/>
+  <rect x="34" y="96" width="130" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="34" y="108" width="130" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="34" y="120" width="100" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="34" y="132" width="130" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="186" y="70" width="150" height="10" rx="2" fill="#3a4150"/>
+  <rect x="186" y="86" width="150" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="186" y="98" width="150" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="186" y="110" width="120" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="186" y="122" width="150" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="186" y="134" width="90" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="24" y="170" width="312" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="24" y="182" width="312" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="24" y="194" width="240" height="6" rx="2" fill="#8a94a6"/>
+  <rect x="24" y="206" width="180" height="6" rx="2" fill="#8a94a6"/>
+</svg>

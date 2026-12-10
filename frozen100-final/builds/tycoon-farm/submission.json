@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-farm",
+  "files": {
+    "assets/authored/coin.svg": "f0c08950e89b8733f225583363a3e1e7266c4ac909be905ac68992848e0426cb",
+    "assets/authored/coin.svg.import": "0bdc663659dd7715ae5ee0e3b16aa1cb13ec7e72722145cfc5bace42c4ad3df0",
+    "assets/authored/farmhouse.svg": "2b624735f2a9e3671b40befdba5bd3937e96cf135621d911743a4349402dac9c",
+    "assets/authored/farmhouse.svg.import": "ebe821e20667a353e6bc51786260745edc4ed2f697a4e2ce3dddd6e5860c745b",
+    "assets/authored/marketstall.svg": "e6d681f4c4c1590b0989f4d1a3fd8c82f69f201332575a2dc104a0b4589a5ab6",
+    "assets/authored/marketstall.svg.import": "f6c229bf6cfeef6d056fdb50a72f591133634020aa197395247e775e4bd6060c",
+    "assets/authored/seedbag.svg": "7716d5cc0ccad3958a0631632f97c0e9fd43d0b0e4387b37c41c5b99849c9e0a",
+    "assets/authored/seedbag.svg.import": "bd6ba2ef59c83a59b4a4de122bbfea96b9af8c8f94c4799a1685e40713880303",
+    "assets/authored/waterwell.svg": "20e6b84f2be8fcdbdd4b24f211a1892c5517e96e1eb9410cb5b0e45ddbe18316",
+    "assets/authored/waterwell.svg.import": "077b693144fccdbebf04c2025fb48ac9eed188f22326f3aca5cd49bf52f38a84",
+    "demo_outputs/full_day.json": "7b4a650a1545edb824df9897755295ceffba6005dc2eebd944fb3fd5368aec55",
+    "demo_outputs/harvest_sell.json": "15cf81ccbbc2d823965a430730c5ec981da74e3370641af3742b4a566f840094",
+    "demo_outputs/title_flow.json": "872613bcfd97bb7675ba0d2a3d0b4e6f434d7fe9af9361f15784bdb020b8b4c6",
+    "Main.gd": "2acfeed23018e51a10eeb3875bd5a0a8b228e257858651744e076e4a59662e32",
+    "Main.gd.uid": "9ae1d39d6fb1c657862a76a6be71b5e5ef461e2275c108023ed7872d6018aa04",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "59e1976cb1b284c0e917a1f96c84306c7d68abf9b5fda3f623953aed3ab84aea"
+  },
+  "traces": [
+    "full_day.json",
+    "harvest_sell.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "full_day.json",
+      "harvest_sell.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

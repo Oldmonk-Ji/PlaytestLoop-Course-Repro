@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<defs>
+<linearGradient id="tent" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#d8c8a0"/>
+<stop offset="1" stop-color="#a89060"/>
+</linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a1a3a"/>
+<stop offset="1" stop-color="#3a2a4a"/>
+</linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#night)"/>
+<circle cx="340" cy="50" r="20" fill="#f0e0a0"/>
+<circle cx="340" cy="50" r="30" fill="#f0e0a0" opacity="0.2"/>
+<g fill="#fff" opacity="0.6">
+<circle cx="60" cy="40" r="2"/><circle cx="120" cy="70" r="2"/><circle cx="200" cy="30" r="2"/>
+<circle cx="280" cy="80" r="2"/><circle cx="80" cy="100" r="2"/><circle cx="160" cy="50" r="2"/>
+</g>
+<path d="M60 280 L200 100 L340 280 Z" fill="url(#tent)"/>
+<path d="M200 100 L200 280" stroke="#8a7050" stroke-width="3"/>
+<path d="M60 280 L200 100 L340 280" stroke="#6a5030" stroke-width="4" fill="none"/>
+<rect x="170" y="200" width="60" height="80" fill="#3a2a1a"/>
+<rect x="170" y="200" width="60" height="6" fill="#8a7050"/>
+<circle cx="200" cy="240" r="4" fill="#d4a020"/>
+<rect x="100" y="240" width="40" height="40" fill="#5a4030"/>
+<rect x="260" y="240" width="40" height="40" fill="#5a4030"/>
+<circle cx="200" cy="160" r="12" fill="#ffd27a" opacity="0.8"/>
+<circle cx="200" cy="160" r="24" fill="#ffd27a" opacity="0.2"/>
+</svg>

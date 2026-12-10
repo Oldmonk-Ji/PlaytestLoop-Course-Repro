@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<defs>
+<radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#80ffd0" stop-opacity="0.8"/>
+<stop offset="0.5" stop-color="#40c0a0" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#40c0a0" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="coreMetal" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8090a0"/>
+<stop offset="1" stop-color="#405060"/>
+</linearGradient>
+</defs>
+<circle cx="100" cy="100" r="90" fill="url(#coreGlow)"/>
+<circle cx="100" cy="100" r="50" fill="url(#coreMetal)"/>
+<circle cx="100" cy="100" r="40" fill="#203040"/>
+<circle cx="100" cy="100" r="30" fill="#40e0c0"/>
+<circle cx="100" cy="100" r="20" fill="#a0fff0"/>
+<circle cx="100" cy="100" r="10" fill="#ffffff"/>
+<g stroke="#607080" stroke-width="4">
+<line x1="100" y1="50" x2="100" y2="30"/>
+<line x1="100" y1="150" x2="100" y2="170"/>
+<line x1="50" y1="100" x2="30" y2="100"/>
+<line x1="150" y1="100" x2="170" y2="100"/>
+</g>
+<circle cx="100" cy="30" r="6" fill="#80ffd0"/>
+<circle cx="100" cy="170" r="6" fill="#80ffd0"/>
+<circle cx="30" cy="100" r="6" fill="#80ffd0"/>
+<circle cx="170" cy="100" r="6" fill="#80ffd0"/>
+</svg>

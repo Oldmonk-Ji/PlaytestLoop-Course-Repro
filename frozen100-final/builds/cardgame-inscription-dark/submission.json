@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "cardgame-inscription-dark",
+  "files": {
+    "assets/authored/candle.svg": "0747706f7a297aae6ecc93c007604c2993af258dc593e4417a333656bc1f8f54",
+    "assets/authored/candle.svg.import": "6e2b9d8eb062a0159485cfe232470bba6f17902545a9e39f6d2d4068e40c4ea7",
+    "assets/authored/card_frame.svg": "23440a4f5f5c16bb8a05e2ad62a6e6d0c748577de5ad918c1e5594b3cd44e05c",
+    "assets/authored/card_frame.svg.import": "9f9f760ff87bd463acb618a4a4b009a5f7a6a48b51ddcb0dab666b99ee828765",
+    "assets/authored/scale.svg": "eb6235497a31f6eb87f5cd627315fd5d0b7017c856f74ccf5814cf64bf535059",
+    "assets/authored/scale.svg.import": "82da9e701a9e2a44c3e8a5b77cb42674eb2653481f868216d169d56c656f275a",
+    "assets/authored/shadow.svg": "a1d89878699df7aa9b34b5effa9cab71bc558cf88613bec34ec9c9f48f994bcf",
+    "assets/authored/shadow.svg.import": "b3cf1a9f4a8a317a592ac00c25e5e0432da5e2b0b21ba942e79fd298f305ff84",
+    "assets/authored/table.svg": "efec7e232a48792ad850e5df3b9bd3ec69ad58de499ab13592862d6616545458",
+    "assets/authored/table.svg.import": "19fa1ae0c3c21b6488b7d26c6c16713f56d9299d6e2908e98df4f26d1ad87732",
+    "demo_outputs/battle_demo.json": "c1509b41a4c1d39b75f4f0251556a64ef18d2c636db5a0e5cbf64abf55218200",
+    "demo_outputs/map_demo.json": "042da58bea814c0b2852d4bacd3e42a07978d6ca67abbfcba4e1fa3ce061a211",
+    "demo_outputs/title_flow.json": "d223791745347ac0c792fd7f93a63e433f352233bfa5592aa4d5c28dcc691783",
+    "Main.gd": "90e1ab58c2cc51d98ce6c4de7bcf20b2a29d8e2452971097d242bab559f5c62f",
+    "Main.gd.uid": "f40a7e0cc6f609e19bfe0624cb89bfb78d000100805e05b41345c729d071e0d8",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "6b9d535f19c5cd6ddfa0967ab83e4b6cd01a8eced1e5d6096d64455d3b101b47"
+  },
+  "traces": [
+    "battle_demo.json",
+    "map_demo.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_demo.json",
+      "map_demo.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

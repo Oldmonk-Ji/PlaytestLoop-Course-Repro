@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-racing",
+  "files": {
+    "assets/authored/biome_coast.svg": "b47bf483fb1686c4e80016131d084085b58beaa1d9458688c66d5898ad1029fa",
+    "assets/authored/biome_coast.svg.import": "bff64f5f22d18043b15ec86aa9f43d910d88309e3bd3a4d7fd152d4d035fe97e",
+    "assets/authored/biome_desert.svg": "e9483b5f0566b858cdcb5a4e4a7458d5133abeac37f3af0e0eb7cd2eb115553d",
+    "assets/authored/biome_desert.svg.import": "5a1b90cf20d6e328d9c2285fcb6f38927e43256493e35323c0d1896fb44893a5",
+    "assets/authored/biome_mountain.svg": "948e5c6832ebb0d6b3e15cf1ffaf6d7c6b8db24439dd04a10a953e88116f1cad",
+    "assets/authored/biome_mountain.svg.import": "775795c8304590ba7f39abda70e35c488b86eed5f83a7da8bf605aee115efc77",
+    "assets/authored/medal_badge.svg": "f8716e135b20a72d345642d8ed69fa674f92a8cafd16fbc61530ecf4cf78fe82",
+    "assets/authored/medal_badge.svg.import": "a56bbac6196a465ed789a66be3b45abd864957d5e0141ec72a8c3d8551b0ee92",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "1f983b0bcea552af57aae8bb6ea2732357cee482eda14efabda96a63024493b0",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "2ff66dda8a0cc0af9d8ad112d78cc55a201525a90b6be46cb80eb0ea3c303338",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "928fc50272e72833e6c94472a3e42db7db5e79ac5accf6728b9a5eac500279b5",
+    "assets/authored/title_highway.svg": "154c28fae7482bc87eede8fcdbb1db7ace3ab37f7421df0d5183b7347c71c262",
+    "assets/authored/title_highway.svg.import": "7ee568219a93e6b0fb99d29aed923c5f97676710d9d7dbbaa0229fa184fa5779",
+    "demo_outputs/coast_race.json": "f54c41b74add2d298dfea17a373789d07bc6c3f2e167ec51e170f2905611cf0e",
+    "demo_outputs/result_screen.json": "8684eac9d5327051f5530409bddf1570374296d52108442d1376ccb6771723a3",
+    "demo_outputs/title_flow.json": "f5d70369b2fa24bc93bdd015527c728e255d887e1bf0563fe21a86675cc3fd69",
+    "Main.gd": "08b96f41f195f5f789ddefd9ea0fb16dc29d57911d5f7dd433257aa295c39a31",
+    "Main.gd.uid": "ae9f85970c11e1d5d96f9cf4d393223de5885b003a95feea65c81906608c8241",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b8d747097553e7ae5f1b6def6919ff580749a349b4996f7cdc203e8c80489c1d",
+    "RenderKit.gd": "a1648d3401c0f738551256cbf8dae8a4d998f7c1b4568c1dd167a464a6a7ca0f",
+    "RenderKit.gd.uid": "d3520483ee37a84deb4d988f5e17330177b083e55f2963ea7247b97c38f258ac"
+  },
+  "traces": [
+    "coast_race.json",
+    "result_screen.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "coast_race.json",
+      "result_screen.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

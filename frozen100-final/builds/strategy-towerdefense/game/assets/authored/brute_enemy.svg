@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="flesh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a83a3a"/>
+      <stop offset="1" stop-color="#5a1a1a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="60" cy="110" rx="40" ry="8" fill="#000" opacity="0.35"/>
+  <path d="M20 100 Q20 40 60 30 Q100 40 100 100 Z" fill="url(#flesh)" stroke="#2a0a0a" stroke-width="4"/>
+  <circle cx="44" cy="60" r="8" fill="#ffcf7a"/>
+  <circle cx="76" cy="60" r="8" fill="#ffcf7a"/>
+  <path d="M40 84 L60 96 L80 84" stroke="#2a0a0a" stroke-width="5" fill="none"/>
+  <path d="M30 40 L20 20 L40 30 Z" fill="#5a1a1a" stroke="#2a0a0a" stroke-width="3"/>
+  <path d="M90 40 L100 20 L80 30 Z" fill="#5a1a1a" stroke="#2a0a0a" stroke-width="3"/>
+</svg>

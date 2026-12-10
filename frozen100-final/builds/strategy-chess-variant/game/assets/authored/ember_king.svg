@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+<defs>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a2a2a"/>
+<stop offset="1" stop-color="#2a1010"/>
+</linearGradient>
+<radialGradient id="fire" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffd070"/>
+<stop offset="0.6" stop-color="#ff6a20"/>
+<stop offset="1" stop-color="#a02000"/>
+</radialGradient>
+</defs>
+<path d="M60 90 Q40 160 50 220 L150 220 Q160 160 140 90 Z" fill="url(#dark)"/>
+<path d="M100 30 Q140 30 150 70 L150 110 Q150 150 100 160 Q50 150 50 110 L50 70 Q60 30 100 30 Z" fill="url(#dark)" stroke="#ff6a20" stroke-width="4"/>
+<path d="M70 70 Q100 55 130 70 L130 90 Q100 80 70 90 Z" fill="#1a0808"/>
+<circle cx="82" cy="100" r="8" fill="url(#fire)"/>
+<circle cx="118" cy="100" r="8" fill="url(#fire)"/>
+<path d="M85 132 Q100 122 115 132" stroke="#ff6a20" stroke-width="4" fill="none"/>
+<path d="M100 30 L85 5 L100 15 L115 5 L100 30" fill="url(#fire)"/>
+<path d="M40 120 L20 100 L30 140 Z" fill="url(#dark)"/>
+<path d="M160 120 L180 100 L170 140 Z" fill="url(#dark)"/>
+<rect x="70" y="170" width="60" height="40" rx="6" fill="#ff6a20"/>
+<circle cx="100" cy="190" r="10" fill="url(#fire)"/>
+</svg>

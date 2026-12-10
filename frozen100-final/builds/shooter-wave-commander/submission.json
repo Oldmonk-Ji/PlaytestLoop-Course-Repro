@@ -1,0 +1,61 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "shooter-wave-commander",
+  "files": {
+    "assets/authored/arena.svg": "66e10a71ca0d8d699a23dc096eb858f18fd06b3e180ec16295ddc9bbe8e0a3c1",
+    "assets/authored/arena.svg.import": "e9cf70253a274c04cad3de6be2792dfa6ea4f5f5945f78a9a935e3806aa29c42",
+    "assets/authored/boss.svg": "29ef10e1a64eae78bf630d27c48f65b7b29df0c3113a89e8562ccfe849c316f3",
+    "assets/authored/boss.svg.import": "926fcaa4c17385c25429960bf63b33b55e1bac3d8253347d982765355d4053d8",
+    "assets/authored/enemy.svg": "7ba47f4fa619022f8f7654edcb0c2bd5660f115087c4d42fa8f47dd4d4097a35",
+    "assets/authored/enemy.svg.import": "cbaba5be9cc9b51c1ee67a5a8d4a5cbf28937bb6e58780d762cec46e07520498",
+    "assets/authored/panel.svg": "a43c36f527fd3c3aa798c155b84cff6a807255ae4918db4047e88d216fa59447",
+    "assets/authored/panel.svg.import": "6b7a2791d5bd46b8a2482394a9c878c892fb0bd212d24dce3afc3b961db86370",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "4d81c9b38b55235016740308228384d8ae949cfc1a2efb38b4b92dac87dc71a0",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "8a641b96876b81dba6686cd48eaccbbe47a3ed54dea80effa45778e595053678",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "918b7509c011cc302706124db5a7b682b9700815029e31acc92454d8ec72b98f",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "f5a5192fe2e9a68f7a973b8510e7a6dfedf9bc21b59eb3355e6bf635a0ac1490",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "938e57e75cf497d21571e4361380df084b58b3e8798fc5fcb975b698809071c3",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "9715e4e9c4a8f791f35316c2172fe7cb6c78a25b3fca9367bb90dd5271780cfe",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "ee6a63ca517c00e60a5112e03cc75b6bb39419b77259485e99b534fab74d13cb",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "4831a44b71ac56ebdd540a13427136e73a8e9949fc3ebb7f3e8982c178417acc",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "23e60bf1ed523d36e2bb6d73a70994399e00d28cebc538b6e1531136fe759ee9",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "6dca79ef52177c28412e9636f0246acdd30053b6842f489b8e3a10276371cbc1",
+    "assets/authored/turret.svg": "07e85f939517eb06b9d91d242d8f8411cecbbe4a8e59b6f70c73925e9a51ddb1",
+    "assets/authored/turret.svg.import": "5444f4c2473eb8ff6504d8b0d945db65f93084e3b6f76f75f0d5e54eded52124",
+    "demo_outputs/battle_shop.json": "7d55e7f03ab71eccce4001a9eace989de5e7b7c6cb04012d6d0b4b57a6196bc9",
+    "demo_outputs/boss_wave.json": "a3becc09aa0a84815000df91ecd99863a19b5f07bddaccb265b343ed23672ae5",
+    "demo_outputs/title_flow.json": "08ecddd4769e4c29284796e8002bf1e61d4aa2bc18830ea3cfb751431a25bbf6",
+    "Main.gd": "2097299392e0694908c69cfc89d2118a717edc2963ba81b1064bf0f618c474bf",
+    "Main.gd.uid": "1e4f9024a4f3d6c6ced7d7dff4f03635782be42af875370c92129a3b58ab8533",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "568a8274e3dc188623f11039f4e11bb9318ffd08a5d0812a029c147d02d67f55",
+    "RenderKit.gd": "678c536aeb5893a019d2d7d804ede7ad25d407776f602512796a9e4f44251848",
+    "RenderKit.gd.uid": "6f17ff84dadb53b6f17d763d5f2bf0fc47966bc15b4989f0a718dc862e8d5b61"
+  },
+  "traces": [
+    "battle_shop.json",
+    "boss_wave.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_shop.json",
+      "boss_wave.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

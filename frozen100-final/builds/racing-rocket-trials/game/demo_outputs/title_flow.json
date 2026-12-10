@@ -1,0 +1,40 @@
+{
+  "duration_frames": 360,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 60,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 452
+    },
+    {
+      "frame": 120,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 200,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 220,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 300,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 340,
+      "type": "wait"
+    }
+  ]
+}

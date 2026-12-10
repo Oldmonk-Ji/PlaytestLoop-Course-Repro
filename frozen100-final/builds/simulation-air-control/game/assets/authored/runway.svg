@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160">
+<defs>
+<linearGradient id="tarmac" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a3f47"/>
+<stop offset="1" stop-color="#22262c"/>
+</linearGradient>
+</defs>
+<rect width="480" height="160" fill="#1b2a1f"/>
+<rect x="20" y="30" width="440" height="100" rx="8" fill="url(#tarmac)" stroke="#0d1116" stroke-width="4"/>
+<g stroke="#f2e6b8" stroke-width="6" stroke-dasharray="26 22">
+<path d="M60 80 H420"/>
+</g>
+<g stroke="#f2e6b8" stroke-width="4">
+<path d="M40 44 H80 M40 116 H80 M400 44 H440 M400 116 H440"/>
+</g>
+<g fill="#f2e6b8">
+<rect x="30" y="70" width="10" height="20"/>
+<rect x="440" y="70" width="10" height="20"/>
+</g>
+<g fill="#5dff9e" opacity="0.8">
+<circle cx="60" cy="80" r="5"/>
+<circle cx="420" cy="80" r="5"/>
+</g>
+<g stroke="#ffd166" stroke-width="3" opacity="0.7">
+<path d="M120 30 V20 M240 30 V20 M360 30 V20"/>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "scenario": "dive",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 90,
+      "type": "key_up",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 110,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 150,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 210,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 300,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 380,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 480,
+      "type": "wait"
+    }
+  ]
+}

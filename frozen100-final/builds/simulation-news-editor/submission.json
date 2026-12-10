@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "simulation-news-editor",
+  "files": {
+    "assets/authored/edition.svg": "d24869241323740d5b2f53d79874b84c659da2858c3bd204c644ab1bda634b79",
+    "assets/authored/edition.svg.import": "b0229baf8d81dda3c8d37c0e9abc9479c910101465bd3c98e5eea317439e2828",
+    "assets/authored/press.svg": "76d8bb9c41ed3328cbbb845a28e852c2bdcbdaaf54fb995d75972aaf9863cef9",
+    "assets/authored/press.svg.import": "8c0c38e68d322e284244ef03dd24238016a88f42ad8d7a0a94dfb34790e66221",
+    "assets/authored/reporter.svg": "7512b7e06024b2e5a167218febfc9f05fed2bb9b927c5ba0d11c393e53027394",
+    "assets/authored/reporter.svg.import": "c7c8fa91a96de8eb020bb30db3fac5bed8d1d0d705cee07480dcdb2dbb197718",
+    "assets/authored/story.svg": "63d9c33e935952d1c51bb0901364e3db7419af8f39b51b9b913da2222fc89d11",
+    "assets/authored/story.svg.import": "18c9d96da9743c0a5c93dbcc6d5ff2c09128b561a77ac91799e0dd4abdd42d76",
+    "demo_outputs/late_game.json": "330a673bca7733e258e97a6a09cf59a4644e1ead6fc59aa3715bd5dc9926972a",
+    "demo_outputs/publish_flow.json": "72092e76aa722c9042d1b7a25459837fc65ace935e0f20c95b59dc90ed05fc17",
+    "demo_outputs/title_flow.json": "05ff90aef4ebb611bb4b07ea58dee24954642c8057d1f5cd3b5ba968473308a5",
+    "Main.gd": "077040e0ac4920af1122ccc89f07648435b1a41a19f8d164ea83ac0dc5d9a077",
+    "Main.gd.uid": "5c98383e9d9889c6b411a467c2606bff0768c7cfc5a2028f6547a3c21341d409",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "aa4c5ff04ea29b94570b2e2d26df5b9a56aee1deb4039cec3bafeb0157657bb2"
+  },
+  "traces": [
+    "late_game.json",
+    "publish_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "late_game.json",
+      "publish_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0f2e"/>
+      <stop offset="1" stop-color="#0a0614"/>
+    </linearGradient>
+    <radialGradient id="torch" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#ff8a3d" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2f52"/>
+      <stop offset="1" stop-color="#241a38"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <g opacity="0.5">
+    <rect x="0" y="0" width="1280" height="60" fill="url(#stone)"/>
+    <rect x="0" y="660" width="1280" height="60" fill="url(#stone)"/>
+  </g>
+  <g>
+    <rect x="60" y="120" width="90" height="480" fill="#2a1f42" stroke="#4a3a6a" stroke-width="4"/>
+    <rect x="1130" y="120" width="90" height="480" fill="#2a1f42" stroke="#4a3a6a" stroke-width="4"/>
+    <rect x="60" y="120" width="90" height="40" fill="#4a3a6a"/>
+    <rect x="1130" y="120" width="90" height="40" fill="#4a3a6a"/>
+  </g>
+  <g>
+    <circle cx="105" cy="200" r="90" fill="url(#torch)"/>
+    <circle cx="105" cy="200" r="14" fill="#ffd27a"/>
+    <circle cx="1175" cy="200" r="90" fill="url(#torch)"/>
+    <circle cx="1175" cy="200" r="14" fill="#ffd27a"/>
+  </g>
+  <g opacity="0.85">
+    <path d="M 400 620 L 400 380 Q 400 340 440 340 L 840 340 Q 880 340 880 380 L 880 620 Z" fill="#1c1430" stroke="#5a4a7a" stroke-width="6"/>
+    <path d="M 440 620 L 440 400 Q 440 380 460 380 L 820 380 Q 840 380 840 400 L 840 620 Z" fill="#0e0a1c"/>
+    <path d="M 560 620 L 560 460 Q 560 440 580 440 L 700 440 Q 720 440 720 460 L 720 620 Z" fill="#050310"/>
+  </g>
+  <g>
+    <path d="M 640 200 L 660 260 L 720 260 L 672 296 L 690 356 L 640 320 L 590 356 L 608 296 L 560 260 L 620 260 Z" fill="#ffd27a" opacity="0.9"/>
+  </g>
+</svg>

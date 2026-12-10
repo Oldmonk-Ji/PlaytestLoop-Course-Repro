@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1b2a4a"/>
+<stop offset="0.45" stop-color="#3d5a80"/>
+<stop offset="0.75" stop-color="#98c1d9"/>
+<stop offset="1" stop-color="#e0fbfc"/>
+</linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffe8a3"/>
+<stop offset="0.6" stop-color="#ffb703" stop-opacity="0.7"/>
+<stop offset="1" stop-color="#ffb703" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#c9d6e3"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="980" cy="180" r="220" fill="url(#sun)"/>
+<circle cx="980" cy="180" r="70" fill="#fff3c4"/>
+<g fill="url(#cloud)" opacity="0.9">
+<ellipse cx="220" cy="200" rx="140" ry="46"/>
+<ellipse cx="300" cy="180" rx="90" ry="40"/>
+<ellipse cx="150" cy="185" rx="70" ry="34"/>
+<ellipse cx="700" cy="120" rx="120" ry="38"/>
+<ellipse cx="780" cy="105" rx="80" ry="32"/>
+<ellipse cx="1080" cy="320" rx="150" ry="44"/>
+<ellipse cx="1160" cy="300" rx="90" ry="36"/>
+<ellipse cx="420" cy="360" rx="110" ry="34"/>
+<ellipse cx="500" cy="345" rx="70" ry="28"/>
+</g>
+<g opacity="0.5" fill="#ffffff">
+<ellipse cx="640" cy="470" rx="200" ry="30"/>
+<ellipse cx="900" cy="520" rx="160" ry="26"/>
+<ellipse cx="300" cy="540" rx="180" ry="28"/>
+</g>
+<path d="M0 640 Q 200 590 400 630 T 800 620 T 1280 650 L1280 720 L0 720 Z" fill="#2b4162" opacity="0.85"/>
+<path d="M0 680 Q 300 640 640 675 T 1280 690 L1280 720 L0 720 Z" fill="#1b2a4a"/>
+</svg>

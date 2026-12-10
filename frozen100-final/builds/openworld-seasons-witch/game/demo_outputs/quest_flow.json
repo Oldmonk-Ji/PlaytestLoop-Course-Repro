@@ -1,0 +1,60 @@
+{
+  "scenario": "quests",
+  "duration_frames": 400,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "E"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "B"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "Q"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 330,
+      "type": "wait"
+    }
+  ]
+}

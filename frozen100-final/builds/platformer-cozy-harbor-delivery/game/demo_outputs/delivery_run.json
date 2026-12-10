@@ -1,0 +1,90 @@
+{
+  "scenario": "shift",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 70,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 80,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 120,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 140,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 190,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 210,
+      "type": "key_down",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 260,
+      "type": "key_up",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 280,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 340,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 360,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 400,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 430,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 480,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 520,
+      "type": "key_down",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 560,
+      "type": "key_up",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 590,
+      "type": "wait"
+    }
+  ]
+}

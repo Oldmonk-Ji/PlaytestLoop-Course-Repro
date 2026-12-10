@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="200" viewBox="0 0 220 200">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b98a52"/>
+      <stop offset="1" stop-color="#8a5f30"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3f2a"/>
+      <stop offset="1" stop-color="#4d2416"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="90" width="160" height="90" rx="6" fill="url(#wall)" stroke="#3a2410" stroke-width="4"/>
+  <path d="M14 96 L110 24 L206 96 Z" fill="url(#roof)" stroke="#2a160a" stroke-width="4"/>
+  <rect x="90" y="130" width="40" height="50" fill="#3a2410"/>
+  <circle cx="122" cy="156" r="4" fill="#e8c46a"/>
+  <rect x="46" y="112" width="30" height="26" fill="#f6e2b3" stroke="#3a2410" stroke-width="3"/>
+  <rect x="146" y="112" width="30" height="26" fill="#f6e2b3" stroke="#3a2410" stroke-width="3"/>
+  <rect x="150" y="40" width="14" height="30" fill="#5a3a1a"/>
+  <circle cx="157" cy="34" r="10" fill="#c9c9c9" opacity="0.7"/>
+</svg>

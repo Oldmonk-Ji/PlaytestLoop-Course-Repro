@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<radialGradient id="inf" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ff8a3d" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6b5a44"/>
+<stop offset="1" stop-color="#2e261c"/>
+</linearGradient>
+</defs>
+<ellipse cx="80" cy="80" rx="76" ry="76" fill="url(#inf)" opacity="0.4"/>
+<path d="M80 20 C50 20 30 44 30 78 C30 112 50 140 80 140 C110 140 130 112 130 78 C130 44 110 20 80 20 Z" fill="url(#shell)"/>
+<path d="M80 34 C58 34 44 52 44 78 C44 104 58 126 80 126 C102 126 116 104 116 78 C116 52 102 34 80 34 Z" fill="#3d3225"/>
+<path d="M56 70 L70 78 L56 86 Z" fill="#ff8a3d"/>
+<path d="M104 70 L90 78 L104 86 Z" fill="#ff8a3d"/>
+<path d="M64 100 Q80 112 96 100" stroke="#ff8a3d" stroke-width="5" fill="none"/>
+<path d="M40 40 L28 24 M120 40 L132 24 M40 116 L26 132 M120 116 L134 132" stroke="#6b5a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="80" cy="78" r="6" fill="#ffd9a8"/>
+</svg>

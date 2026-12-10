@@ -1,0 +1,41 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "rhythm-beat-dungeon",
+  "files": {
+    "assets/authored/boss.svg": "e32029292309be7819150e68f7efed7d2d26ba0fcc847c74eec863e681f1837e",
+    "assets/authored/boss.svg.import": "d57ab48be2dec27a18d737bbcd306391b62582fc0a088a933801af90f48388a8",
+    "assets/authored/hero.svg": "791545a5065b9a54d522638d935b44e16c39ad3f20f96e522f4e6c2ce5fa1c50",
+    "assets/authored/hero.svg.import": "fb30ad79c7f75ef5193d245f66541467038967c059e6934cff2bcd54bb937ab9",
+    "assets/authored/skeleton.svg": "fc9641d4ea4cf87ad87f7edbf084625d5d0b1ad0424d0b98244828054a19061f",
+    "assets/authored/skeleton.svg.import": "c98fb4202357f2859f912d859220147d0f9ee9ce9a4cf30e373f157e730c2c0b",
+    "assets/authored/slime.svg": "d296762e0730e0322cb1f2b49732f123c1353643d8f529bb17b16310ec8018c2",
+    "assets/authored/slime.svg.import": "9391d6781948c63ab997dc826cc953650f83932fb054bc1d24486efc2dd94b4c",
+    "assets/authored/title_dungeon.svg": "a7bd7ac35b2ca35cb88d0d6c9e2e8a1765a0cd43e01dd1dde8e2165d173e8f7c",
+    "assets/authored/title_dungeon.svg.import": "ceb5fba3ef4b857399af7cd6a918f82990d68002a8ed538058049e5ccc9d3514",
+    "assets/authored/wraith.svg": "a18a88c5a44867740cd0fe3ba34750d0c570696df6264608d75dc03c6d406e5f",
+    "assets/authored/wraith.svg.import": "08191cdf99dfa7c802aec2aef7a8b84827aa4cea3dfc854ba472201b029493ee",
+    "demo_outputs/battle.json": "b046cf395fc315ece34c98fffc9f69247429aa14bbb91d2d42e7a4ca182b8f5b",
+    "demo_outputs/boss.json": "33b45798bfc1a797f824a508fcc72a1e18740013074a4c87822dd3c9e69421b8",
+    "demo_outputs/title_flow.json": "15d9d31109a3e5839099228e0b2908396aeb002cd23cbccab66566a168a8c93d",
+    "Main.gd": "0e6ad30b51814bd560c3c65e89d13a32a915e48584d1ee2381605627c72bafea",
+    "Main.gd.uid": "17deff803c166e505fa2bd7d64ec70270800286299b7ecfdfe61da73b9581820",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "716652c9d8a10ca0c68862a9d6f05091946521ed2b5e6c67de026591b34001ee"
+  },
+  "traces": [
+    "battle.json",
+    "boss.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle.json",
+      "boss.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

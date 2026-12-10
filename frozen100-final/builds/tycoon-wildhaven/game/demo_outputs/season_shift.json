@@ -1,0 +1,62 @@
+{
+  "scenario": "midgame",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 560
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 560
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 270,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 640
+    },
+    {
+      "frame": 330,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 560
+    },
+    {
+      "frame": 390,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 560
+    },
+    {
+      "frame": 450,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 510,
+      "type": "wait"
+    }
+  ]
+}

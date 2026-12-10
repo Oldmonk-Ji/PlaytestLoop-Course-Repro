@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-creature-clinic-triage",
+  "files": {
+    "assets/authored/clinic_hall.svg": "0902d1c329746257f869626d988593ad0e9a1b8591b32860b601ba11bb201a08",
+    "assets/authored/clinic_hall.svg.import": "d17ef107994075952bd4e338fd90dd1db466d645a898f459f2111c9766f893d7",
+    "assets/authored/creature_patient.svg": "0caa7174ee2f50313e71b5e842423acd0397679e53ceb57467909772f9ae6bd9",
+    "assets/authored/creature_patient.svg.import": "1bf59cb3e0fcd483b462243eb51edc583809b32f487706e57027167774d0ecef",
+    "assets/authored/reputation_seal.svg": "98216a4cdd7cff8b7757d90f5266500cf23129506f81a52eed484b3f5450cb2e",
+    "assets/authored/reputation_seal.svg.import": "b95ca0371e27205c6ebc70eaacdda01afef9653b9c5673acbcad8a8a75b0cf8a",
+    "assets/authored/station_icon.svg": "4d00a3a5140a2193357c1414117b4c4816af0c5017e53983bb510dd6656da38b",
+    "assets/authored/station_icon.svg.import": "d09c7ae80a881b3dda68c2a43f9b61c448982eee5734d989b7727b5d065a6250",
+    "demo_outputs/result_screen.json": "e3aa6d570779b3d2d969ff65032b44428046e6eec52c9c50b8473051e7c9cdb5",
+    "demo_outputs/shift_gameplay.json": "6b1394bdeacbe633f27763e65ef104c700fe4525f97c2606484282e01ebbb6a5",
+    "demo_outputs/title_flow.json": "46ab4635972df6cace4f5caf5df6325e93c82392694f455cc094b155776d800f",
+    "Main.gd": "ecf8a37aa5f9d1134f86c250652cc3e0152076a1a6c260d3d8bf0fdd3a2a1bb5",
+    "Main.gd.uid": "83e0a2c32d5e125d9357d0614907111965244e6f329e66e6e5287ca3868db52f",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "e2f15397410c2a496df4fc3da420e6a6bdb149240ebbf3cf4eb688e7b6ebb8c0"
+  },
+  "traces": [
+    "result_screen.json",
+    "shift_gameplay.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "result_screen.json",
+      "shift_gameplay.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

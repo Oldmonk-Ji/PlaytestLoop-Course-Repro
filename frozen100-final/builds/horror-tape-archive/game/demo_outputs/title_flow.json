@@ -1,0 +1,36 @@
+{
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 505
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 380,
+      "type": "wait"
+    }
+  ]
+}

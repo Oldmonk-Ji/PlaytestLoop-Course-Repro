@@ -1,0 +1,59 @@
+{
+  "scenario": "shift",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 400
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 400
+    },
+    {
+      "frame": 210,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 300,
+      "y": 400
+    },
+    {
+      "frame": 270,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 330,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 980,
+      "y": 400
+    },
+    {
+      "frame": 400,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 480,
+      "type": "wait"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="ghost" cx="40%" cy="35%" r="70%">
+<stop offset="0%" stop-color="#c8e8ff" stop-opacity="0.85"/>
+<stop offset="60%" stop-color="#6aa8e0" stop-opacity="0.55"/>
+<stop offset="100%" stop-color="#2a5a8a" stop-opacity="0.35"/>
+</radialGradient>
+</defs>
+<rect x="14" y="14" width="100" height="100" rx="22" fill="url(#ghost)" stroke="#a8d8ff" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="46" cy="62" r="9" fill="#1a3a5a" opacity="0.7"/>
+<circle cx="82" cy="62" r="9" fill="#1a3a5a" opacity="0.7"/>
+<path d="M44 88 Q64 100 84 88" stroke="#1a3a5a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>

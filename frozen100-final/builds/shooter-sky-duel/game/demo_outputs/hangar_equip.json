@@ -1,0 +1,50 @@
+{
+  "duration_frames": 480,
+  "scenario": "hangar",
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 130,
+      "type": "key_press",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 160,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 220,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 280,
+      "type": "key_down",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 320,
+      "type": "key_up",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 400,
+      "type": "wait"
+    }
+  ]
+}

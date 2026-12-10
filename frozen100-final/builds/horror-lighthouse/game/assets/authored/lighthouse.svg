@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="620" viewBox="0 0 420 620">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0f1e"/>
+<stop offset="0.6" stop-color="#16233a"/>
+<stop offset="1" stop-color="#0d1626"/>
+</linearGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3a3f4a"/>
+<stop offset="0.5" stop-color="#6b7280"/>
+<stop offset="1" stop-color="#2b303a"/>
+</linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffe9a8" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b2233"/>
+<stop offset="1" stop-color="#04101a"/>
+</linearGradient>
+</defs>
+<rect width="420" height="620" fill="url(#sky)"/>
+<path d="M0 470 Q60 450 120 470 T240 470 T360 470 T420 470 L420 620 L0 620 Z" fill="url(#sea)"/>
+<path d="M0 500 Q80 480 160 500 T320 500 T420 500" stroke="#1d3a52" stroke-width="6" fill="none" opacity="0.7"/>
+<path d="M0 540 Q90 520 180 540 T360 540 T420 540" stroke="#16304a" stroke-width="5" fill="none" opacity="0.6"/>
+<path d="M150 470 L270 470 L250 620 L170 620 Z" fill="#1a1f28"/>
+<path d="M170 200 L250 200 L270 470 L150 470 Z" fill="url(#tower)"/>
+<rect x="160" y="180" width="100" height="30" rx="6" fill="#20252e"/>
+<rect x="175" y="120" width="70" height="70" rx="8" fill="#2b303a" stroke="#8a94a6" stroke-width="4"/>
+<rect x="185" y="130" width="50" height="50" rx="4" fill="#ffe9a8"/>
+<circle cx="210" cy="155" r="16" fill="#fff6d0"/>
+<path d="M210 155 L420 90 L420 220 Z" fill="url(#beam)"/>
+<path d="M210 155 L0 90 L0 220 Z" fill="url(#beam)" opacity="0.5"/>
+<rect x="150" y="300" width="120" height="14" fill="#20252e"/>
+<rect x="150" y="380" width="120" height="14" fill="#20252e"/>
+<rect x="150" y="440" width="120" height="14" fill="#20252e"/>
+<rect x="195" y="330" width="30" height="40" rx="4" fill="#0d1626" stroke="#8a94a6" stroke-width="3"/>
+<rect x="195" y="400" width="30" height="40" rx="4" fill="#0d1626" stroke="#8a94a6" stroke-width="3"/>
+<path d="M120 470 L300 470 L320 500 L100 500 Z" fill="#2b303a"/>
+<path d="M60 500 L360 500 L340 540 L80 540 Z" fill="#1a1f28"/>
+<path d="M40 540 L380 540 L360 580 L60 580 Z" fill="#12161d"/>
+<path d="M210 60 L210 120" stroke="#8a94a6" stroke-width="6"/>
+<circle cx="210" cy="55" r="10" fill="#ff5a4a"/>
+<path d="M300 470 Q340 440 380 470" stroke="#2b303a" stroke-width="10" fill="none"/>
+<path d="M320 470 L320 520 L360 520 L360 470" fill="#3a3f4a"/>
+<path d="M330 520 L350 520 L350 560 L330 560 Z" fill="#20252e"/>
+<path d="M60 470 Q30 440 10 470" stroke="#2b303a" stroke-width="10" fill="none"/>
+<path d="M40 470 L40 520 L80 520 L80 470" fill="#3a3f4a"/>
+<path d="M50 520 L70 520 L70 560 L50 560 Z" fill="#20252e"/>
+<g opacity="0.5">
+<path d="M20 100 L40 140" stroke="#7fb0d8" stroke-width="3"/>
+<path d="M60 80 L80 120" stroke="#7fb0d8" stroke-width="3"/>
+<path d="M340 100 L360 140" stroke="#7fb0d8" stroke-width="3"/>
+<path d="M380 80 L400 120" stroke="#7fb0d8" stroke-width="3"/>
+</g>
+</svg>

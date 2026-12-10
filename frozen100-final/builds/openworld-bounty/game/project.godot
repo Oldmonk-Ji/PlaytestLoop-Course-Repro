@@ -1,0 +1,10 @@
+config_version=5
+[application]
+config/name="Dustbound: Bounty of the Broken Frontier"
+run/main_scene="res://Main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"

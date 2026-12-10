@@ -1,0 +1,37 @@
+{
+  "scenario": "title_flow",
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 40,
+      "type": "wait"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 150,
+      "type": "wait"
+    },
+    {
+      "frame": 200,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 260,
+      "type": "wait"
+    },
+    {
+      "frame": 320,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 400,
+      "type": "wait"
+    }
+  ]
+}

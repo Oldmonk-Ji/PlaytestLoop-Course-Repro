@@ -1,0 +1,57 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "idle-dungeon-guild",
+  "files": {
+    "assets/authored/guild_hall.svg": "27c7b669dfaea40c64de6b653a229b40c4c8a94e48826da40defa0112347e64a",
+    "assets/authored/guild_hall.svg.import": "c72cebd2cb1bc21afe4b57178ff6b569bf0d9f6d77cb7fd33bbc629375a3a762",
+    "assets/authored/hero_healer.svg": "b00ff28d192f4d522382d7005f2a5ee8572d1a4aa6b29ebff9aa818d5cbdb14a",
+    "assets/authored/hero_healer.svg.import": "ca55adb150e44a6742bc537198dd0b8719ea8a891b8cd96f0ee6e58e67fa239a",
+    "assets/authored/hero_mage.svg": "185d8c63ab512a630ed346c58b1f311f37f1e9b5e3df2d7a5d194fb834f85a9b",
+    "assets/authored/hero_mage.svg.import": "14527dc8917c425c153f2630319917f40aecaf11e409dde3143787389278980d",
+    "assets/authored/hero_rogue.svg": "33fbf726e7f1eed324d0195a0c08af06d9fd2ca4131e1197652964e7fe2cbaf2",
+    "assets/authored/hero_rogue.svg.import": "fce3e38476c06dbf71f67fc2ffd8e770f81f4f32009083e91eb3ac93f8559772",
+    "assets/authored/hero_warrior.svg": "684e877a22296ad39ebcfd32a3a9eedc1826c3289509ccc542c143bf82d9ff7c",
+    "assets/authored/hero_warrior.svg.import": "49f7412e4293e7b4d1619091317816b63dfe3f9a7628fdde683d7d27fd440ac3",
+    "assets/authored/quest_board.svg": "eaf41b95c4797fe6d170a4663b6286a67c83e57bda5cd5295291dcc6c634f894",
+    "assets/authored/quest_board.svg.import": "9f857888c774c42dccedbb091ce661768243a50fdf7283a7d5e425cd0de2eda3",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "d11ee3f850475dedbf584bff0f4c8b89f44ccb620be6a7bb3265d516d6aa1938",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "f177714707eb1a9d4dd785c0dc75e395e952c0b50e67c7f3aed9561d314c1d56",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "b30e3bac325c3742ffae49fecc218e3df926144ed0fb65e44a690b0ddac87291",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "32e8d8f8078e893d8137b9fdb8ca82c05b193f4c52aa23882c43bcd3ed17a5f2",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "c750d769cdc43a5cac997cc67cacb6f7fe7829672965b2159189a9517b24c433",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "a38c220dfcb33edebda6262520b18ba1a5e1bd8455e7a14e0a7217c5fd204e88",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "b2df750135c268246fac761b01f0e8c1dc3cf46970c256dfe15702727e967f54",
+    "demo_outputs/guild_play.json": "11807af4845fb2d7525d8b09e46e777e46faadbc39e8a9a19add5ac6982b78aa",
+    "demo_outputs/result_flow.json": "61e698eee116bf69b6e899d21d4b57f3ebafe5067d566a4491ab211a3f09c298",
+    "demo_outputs/title_flow.json": "af5a415d15d4e53c779bdbf61e65d96a605804baa8cefeb7d650395417e7f06c",
+    "Main.gd": "0bee6366af261d6569c14df5103c20624728bbda4a4a3ec09eb162f43a59040f",
+    "Main.gd.uid": "12cbdafe785593525838eb40f4e2a86d130b6712fdc6c85baad86510382323c8",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "815e520c612211332db097f6ff33919996caf8a8ec682d9dbd09e86b5ff730d2",
+    "RenderKit.gd": "8c8156d270ebf0796c0dc5a2954a13d0b4f508c5f7e8a7788a7505edca2dedd4",
+    "RenderKit.gd.uid": "813cd503b1ea7e17f2073dad617bde7e0b9c8f8709e086813291b5cb475f74ef"
+  },
+  "traces": [
+    "guild_play.json",
+    "result_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "guild_play.json",
+      "result_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

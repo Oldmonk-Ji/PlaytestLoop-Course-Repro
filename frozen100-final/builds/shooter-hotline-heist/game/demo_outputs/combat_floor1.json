@@ -1,0 +1,84 @@
+{
+  "scenario": "floor1",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "D"
+    },
+    {
+      "frame": 60,
+      "type": "key_up",
+      "keycode": "D"
+    },
+    {
+      "frame": 70,
+      "type": "mouse_move",
+      "x": 800,
+      "y": 360
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 800,
+      "y": 360
+    },
+    {
+      "frame": 130,
+      "type": "key_down",
+      "keycode": "W"
+    },
+    {
+      "frame": 170,
+      "type": "key_up",
+      "keycode": "W"
+    },
+    {
+      "frame": 180,
+      "type": "mouse_move",
+      "x": 900,
+      "y": 300
+    },
+    {
+      "frame": 200,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 900,
+      "y": 300
+    },
+    {
+      "frame": 260,
+      "type": "key_down",
+      "keycode": "S"
+    },
+    {
+      "frame": 300,
+      "type": "key_up",
+      "keycode": "S"
+    },
+    {
+      "frame": 320,
+      "type": "mouse_move",
+      "x": 700,
+      "y": 500
+    },
+    {
+      "frame": 340,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 700,
+      "y": 500
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 480,
+      "type": "wait"
+    }
+  ]
+}

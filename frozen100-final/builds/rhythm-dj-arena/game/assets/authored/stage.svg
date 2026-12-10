@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#12002b"/>
+<stop offset="0.55" stop-color="#2a0a4a"/>
+<stop offset="1" stop-color="#0a0018"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a0f5e"/>
+<stop offset="1" stop-color="#12001f"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ff3df0" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#ff3df0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#25e6ff" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#25e6ff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="300" cy="180" r="260" fill="url(#glow)"/>
+<circle cx="980" cy="180" r="260" fill="url(#glow2)"/>
+<g opacity="0.5">
+<rect x="60" y="120" width="26" height="220" rx="8" fill="#ff3df0"/>
+<rect x="100" y="180" width="26" height="160" rx="8" fill="#b23dff"/>
+<rect x="140" y="90" width="26" height="250" rx="8" fill="#25e6ff"/>
+<rect x="180" y="200" width="26" height="140" rx="8" fill="#ff3df0"/>
+<rect x="1060" y="140" width="26" height="200" rx="8" fill="#25e6ff"/>
+<rect x="1100" y="90" width="26" height="250" rx="8" fill="#ff3df0"/>
+<rect x="1140" y="190" width="26" height="150" rx="8" fill="#b23dff"/>
+<rect x="1180" y="120" width="26" height="220" rx="8" fill="#25e6ff"/>
+</g>
+<rect x="0" y="470" width="1280" height="250" fill="url(#floor)"/>
+<g stroke="#ff3df0" stroke-width="3" opacity="0.35">
+<line x1="0" y1="500" x2="1280" y2="500"/>
+<line x1="0" y1="560" x2="1280" y2="560"/>
+<line x1="0" y1="640" x2="1280" y2="640"/>
+<line x1="640" y1="470" x2="640" y2="720"/>
+<line x1="320" y1="470" x2="120" y2="720"/>
+<line x1="960" y1="470" x2="1160" y2="720"/>
+</g>
+<rect x="0" y="452" width="1280" height="20" fill="#ff3df0" opacity="0.6"/>
+<g>
+<rect x="560" y="300" width="160" height="170" rx="14" fill="#1a0530" stroke="#25e6ff" stroke-width="4"/>
+<circle cx="600" cy="350" r="22" fill="#25e6ff"/>
+<circle cx="680" cy="350" r="22" fill="#ff3df0"/>
+<rect x="590" y="400" width="100" height="14" rx="7" fill="#b23dff"/>
+<rect x="590" y="424" width="70" height="14" rx="7" fill="#25e6ff"/>
+</g>
+</svg>

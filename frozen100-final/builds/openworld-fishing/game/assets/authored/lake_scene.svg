@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6d9a8"/>
+<stop offset="0.5" stop-color="#f2b98a"/>
+<stop offset="1" stop-color="#c98a7a"/>
+</linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3f7f8f"/>
+<stop offset="1" stop-color="#1d3f52"/>
+</linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a6b52"/>
+<stop offset="1" stop-color="#2c4436"/>
+</linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff3c4"/>
+<stop offset="1" stop-color="#f6d9a8" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="980" cy="180" r="180" fill="url(#sun)"/>
+<circle cx="980" cy="180" r="70" fill="#fff3c4"/>
+<path d="M0 380 Q 200 300 420 360 T 860 340 T 1280 380 L1280 720 L0 720 Z" fill="url(#hill)"/>
+<path d="M0 460 Q 260 400 520 450 T 1000 430 T 1280 470 L1280 720 L0 720 Z" fill="#22382c"/>
+<path d="M0 520 Q 320 480 640 520 T 1280 510 L1280 720 L0 720 Z" fill="url(#water)"/>
+<g opacity="0.5" stroke="#a8d8e0" stroke-width="4" fill="none">
+<path d="M120 580 Q 200 570 280 580 T 440 580"/>
+<path d="M520 620 Q 600 610 680 620 T 840 620"/>
+<path d="M900 560 Q 980 550 1060 560 T 1220 560"/>
+<path d="M300 660 Q 380 650 460 660 T 620 660"/>
+</g>
+<g fill="#1a2f24">
+<path d="M180 470 L200 380 L220 470 Z"/>
+<path d="M240 470 L262 360 L284 470 Z"/>
+<path d="M1080 470 L1100 390 L1120 470 Z"/>
+</g>
+<g fill="#e8c98a">
+<rect x="60" y="500" width="120" height="14" rx="7"/>
+<rect x="80" y="486" width="80" height="14" rx="7"/>
+</g>
+</svg>

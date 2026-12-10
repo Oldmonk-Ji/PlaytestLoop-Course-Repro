@@ -1,0 +1,41 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "tycoon-zoo-keeper",
+  "files": {
+    "assets/authored/animal_lion.svg": "f7a7d816bdd04089dc689331b1ce0284938d6f03ef78132c74dd115283a31167",
+    "assets/authored/animal_lion.svg.import": "bfb778e106d5198ea3cd8b0a5bbac54c2e38d897804dc38b9e48bd6b7367214e",
+    "assets/authored/animal_parrot.svg": "dff0bcab4893e12221070c33fc1600098bb8043b92cf1222487fd82ad48d6f29",
+    "assets/authored/animal_parrot.svg.import": "5516bf41c5753baa5fa03d45c5a44da0ea5a19eaef07e1845fa3ff0c51c08c7d",
+    "assets/authored/animal_penguin.svg": "e3645c6a2d804ad12846b54f4549c8e67ee0b2e7fda038b2a25fb4ec329fd03b",
+    "assets/authored/animal_penguin.svg.import": "1d8ef7f8166b96683cedfddeec2b74ee3b3c281aedc95b23e43284bb635c0572",
+    "assets/authored/keeper.svg": "7dfb97c22464bc924c6dc002dde36c4d86c54a210bc82994e734464c4d4740be",
+    "assets/authored/keeper.svg.import": "5a09bebd5acf072d6b928ff54df1b0bfc9d50c76e714ed0a12ff80fea5d1a324",
+    "assets/authored/title_zoo.svg": "9f861104a96a407f033042fbf59a2fc9b929d2e52f79f4171b7c5bb82f1f4888",
+    "assets/authored/title_zoo.svg.import": "5c8d7303db6a624d48b35ea1f4f15083bc2c7db60c72601142f4ff33729cc617",
+    "assets/authored/visitor.svg": "a7c688ba506632bd8b4a1983d1b67f3aceb9db1f6b414ccb1ede89563069de2a",
+    "assets/authored/visitor.svg.import": "b61739a0eb6a908779c9c9735c40d330bb1bad2250f49ab5e22bd81058d5d593",
+    "demo_outputs/build_and_breed.json": "7d0497d0bbf8ed71dd44a435012e67e6031f7c0430c55273640b65aefd3f48af",
+    "demo_outputs/result_screen.json": "9452e51e613fafa775a263b4689765f5b698653d811b2b70f67274124d8d2b1d",
+    "demo_outputs/title_flow.json": "97a7e0732b6147790d0185d0ff934cad140c66f1fab2fecd4408575f231a5902",
+    "Main.gd": "d6f51c5e58ebee792e3c876a222d262d05d18f3ad822111ccacfde0982ef6db0",
+    "Main.gd.uid": "dfd17ebd2b091b17fb7ccbe5573d861a3563f0aa9799f383fcfb75f9a692e4ea",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "25c72af0671cbf2e2d6da9c1332120d4e11c759be29534ff7bf7a72dadcef7bd"
+  },
+  "traces": [
+    "build_and_breed.json",
+    "result_screen.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "build_and_breed.json",
+      "result_screen.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

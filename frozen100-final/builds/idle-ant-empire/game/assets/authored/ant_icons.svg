@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<g>
+<ellipse cx="60" cy="70" rx="26" ry="16" fill="#3a2410"/>
+<ellipse cx="60" cy="46" rx="16" ry="12" fill="#3a2410"/>
+<circle cx="54" cy="42" r="3" fill="#f2d9a8"/><circle cx="66" cy="42" r="3" fill="#f2d9a8"/>
+<path d="M46 34 L38 18 M74 34 L82 18" stroke="#3a2410" stroke-width="3"/>
+<text x="60" y="112" font-family="sans-serif" font-size="18" fill="#f2d9a8" text-anchor="middle">GATHER</text>
+</g>
+<g>
+<ellipse cx="180" cy="70" rx="26" ry="16" fill="#5a3a1a"/>
+<ellipse cx="180" cy="46" rx="16" ry="12" fill="#5a3a1a"/>
+<circle cx="174" cy="42" r="3" fill="#f2d9a8"/><circle cx="186" cy="42" r="3" fill="#f2d9a8"/>
+<path d="M166 34 L158 18 M194 34 L202 18" stroke="#5a3a1a" stroke-width="3"/>
+<rect x="168" y="60" width="24" height="8" fill="#c9a24a"/>
+<text x="180" y="112" font-family="sans-serif" font-size="18" fill="#f2d9a8" text-anchor="middle">BUILD</text>
+</g>
+<g>
+<ellipse cx="300" cy="70" rx="26" ry="16" fill="#8a2a1a"/>
+<ellipse cx="300" cy="46" rx="16" ry="12" fill="#8a2a1a"/>
+<circle cx="294" cy="42" r="3" fill="#f2d9a8"/><circle cx="306" cy="42" r="3" fill="#f2d9a8"/>
+<path d="M286 34 L278 18 M314 34 L322 18" stroke="#8a2a1a" stroke-width="3"/>
+<path d="M290 60 L310 60 L300 50 Z" fill="#e8c060"/>
+<text x="300" y="112" font-family="sans-serif" font-size="18" fill="#f2d9a8" text-anchor="middle">DEFEND</text>
+</g>
+<g>
+<ellipse cx="420" cy="70" rx="26" ry="16" fill="#6a4a8a"/>
+<ellipse cx="420" cy="46" rx="16" ry="12" fill="#6a4a8a"/>
+<circle cx="414" cy="42" r="3" fill="#f2d9a8"/><circle cx="426" cy="42" r="3" fill="#f2d9a8"/>
+<path d="M406 34 L398 18 M434 34 L442 18" stroke="#6a4a8a" stroke-width="3"/>
+<circle cx="420" cy="62" r="6" fill="#f2d9a8"/>
+<text x="420" y="112" font-family="sans-serif" font-size="18" fill="#f2d9a8" text-anchor="middle">NURSE</text>
+</g>
+</svg>

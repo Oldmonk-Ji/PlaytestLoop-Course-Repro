@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<defs>
+<radialGradient id="badge" cx="50%" cy="40%" r="60%">
+<stop offset="0%" stop-color="#ffd166"/>
+<stop offset="60%" stop-color="#c08820"/>
+<stop offset="100%" stop-color="#604010"/>
+</radialGradient>
+</defs>
+<circle cx="110" cy="110" r="100" fill="url(#badge)" stroke="#3a2008" stroke-width="6"/>
+<circle cx="110" cy="110" r="82" fill="none" stroke="#fff0b0" stroke-width="3" opacity="0.7"/>
+<circle cx="110" cy="110" r="70" fill="#1a0a2a" opacity="0.85"/>
+<path d="M110 55 L125 95 L168 95 L133 120 L146 162 L110 137 L74 162 L87 120 L52 95 L95 95 Z" fill="#ff4fa3" stroke="#ffd166" stroke-width="3"/>
+<circle cx="110" cy="110" r="14" fill="#ffd166"/>
+<circle cx="110" cy="110" r="6" fill="#1a0a2a"/>
+</svg>

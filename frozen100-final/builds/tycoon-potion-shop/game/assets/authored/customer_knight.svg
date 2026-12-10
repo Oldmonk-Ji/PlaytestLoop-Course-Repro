@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="300" viewBox="0 0 220 300">
+  <defs>
+    <linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9d4e0"/>
+      <stop offset="1" stop-color="#7a8798"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="285" rx="70" ry="14" fill="#1a1226" opacity="0.6"/>
+  <path d="M60 130 Q110 100 160 130 L170 250 Q110 275 50 250 Z" fill="url(#armor)" stroke="#4a5568" stroke-width="5"/>
+  <path d="M70 150 L150 150 L150 240 L70 240 Z" fill="#8a97a8" opacity="0.5"/>
+  <circle cx="110" cy="90" r="52" fill="url(#armor)" stroke="#4a5568" stroke-width="5"/>
+  <rect x="70" y="80" width="80" height="18" rx="6" fill="#2a1d17"/>
+  <circle cx="92" cy="89" r="5" fill="#7be0c0"/>
+  <circle cx="128" cy="89" r="5" fill="#7be0c0"/>
+  <path d="M110 40 L118 20 L102 20 Z" fill="#c98bff"/>
+  <path d="M40 160 Q20 200 40 240" stroke="#c9d4e0" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M180 160 Q200 200 180 240" stroke="#c9d4e0" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <g fill="#7be0c0" opacity="0.9">
+    <circle cx="150" cy="60" r="6"/>
+    <circle cx="165" cy="75" r="4"/>
+    <circle cx="140" cy="45" r="3"/>
+  </g>
+</svg>

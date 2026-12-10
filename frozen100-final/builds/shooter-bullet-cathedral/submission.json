@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "shooter-bullet-cathedral",
+  "files": {
+    "assets/authored/boss_icon.svg": "87dbf4faef42b82765bfbe07d8cc838ad6ad0900518f6c97830834c21085ba60",
+    "assets/authored/boss_icon.svg.import": "53f60e7783c31f6e6564c9ed45e3c77594fbb4bf058dfaafcc339f8d4178c187",
+    "assets/authored/cathedral_backdrop.svg": "3cb2f664ef2cd315b6dbf9df043521f68512d62b1107e7aff8c6106891e2ad63",
+    "assets/authored/cathedral_backdrop.svg.import": "c9552af8e5e50bc46b1ad6b25b1212bfab737e8235bfe74239d0c1619f7a19b7",
+    "assets/authored/enemy_wraith.svg": "dff5e18fbaee7d262fd6b6dbb35bc8ce20e008c616187068d706d96c611e1a49",
+    "assets/authored/enemy_wraith.svg.import": "9b5896b3bcb4cd8ce578140f4c4796d043128d5326cfe5226f70c6b2d8219410",
+    "assets/authored/gun_pedestal.svg": "68ee5ed370adea9be0a6bbf54ef4862e2bcda8f6332fa19084b07a0a5e59816b",
+    "assets/authored/gun_pedestal.svg.import": "b7c24a6ed37ed3270cfbe3ab12eb8c75a79560ef5b8285292ffcb5d28c5af1c1",
+    "assets/authored/player_hero.svg": "da963911bedb5e97e372495361d14223d478b37dec5393006047dc1facd9f487",
+    "assets/authored/player_hero.svg.import": "a4eeaabb2fd7bdfd1026e7813c531c404bd9afaca561a51b9ea1cbaf41ae5502",
+    "demo_outputs/boss_fight.json": "433ba308e8fbaa92ff3840f8fc3bd30b37783c25be64459de87fbb7f2368deec",
+    "demo_outputs/combat_room.json": "15c8443898c941a67f38c26cda7b4c2c08a36a7c654b5d789c34280485c74b4b",
+    "demo_outputs/title_flow.json": "17ab1b73671118fdc87bb694e01456ff13b54927c36313a8a52dabc179e39699",
+    "Main.gd": "34faab3d1de414b6927e4e40caf3d155fbdf5703992e52813069b9634db08a27",
+    "Main.gd.uid": "f7f86f3234db287efaf5a8970501fe4ce086b6a9ad1ac9d71c29bb075a75819d",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "eec40a65aef1b3dc2b70f652cc47ce4ebed61a0889fd0111bfceabdba70d5511"
+  },
+  "traces": [
+    "boss_fight.json",
+    "combat_room.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "boss_fight.json",
+      "combat_room.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

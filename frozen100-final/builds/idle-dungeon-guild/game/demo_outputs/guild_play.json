@@ -1,0 +1,42 @@
+{
+  "scenario": "guild",
+  "duration_frames": 400,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "4"
+    },
+    {
+      "frame": 180,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 440,
+      "y": 530
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "Q"
+    },
+    {
+      "frame": 380,
+      "type": "wait"
+    }
+  ]
+}

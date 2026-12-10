@@ -1,0 +1,45 @@
+{
+  "scenario": "town",
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "H"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "P"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "W"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 280,
+      "type": "wait"
+    }
+  ]
+}

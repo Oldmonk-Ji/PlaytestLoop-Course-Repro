@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "idle-factory-planet",
+  "files": {
+    "assets/authored/fabricator.svg": "82f8c6a2fe8b1dbe5c0aae7b2776650290d77f25b4f9f5f1d50510a94d923556",
+    "assets/authored/fabricator.svg.import": "7948eff6bd0e81b47810586572c9b00a0bc88ff2a3da015012675bf6ad8b36da",
+    "assets/authored/miner.svg": "0d1a11b2fab770bbf0096884cbf9c4c8eee460dcb467c575ff2781e76c0341dd",
+    "assets/authored/miner.svg.import": "ff0009383cca5fe576e3fd70841efb0c93b7d135e3d201f3744b2c4ec08e4355",
+    "assets/authored/planet.svg": "cb19954bd21f085e89e8b2a8b00821fa3db558301dfa459631a5b7b5f6c9453b",
+    "assets/authored/planet.svg.import": "5d289fc6740b430a69d2d0639886f4d7c76e984a69aa6d2e558025059f9148a8",
+    "assets/authored/seller.svg": "523caa7a3e80cdb756ca2b14856dce06e0a539e98143781a1d5df50c3708aa31",
+    "assets/authored/seller.svg.import": "9c8f18b406aa0e40c2bbb02e4f2daaf013582db610a3b9e6e55e6ef146c84918",
+    "assets/authored/smelter.svg": "f005f8bb9c59672ca1082bfa9f5c7b94cb7169641e0ac63b5ff500d7994eb6af",
+    "assets/authored/smelter.svg.import": "c35702c3c6e1948f6d3676609b17238edc87c16bc0c9ee257daebc009e02db16",
+    "demo_outputs/prestige_flow.json": "229dfafda5f5331db9b7c5221da6dc1442e44473bb43fde5a616feca4098dc3c",
+    "demo_outputs/research_flow.json": "a82adff244c7fa3404b83db9f87a9898dd7653d8bde8a1e357944c3d4fcc0a3e",
+    "demo_outputs/title_flow.json": "58dd1df3f21e31898c9b64dd3c5a6dda905982ccd7ec0ae24bfeb123c59975c8",
+    "Main.gd": "10be9eeedc06f1794d1dcfa1fb5483b706f4d753a0f7313614604c064149cf96",
+    "Main.gd.uid": "bf88059c16a18fbf19e386c4f8dabae751937082e25538ff0c2919b6a538f0a3",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "9740f8cbdc6ebf940ec6b941e8372aa6a9c26e02f4375b6aa47bdc068d5d8ecc"
+  },
+  "traces": [
+    "prestige_flow.json",
+    "research_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "prestige_flow.json",
+      "research_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

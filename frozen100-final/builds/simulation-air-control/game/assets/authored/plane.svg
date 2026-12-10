@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<defs>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f4f7fb"/>
+<stop offset="1" stop-color="#b9c6d6"/>
+</linearGradient>
+</defs>
+<g transform="translate(100 100)">
+<path d="M0 -80 C14 -80 20 -60 20 -30 L20 40 C20 66 12 80 0 80 C-12 80 -20 66 -20 40 L-20 -30 C-20 -60 -14 -80 0 -80 Z" fill="url(#hull)" stroke="#1a2634" stroke-width="4"/>
+<path d="M-20 -10 L-90 30 L-90 44 L-20 20 Z" fill="#d7e0ea" stroke="#1a2634" stroke-width="4"/>
+<path d="M20 -10 L90 30 L90 44 L20 20 Z" fill="#d7e0ea" stroke="#1a2634" stroke-width="4"/>
+<path d="M-14 60 L-46 84 L-46 92 L-14 78 Z" fill="#d7e0ea" stroke="#1a2634" stroke-width="4"/>
+<path d="M14 60 L46 84 L46 92 L14 78 Z" fill="#d7e0ea" stroke="#1a2634" stroke-width="4"/>
+<ellipse cx="0" cy="-52" rx="10" ry="14" fill="#2a7fa8" stroke="#1a2634" stroke-width="3"/>
+<rect x="-6" y="-30" width="12" height="60" rx="6" fill="#2a7fa8" opacity="0.6"/>
+<circle cx="0" cy="70" r="6" fill="#ff5a5a"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+<defs>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c98a4b"/>
+<stop offset="1" stop-color="#7a4a22"/>
+</linearGradient>
+<linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2e2c0"/>
+<stop offset="1" stop-color="#c9a86a"/>
+</linearGradient>
+</defs>
+<ellipse cx="110" cy="140" rx="95" ry="12" fill="#00000033"/>
+<rect x="30" y="70" width="130" height="55" rx="6" fill="url(#wood)" stroke="#3a2410" stroke-width="4"/>
+<path d="M30 70 Q95 20 160 70 Z" fill="url(#cloth)" stroke="#3a2410" stroke-width="4"/>
+<path d="M60 70 L60 125 M95 70 L95 125 M130 70 L130 125" stroke="#3a2410" stroke-width="3" opacity="0.5"/>
+<circle cx="55" cy="128" r="16" fill="#3a2410"/>
+<circle cx="55" cy="128" r="8" fill="#c98a4b"/>
+<circle cx="140" cy="128" r="16" fill="#3a2410"/>
+<circle cx="140" cy="128" r="8" fill="#c98a4b"/>
+<rect x="160" y="95" width="40" height="30" rx="4" fill="#8a5a2a" stroke="#3a2410" stroke-width="3"/>
+<circle cx="180" cy="110" r="6" fill="#f2e2c0"/>
+<path d="M20 60 L40 40 L60 60" fill="none" stroke="#3a2410" stroke-width="4"/>
+</svg>

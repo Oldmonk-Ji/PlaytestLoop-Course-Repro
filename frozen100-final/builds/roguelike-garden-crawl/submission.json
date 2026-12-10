@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-garden-crawl",
+  "files": {
+    "assets/authored/enemy_slime.svg": "3f75bdb0301ba66bfcb213e681f8275a6a6b7bfc4cbf35f3aa0c7597b17c19de",
+    "assets/authored/enemy_slime.svg.import": "f6f2276a98134936eebbe502d7c91e353601874e733215a53758efeb4ef8b657",
+    "assets/authored/garden_title.svg": "7c64493c7c32b8f0d77db814dcb970fb7d89b035c8a131908aa93b6aff90dd75",
+    "assets/authored/garden_title.svg.import": "96c9bce69fb1ea87939a7a89178f3aae4bbeffae152a1c866b9b3d2fc9bbe692",
+    "assets/authored/gardener.svg": "bae726b21e6fa8047f229dd91c2645c3794a7ef039312bc3027f83625177b446",
+    "assets/authored/gardener.svg.import": "54e019f5f9104505e3549de6b0386b489deac42a31148844494fa2201a37c29c",
+    "assets/authored/season_banner.svg": "db1d54631d5aed8e82ca52c953ab36a479ade3c95b4621a8645e80993e3dbdb3",
+    "assets/authored/season_banner.svg.import": "1e8ad5ae58367be14063f93a862a50944f6f758e3817a75e90a155a9ed725ff5",
+    "assets/authored/seed_cards.svg": "22461b1c9c6d998074753842544f73d700a5f5e53edd7aa5b79f7b1c0f34c948",
+    "assets/authored/seed_cards.svg.import": "d049f1585f3d5c7d0f718ff1c17d9ec1d70a5d28decdf83bc13a2920ef4b6e74",
+    "demo_outputs/battle_demo.json": "1ab1dec024c80beae29bcb7582b35512f6d1bb35a1863ef8ddcf7b83bd0313d3",
+    "demo_outputs/draft_demo.json": "c6221900604bffa08ca1654dce6dae0bf8486d1dbc2b3c61a79a48d7a88ae64e",
+    "demo_outputs/title_flow.json": "b16a0f4518ca44b47becf846eb773d9dcb1d222a3b6ee2a0d1809b5a75b92dda",
+    "Main.gd": "8d580f91715be5f945a4b7bcf4be79e65ab194f65be936f025c0caf602382d79",
+    "Main.gd.uid": "b505cc7b9f17d4b74b1bd0f738e935a4b65a3735e5447e275bb58285ba18bd09",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "b07f60d49d64fa1d31ec5277e56b2bd8c933dfaab319d28ee885c8ed5ea2f57f"
+  },
+  "traces": [
+    "battle_demo.json",
+    "draft_demo.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_demo.json",
+      "draft_demo.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

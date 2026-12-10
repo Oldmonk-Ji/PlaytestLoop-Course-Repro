@@ -1,0 +1,60 @@
+{
+  "scenario": "coast_race",
+  "duration_frames": 480,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 60,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 100,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 120,
+      "type": "key_down",
+      "keycode": "SHIFT"
+    },
+    {
+      "frame": 160,
+      "type": "key_up",
+      "keycode": "SHIFT"
+    },
+    {
+      "frame": 200,
+      "type": "key_down",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 240,
+      "type": "key_up",
+      "keycode": "LEFT"
+    },
+    {
+      "frame": 300,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 340,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 420,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 460,
+      "type": "wait"
+    }
+  ]
+}

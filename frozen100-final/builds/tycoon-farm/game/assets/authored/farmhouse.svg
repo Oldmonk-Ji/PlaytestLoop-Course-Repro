@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffe9b8"/>
+<stop offset="1" stop-color="#ffd27a"/>
+</linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c0563a"/>
+<stop offset="1" stop-color="#8f3a26"/>
+</linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f6e2b8"/>
+<stop offset="1" stop-color="#e0c48c"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="240" fill="url(#sky)"/>
+<circle cx="250" cy="52" r="30" fill="#fff3c4"/>
+<circle cx="250" cy="52" r="20" fill="#ffe27a"/>
+<ellipse cx="70" cy="60" rx="46" ry="16" fill="#ffffff" opacity="0.7"/>
+<ellipse cx="110" cy="52" rx="30" ry="14" fill="#ffffff" opacity="0.7"/>
+<rect x="0" y="170" width="320" height="70" fill="#8fbf5a"/>
+<rect x="0" y="170" width="320" height="10" fill="#6fa544"/>
+<rect x="60" y="110" width="200" height="90" fill="url(#wall)" stroke="#8a6a3a" stroke-width="4"/>
+<polygon points="40,112 160,40 280,112" fill="url(#roof)" stroke="#6e2c1c" stroke-width="4"/>
+<rect x="140" y="150" width="40" height="50" fill="#7a4a24" stroke="#4e2c12" stroke-width="3"/>
+<circle cx="172" cy="176" r="3" fill="#ffd27a"/>
+<rect x="80" y="130" width="34" height="30" fill="#bfe3f2" stroke="#4e2c12" stroke-width="3"/>
+<rect x="206" y="130" width="34" height="30" fill="#bfe3f2" stroke="#4e2c12" stroke-width="3"/>
+<rect x="150" y="60" width="20" height="34" fill="#8a6a3a" stroke="#4e2c12" stroke-width="3"/>
+<ellipse cx="160" cy="58" rx="14" ry="6" fill="#c9c9c9" opacity="0.6"/>
+<rect x="30" y="196" width="260" height="8" fill="#6fa544"/>
+<circle cx="40" cy="200" r="10" fill="#e05a4a"/>
+<circle cx="280" cy="200" r="10" fill="#e05a4a"/>
+</svg>

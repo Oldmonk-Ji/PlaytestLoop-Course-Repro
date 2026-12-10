@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "racing-rocket-trials",
+  "files": {
+    "assets/authored/barrel.svg": "69d65d7ea7eebc20ec707a446bdd9b4b1b81c726ed3e17fba98d5492f3c745f9",
+    "assets/authored/barrel.svg.import": "ac5a3883c532f5d27de17e8e029176f59d00b65969deb32ec7c8f516c4b43cd4",
+    "assets/authored/bike.svg": "9665b9baa49ba3fb7e5d37086b007fc5fd0c24a3e1540080704be24de7130153",
+    "assets/authored/bike.svg.import": "4d57c3aac674c160fc6ac1a1455f56e07810c8c27ebd95803f2cbdfc11382c78",
+    "assets/authored/flag.svg": "cb30b7a3e6110d8ff7c181334d88f44c44941605820dbf1e8f20b55bcdd92933",
+    "assets/authored/flag.svg.import": "cb5aaa0a23a124958f347e7fedc4045b997532b46101c31d39100f92bd10d683",
+    "assets/authored/ramp.svg": "daf719aa8eceb16a31b4bdaaecfbfd41bed775455d0dea33d13df68daa2add29",
+    "assets/authored/ramp.svg.import": "8aa5a5f7c51b47e18dbdf31a2b4def2051c958169b61b50fe0e2e20ca3c6b6ce",
+    "assets/authored/rider.svg": "516005b4cde48b75dbca4bfd5bb1778a01872c33af121527fc4d1801f192bed2",
+    "assets/authored/rider.svg.import": "23d3cce0a1c805d21ea345b5b9d72d24f8225066ad4a32b6e31231725c31a5e8",
+    "demo_outputs/level_select.json": "44a7fa9a55abdaaf0f7a5a1a673f230bb7834dd3a173374e69f556e9e05a4fce",
+    "demo_outputs/result_screen.json": "dc83cfb2a5284c63d0f5f2107209552a28cf24f2c112c4aa2835513148e6ab79",
+    "demo_outputs/title_flow.json": "a5848ade173550dc522e31b5392299e5eeac5641e1a99ad878ffd7d780ab2948",
+    "Main.gd": "34449a996f188e4a4712a6881a31c5ad0bb1523288b8e086dff9a7b5c066c70a",
+    "Main.gd.uid": "47d0cda4d896a8a3408464a06626b6ea929e3b89c3221a63bb9bbb9a1365d2ac",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "9fadb5562b0bf400031df1a33c551be1bc9cad371a8e3494ef29837da1ec84ec"
+  },
+  "traces": [
+    "level_select.json",
+    "result_screen.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "level_select.json",
+      "result_screen.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

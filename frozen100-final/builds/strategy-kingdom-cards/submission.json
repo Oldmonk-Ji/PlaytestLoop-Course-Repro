@@ -1,0 +1,55 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-kingdom-cards",
+  "files": {
+    "assets/authored/barracks.svg": "57b0923cff342a99c59c121812872d396a9fefae421e035d3bf47cdb1acbb90f",
+    "assets/authored/barracks.svg.import": "0b432c5caf6566f81f8967fc8dbe9df21a8ea763d1c3a92e66e026a3ea3ba549",
+    "assets/authored/castle.svg": "3a6a5c44ef21ee7a9ffa7d57a49358100e8b13b62d6c5bc75c169880621b3a76",
+    "assets/authored/castle.svg.import": "7d7383866b6ef110f3491193bcf70e0d0900513d0dae81eaa75771f93c41467d",
+    "assets/authored/farm.svg": "9f7181927f0b96c74cdca30730e37e92491231d26047a1d196ae5b3c60ce6969",
+    "assets/authored/farm.svg.import": "fd03e5e2e0394744c32f9466c5b06aeb9e6de99dcf81121bcd9e61f4c784ebf8",
+    "assets/authored/market.svg": "0776add5cadbd1533afb2271bdec2bf9fcaa9771e93b6419f89bb9760a5ad558",
+    "assets/authored/market.svg.import": "0870269682d1bd256bde3d015fca5909accbd601edc22e1e2d9220b9d7404546",
+    "assets/authored/rival.svg": "b90c2c24fe41bd886aed6665cd3517cc2facde5247454abb5d0c85a8c88e8001",
+    "assets/authored/rival.svg.import": "2d20b2d3f3bd19a01c801c5fb74db6ee5c5767810e4dcc977e4b7566fc995bd7",
+    "assets/authored/rt_court_evidence.svg": "65fce976532a6d233b0ae61a451796af2119d64ba90944df609bfd286db1bc17",
+    "assets/authored/rt_court_evidence.svg.import": "9f238f64c569654456e2201fec5f2f60ae340133b01f513b0177efcb7ac28041",
+    "assets/authored/rt_court_people.svg": "336bd75c9407ed912f13b62da60a383ef2aec365387b8de8040f372eac1fc200",
+    "assets/authored/rt_court_people.svg.import": "0820501feef02b0ef9a45a950e053ae340dd029ca734219ef3ee56923e31da48",
+    "assets/authored/rt_court_room.svg": "7116e21675c94b86b155f428d4035e7eaf3093608ab684f675bddf9511a8dd27",
+    "assets/authored/rt_court_room.svg.import": "489255e9359f10aa02da692c7dfc75075a1e50c295a07493e63be7493007aee0",
+    "assets/authored/rt_court_ui.svg": "ccf4585c5263c16870f3189c3f2b4c6774bdbdbbb347970dd3a732bba6e3a2af",
+    "assets/authored/rt_court_ui.svg.import": "be4e7faae1d0c32f8a6ae87ae8617c89332ba06f782785154f4eabd6227e9680",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "bc8aa06a515abe1e8fadf33279fe2c1d06c01b1caa6848398ca3203591fc0ec5",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "debedba19d94a471eabec3ea09dcfbcf28540d15585fca130ee247bdd685c838",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "23fa5609310475e6538919bc51dbb99d891dc7451e3d9085a47e9b0e8b502364",
+    "demo_outputs/battle_flow.json": "eecdfe450e124b035c3d4267c3dbb9d69b359191c5ed7b9be2a5fa67dbe6b714",
+    "demo_outputs/title_flow.json": "a8190f0a2d150a82d379fd87f12a507a92561053fe1b4fda6d689ea62973d3f6",
+    "demo_outputs/victory_flow.json": "60b6ccf373f1ee448a7eaf7e0a8712cc21e449b933d9c242c83226c8a82226b4",
+    "Main.gd": "1b68178a4e718755997e248d31c9fe1b9d1a09367cd6b742b6d18b2f86a36d16",
+    "Main.gd.uid": "ccb1f0c502e9843e6c40034c3a2fb50d9f32a13ed0d4c0b0000dfed4de1ddf90",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "f2b59f9ee509fe6a78bc8a32ac7955fc3273817cab308932a11ca8947f01998b",
+    "RenderKit.gd": "e4ddd9c48af35e0ef9abe21c9dd1400ffee09e4ed61b5bb16643e0313e969679",
+    "RenderKit.gd.uid": "22ee8b44540f2625f4440669d4775519baa5c23a20e18b851f8c4c1ad5a1ae0d"
+  },
+  "traces": [
+    "battle_flow.json",
+    "title_flow.json",
+    "victory_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "battle_flow.json",
+      "title_flow.json",
+      "victory_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

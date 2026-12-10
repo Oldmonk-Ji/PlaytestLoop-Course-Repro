@@ -17,9 +17,34 @@ The checkpoints contain task IDs, score dimensions and cryptographic
 references. These commands verify and recompute the two main result tables.
 They do not rerun benchmark games or the independent model judges. Raw video,
 provider replies, and the private execution environment are not distributed.
-The production sources document the coordinator and recorder. A fresh
-end-to-end rerun still needs the separately provisioned benchmark runtime,
-original build archive, and authorized model and judge services.
+The production sources document the coordinator and recorder. All 100 frozen
+original builds, traces, task descriptions and rubrics are now included.
+The benchmark verifier source is pinned in `vendor/`. A fresh model rerun
+still needs the separately provisioned experimental adapter and authorized
+Builder and independent judge services.
+
+## Frozen inputs and one archived decision
+
+From a clean clone, without an account, run:
+
+    python -B tools/verify_public_inputs.py
+    python -B sample/reproduce.py
+
+The first command verifies 100/100 submission manifests, all game files and
+traces, task descriptions and frozen rubric hashes. The second reapplies an
+actual archived Builder edit to `cardgame-autobattler`, verifies every file
+against the candidate manifest, then independently reaggregates the sealed
+per-demo judge scores using the rubric. Expected original/candidate totals are
+19.77083333/22.35416667 (+2.58333333). This replays an **archived decision
+and score**, not new model inference. Raw video, sampled images and the
+subscription judge interface are not distributed; a fresh judge may differ.
+Only the separate scoring stage should receive the rubric.
+
+The project-authored games and traces are included. Task descriptions, rubrics
+and the vendored verifier come from FreedomIntelligence/GameCraft-Bench commit
+`d64cc5d817bd331a840a378e6e42c873b1139055`, Apache-2.0; see
+`frozen100-final/GAMECRAFT-BENCH-LICENSE` and `vendor/LICENSE`. Upstream
+solution files are excluded.
 
 ## Run a real game from the included builds
 
@@ -46,13 +71,13 @@ The two main score tables are reproduced by the offline commands above.
 ## Dependencies for a full new benchmark run
 
 The headless check above needs only Python and Godot. Production scoring also
-needs the full authorized 25/100-task build and rubric archive, the private
-short-run bootstrap and replay routing modules, compatible Linux recording
+needs the private short-run bootstrap and replay routing modules, compatible Linux recording
 tools (Xvfb, FFmpeg and the isolated runner), the live-game bridge, and
 authorized Builder/Playtester and independent judge access. See
 [production setup](production/README.md) and its configuration template.
-This release includes one original/candidate case and sealed score exports;
-it does not include the remaining private builds, raw video, or service
-credentials. The main score tables can be verified from clean checkout.
-Generating them again by a fresh end-to-end benchmark is not supported by
-this public repository alone.
+This release includes all 100 original cases, one reproducible archived
+candidate decision, frozen rubrics and sealed score exports. It excludes raw
+video, provider requests and credentials. The main score tables can be verified
+from a clean checkout. Fresh candidate generation, video recording and model
+judging still need external accounts and the original experiment adapter.
+The public checkout alone does **not** yet support the full fresh sequence.

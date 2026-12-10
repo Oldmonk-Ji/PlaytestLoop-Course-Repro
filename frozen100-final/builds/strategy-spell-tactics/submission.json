@@ -1,0 +1,47 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "strategy-spell-tactics",
+  "files": {
+    "assets/authored/arena_backdrop.svg": "b28c448fd785b91b3fee20bdb7e8efd6c625fd1176a3ed4983ccf86d63526301",
+    "assets/authored/arena_backdrop.svg.import": "fb2ea048f878e2ef382492b4406f8ee2c8a0f35e7f1cc31f0407aaafff0131df",
+    "assets/authored/rt_harbor_map.svg": "cbc7522638af44ff676693c371af74e54ba1ccb67f716dcd80e1aa2b0e2a1c02",
+    "assets/authored/rt_harbor_map.svg.import": "18b3cce7a7e4eccb862e794c009d07a0103d4786d90af6d07b4b22a8aa558ea3",
+    "assets/authored/rt_harbor_props.svg": "048749d52848e1615346d3f9f78206d6faa7a4d4810dbc009c8d059d40810a11",
+    "assets/authored/rt_harbor_props.svg.import": "b517401266e6eaab783c059a4f763212471588ed5ec7a3eb96d76c43c31eba38",
+    "assets/authored/rt_harbor_ui.svg": "4e0d124dc56131fdf38db50314b8d296d0df549bbae2c7467017b40ad1aaf855",
+    "assets/authored/rt_harbor_ui.svg.import": "bed47af9f21bb5a4c71c2bf6082915569972a7a1894e002a59865077eac4eb40",
+    "assets/authored/rt_pipe_facility.svg": "25f94ee115c6341a05297e8c6eed7194d9e1d4d75dca9f0a1a6a12604747ab8a",
+    "assets/authored/rt_pipe_facility.svg.import": "bafb0ef94e4b049b80166a13bf02301fc3ed57296eca0922cd26420761da470b",
+    "assets/authored/rt_pipe_parts.svg": "179fae9b77879b4a8a940ec08b2b123c66ddb14eac3a166d0627e91d5e207df4",
+    "assets/authored/rt_pipe_parts.svg.import": "1133f6081449e115796ed1ede5b83bec5c52e25640ed01006ace39a1eb498416",
+    "assets/authored/rt_pipe_ui.svg": "2f211d2b41535ed1ffe6f1c4a368453278d5c073c9dc271f3ba76c1abca7296b",
+    "assets/authored/rt_pipe_ui.svg.import": "b28c25f3073086c23f293b3d219f96244323b64b665a7c921e24d9669e851399",
+    "assets/authored/rune_seal.svg": "4d6b08ebff40efec0c721a7c4d8a1f68101b55052a4af9337b1ec7c615e41484",
+    "assets/authored/rune_seal.svg.import": "8f215af8e02993a47e892c75776f15469d2e095aa065ff2d6c4ec5cf0fcfec82",
+    "assets/authored/spell_card_frame.svg": "62b2ff0b7f69edc388482e9dca1c626039fc2a5ee05870d13710cf7374dadf59",
+    "assets/authored/spell_card_frame.svg.import": "9113859a7bce34691f1938b7742b0b45aaefe6cd2feb4bcc8be4da3e26205824",
+    "assets/authored/wizard_ember.svg": "feda53702b562b2f8cf265e6c1aa6990a6750227a41634e4ee2b5008514846fa",
+    "assets/authored/wizard_ember.svg.import": "e26eed88bf2c303441b45c6fc339fb5a8b8ce010b3172f55fad7de18cb825c84",
+    "assets/authored/wizard_frost.svg": "3271008bcc6781950aed6795abe3f381e0be3fa64c581adc5536a65933670f69",
+    "assets/authored/wizard_frost.svg.import": "1103e06bece8a56692f9550f74ec9d61febb558ae42e84e87bed02b9058f74c3",
+    "demo_outputs/explore_1.json": "916a5bcfddaa75d4840acfcdd86e76eaceebab2d3f3daabc98b8f454b5debf83",
+    "Main.gd": "61b694a4632ca21beb0abcec85407917e915c1bdfc0cd889e367d75c17e71c1b",
+    "Main.gd.uid": "b866e9c39b393e0c16f7e3b01bee6cfcee6db386db8f45e70276c7a974163fc4",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "54ed5ae76362b1414350e0e9295f6a9bcb8982f9495a8deeeee00eafc040d9f2",
+    "RenderKit.gd": "967407d54bfb927a1509fca8be1e2cd956c7e035f06d3dbce2bce6afc0028787",
+    "RenderKit.gd.uid": "2b647c4e9d7c5144982aa2f90f2c0eca41df60dc1d24e338277f94ecd500e9b3"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

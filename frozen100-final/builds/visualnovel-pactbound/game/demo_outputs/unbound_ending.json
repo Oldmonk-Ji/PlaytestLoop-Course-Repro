@@ -1,0 +1,55 @@
+{
+  "scenario": "ending_unbound",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 30,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 90,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 330,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 390,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 450,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 510,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 570,
+      "type": "wait"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "duration_frames": 300,
+  "events": [
+    {
+      "frame": 30,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 515
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 275
+    },
+    {
+      "frame": 150,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 210,
+      "y": 480
+    },
+    {
+      "frame": 210,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 500,
+      "y": 480
+    },
+    {
+      "frame": 270,
+      "type": "wait"
+    }
+  ]
+}

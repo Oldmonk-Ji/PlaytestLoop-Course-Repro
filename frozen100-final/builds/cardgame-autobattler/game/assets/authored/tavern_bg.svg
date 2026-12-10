@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a2418"/>
+<stop offset="1" stop-color="#1e120a"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5a3a22"/>
+<stop offset="1" stop-color="#2e1c10"/>
+</linearGradient>
+<radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffd27a" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#wall)"/>
+<rect y="480" width="1280" height="240" fill="url(#floor)"/>
+<g stroke="#2a1a0e" stroke-width="3">
+<line x1="0" y1="540" x2="1280" y2="540"/>
+<line x1="0" y1="600" x2="1280" y2="600"/>
+<line x1="0" y1="660" x2="1280" y2="660"/>
+</g>
+<g fill="#4a2e1a" stroke="#2a1a0e" stroke-width="4">
+<rect x="60" y="120" width="220" height="300" rx="8"/>
+<rect x="1000" y="120" width="220" height="300" rx="8"/>
+</g>
+<g fill="#6b4426" stroke="#3a2418" stroke-width="3">
+<rect x="80" y="140" width="180" height="120" rx="4"/>
+<rect x="1020" y="140" width="180" height="120" rx="4"/>
+</g>
+<g fill="#8a5a30">
+<rect x="90" y="150" width="160" height="100" rx="3"/>
+<rect x="1030" y="150" width="160" height="100" rx="3"/>
+</g>
+<circle cx="640" cy="80" r="120" fill="url(#lamp)"/>
+<g fill="#c8963e" stroke="#7a5a20" stroke-width="3">
+<rect x="600" y="40" width="80" height="60" rx="6"/>
+</g>
+<g fill="#ffd27a">
+<circle cx="640" cy="70" r="18"/>
+</g>
+<g fill="#3a2418" stroke="#1e120a" stroke-width="4">
+<rect x="380" y="380" width="520" height="100" rx="10"/>
+</g>
+<g fill="#5a3a22" stroke="#2e1c10" stroke-width="3">
+<rect x="400" y="360" width="480" height="30" rx="6"/>
+</g>
+<g fill="#2a1a0e">
+<ellipse cx="480" cy="440" rx="40" ry="20"/>
+<ellipse cx="640" cy="440" rx="40" ry="20"/>
+<ellipse cx="800" cy="440" rx="40" ry="20"/>
+</g>
+<g fill="#1a0e06" opacity="0.7">
+<ellipse cx="480" cy="420" rx="30" ry="40"/>
+<ellipse cx="640" cy="420" rx="30" ry="40"/>
+<ellipse cx="800" cy="420" rx="30" ry="40"/>
+</g>
+<g fill="#ffd27a" opacity="0.6">
+<circle cx="470" cy="410" r="4"/>
+<circle cx="490" cy="410" r="4"/>
+<circle cx="630" cy="410" r="4"/>
+<circle cx="650" cy="410" r="4"/>
+<circle cx="790" cy="410" r="4"/>
+<circle cx="810" cy="410" r="4"/>
+</g>
+</svg>

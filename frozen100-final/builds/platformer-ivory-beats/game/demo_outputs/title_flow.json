@@ -1,0 +1,64 @@
+{
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 20,
+      "type": "wait"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 150,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "S"
+    },
+    {
+      "frame": 210,
+      "type": "key_press",
+      "keycode": "F"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "J"
+    },
+    {
+      "frame": 270,
+      "type": "key_press",
+      "keycode": "K"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "L"
+    },
+    {
+      "frame": 330,
+      "type": "key_press",
+      "keycode": "A"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "D"
+    },
+    {
+      "frame": 390,
+      "type": "key_press",
+      "keycode": "S"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs>
+<radialGradient id="slime" cx="0.4" cy="0.35" r="0.7">
+<stop offset="0" stop-color="#b39ddb"/>
+<stop offset="1" stop-color="#5e35b1"/>
+</radialGradient>
+</defs>
+<ellipse cx="80" cy="148" rx="56" ry="10" fill="#000" opacity="0.25"/>
+<path d="M20 130 Q 20 60 80 50 Q 140 60 140 130 Q 140 148 80 148 Q 20 148 20 130 Z" fill="url(#slime)"/>
+<ellipse cx="60" cy="90" rx="10" ry="14" fill="#fff"/>
+<ellipse cx="100" cy="90" rx="10" ry="14" fill="#fff"/>
+<circle cx="62" cy="94" r="6" fill="#1a1a1a"/>
+<circle cx="102" cy="94" r="6" fill="#1a1a1a"/>
+<path d="M60 120 Q 80 132 100 120" stroke="#311b92" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="40" cy="70" r="8" fill="#fff" opacity="0.5"/>
+</svg>

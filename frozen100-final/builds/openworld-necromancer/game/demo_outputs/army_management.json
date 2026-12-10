@@ -1,0 +1,50 @@
+{
+  "scenario": "army",
+  "duration_frames": 360,
+  "events": [
+    {
+      "frame": 20,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 100,
+      "type": "key_press",
+      "keycode": "4"
+    },
+    {
+      "frame": 140,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "3"
+    },
+    {
+      "frame": 220,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 260,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 340,
+      "type": "wait"
+    }
+  ]
+}

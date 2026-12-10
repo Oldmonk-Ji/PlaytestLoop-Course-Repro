@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<defs>
+<radialGradient id="bg" cx="50%" cy="50%" r="60%">
+<stop offset="0%" stop-color="#2a3b5c"/>
+<stop offset="100%" stop-color="#0d1526"/>
+</radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#f2d98a"/>
+<stop offset="100%" stop-color="#b8862f"/>
+</linearGradient>
+<linearGradient id="hand" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#ffe9a8"/>
+<stop offset="100%" stop-color="#c99a3a"/>
+</linearGradient>
+</defs>
+<circle cx="320" cy="320" r="300" fill="url(#bg)"/>
+<circle cx="320" cy="320" r="270" fill="none" stroke="url(#rim)" stroke-width="14"/>
+<circle cx="320" cy="320" r="240" fill="#101a2e" stroke="#3a4d70" stroke-width="6"/>
+<g fill="#7f93b8">
+<circle cx="320" cy="90" r="10"/><circle cx="320" cy="550" r="10"/>
+<circle cx="90" cy="320" r="10"/><circle cx="550" cy="320" r="10"/>
+<circle cx="157" cy="157" r="8"/><circle cx="483" cy="157" r="8"/>
+<circle cx="157" cy="483" r="8"/><circle cx="483" cy="483" r="8"/>
+</g>
+<g opacity="0.35" fill="#8fd0ff">
+<circle cx="250" cy="300" r="70"/>
+<circle cx="390" cy="340" r="70"/>
+</g>
+<g opacity="0.55" fill="#b6e6ff">
+<circle cx="320" cy="320" r="60"/>
+</g>
+<line x1="320" y1="320" x2="320" y2="150" stroke="url(#hand)" stroke-width="16" stroke-linecap="round"/>
+<line x1="320" y1="320" x2="450" y2="380" stroke="url(#hand)" stroke-width="12" stroke-linecap="round"/>
+<circle cx="320" cy="320" r="22" fill="#f2d98a" stroke="#7a5a1e" stroke-width="4"/>
+<circle cx="320" cy="320" r="8" fill="#3a2a10"/>
+</svg>

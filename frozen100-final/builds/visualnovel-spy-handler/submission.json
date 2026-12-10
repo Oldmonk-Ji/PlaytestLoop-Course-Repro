@@ -1,0 +1,31 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-spy-handler",
+  "files": {
+    "assets/authored/agent_portrait.svg": "58067a64acc402f93f2d3454fd2b15eb5602c0035c6230e9eaaf95a02e574016",
+    "assets/authored/agent_portrait.svg.import": "3dd691626b0dd4b45e8a2a4443223efd6533c8d7c8fa7da9a9bcf4394a6ac719",
+    "assets/authored/dossier_folder.svg": "a95a08583c5e8f30a604250af2f5b193ddc5ca385ef08ae87a32bcbc1532335e",
+    "assets/authored/dossier_folder.svg.import": "b773e02a77ecab1222b4d3ef9950490ca6db30f06a4ceda4b1ea6b5de3bf2b6c",
+    "assets/authored/ops_room.svg": "d089dc97db2274061630fadc0c6453647002241af2ad57dcaba7e3f4e572d738",
+    "assets/authored/ops_room.svg.import": "efdcf93749759626d12c7554c552103b4359d9dc77df254bf5e7d9f54b1cfe93",
+    "assets/authored/radio_tower.svg": "cd641753007a12bd410ece12c29c5b37335638a7d0d038d16ea0ef6350787d3e",
+    "assets/authored/radio_tower.svg.import": "f6d016e7a480272e6243421a94cb763e16669c79a3e50c4f0c8509d45bdef06b",
+    "demo_outputs/explore_1.json": "9e557a41f0eb75ab52721222a329da87352989b49086c2a640ad62e1bcf89728",
+    "Main.gd": "8ca2286c5a8239e74122923868c72d756208aea7d9a39563a4d48054ed07a4a3",
+    "Main.gd.uid": "a41d8213a5cf239b602be738b6d357b052dec1281250b2394b1916d19eae8087",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "c4d1f8e71482b18aa0e35aa51eb0298650aebba59786789daf2a023fb8d14396"
+  },
+  "traces": [
+    "explore_1.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "explore_1.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": true
+  }
+}

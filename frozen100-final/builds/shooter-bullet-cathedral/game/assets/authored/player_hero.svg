@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0.6" stop-color="#7af0ff" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#7af0ff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a6fd0"/>
+<stop offset="1" stop-color="#1a2a6a"/>
+</linearGradient>
+</defs>
+<circle cx="64" cy="64" r="62" fill="url(#aura)"/>
+<path d="M64 20 L96 44 L88 100 L64 112 L40 100 L32 44 Z" fill="url(#cloak)" stroke="#8ad0ff" stroke-width="4"/>
+<circle cx="64" cy="52" r="20" fill="#f0d8b0" stroke="#8ad0ff" stroke-width="3"/>
+<path d="M44 46 Q64 24 84 46 L84 40 Q64 18 44 40 Z" fill="#c9b6ff"/>
+<circle cx="56" cy="52" r="3" fill="#1a1230"/>
+<circle cx="72" cy="52" r="3" fill="#1a1230"/>
+<path d="M56 62 Q64 68 72 62" fill="none" stroke="#1a1230" stroke-width="2.5"/>
+<path d="M64 72 L64 100" stroke="#8ad0ff" stroke-width="4"/>
+<circle cx="64" cy="86" r="6" fill="#7af0ff"/>
+</svg>

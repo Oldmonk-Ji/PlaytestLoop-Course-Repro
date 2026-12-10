@@ -1,0 +1,48 @@
+{
+  "duration_frames": 420,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 120,
+      "type": "key_down",
+      "keycode": "UP"
+    },
+    {
+      "frame": 150,
+      "type": "key_up",
+      "keycode": "UP"
+    },
+    {
+      "frame": 160,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 200,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 240,
+      "type": "key_down",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 280,
+      "type": "key_up",
+      "keycode": "DOWN"
+    },
+    {
+      "frame": 340,
+      "type": "wait"
+    }
+  ]
+}

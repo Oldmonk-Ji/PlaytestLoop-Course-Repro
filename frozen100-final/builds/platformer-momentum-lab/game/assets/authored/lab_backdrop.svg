@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0d1b2a"/>
+<stop offset="0.55" stop-color="#16324a"/>
+<stop offset="1" stop-color="#0a1622"/>
+</linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3fd0c9" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#3fd0c9" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1f4a63"/>
+<stop offset="1" stop-color="#0c1e2c"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<g opacity="0.5">
+<rect x="60" y="80" width="220" height="300" rx="14" fill="#12293c" stroke="#2a5a76" stroke-width="4"/>
+<rect x="1000" y="80" width="220" height="300" rx="14" fill="#12293c" stroke="#2a5a76" stroke-width="4"/>
+<rect x="80" y="110" width="180" height="14" rx="7" fill="#3fd0c9" opacity="0.6"/>
+<rect x="1020" y="110" width="180" height="14" rx="7" fill="#f2b134" opacity="0.6"/>
+<rect x="80" y="150" width="120" height="10" rx="5" fill="#2a5a76"/>
+<rect x="1020" y="150" width="120" height="10" rx="5" fill="#2a5a76"/>
+<circle cx="170" cy="260" r="46" fill="none" stroke="#3fd0c9" stroke-width="6" opacity="0.7"/>
+<circle cx="170" cy="260" r="20" fill="#3fd0c9" opacity="0.5"/>
+<circle cx="1110" cy="260" r="46" fill="none" stroke="#f2b134" stroke-width="6" opacity="0.7"/>
+<circle cx="1110" cy="260" r="20" fill="#f2b134" opacity="0.5"/>
+</g>
+<rect x="0" y="560" width="1280" height="160" fill="url(#floor)"/>
+<rect x="0" y="556" width="1280" height="8" fill="#3fd0c9" opacity="0.5"/>
+<g opacity="0.35">
+<rect x="120" y="600" width="160" height="90" rx="8" fill="#0a1622" stroke="#2a5a76" stroke-width="3"/>
+<rect x="560" y="600" width="160" height="90" rx="8" fill="#0a1622" stroke="#2a5a76" stroke-width="3"/>
+<rect x="1000" y="600" width="160" height="90" rx="8" fill="#0a1622" stroke="#2a5a76" stroke-width="3"/>
+</g>
+<rect x="0" y="0" width="1280" height="200" fill="url(#glow)"/>
+<g opacity="0.25">
+<line x1="0" y1="360" x2="1280" y2="360" stroke="#3fd0c9" stroke-width="2"/>
+<line x1="640" y1="0" x2="640" y2="720" stroke="#3fd0c9" stroke-width="2"/>
+</g>
+</svg>

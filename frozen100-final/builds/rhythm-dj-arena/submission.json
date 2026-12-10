@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "rhythm-dj-arena",
+  "files": {
+    "assets/authored/fighter_ember.svg": "b2899fb59a933f325f419c844c376ec6fdc1dee5c9cd8ffd692d6e74c32bcccb",
+    "assets/authored/fighter_ember.svg.import": "0f5e3e294cc8ec57345dcce3215ec9852f160df3b849ae12825c72c3653cd74b",
+    "assets/authored/fighter_rhyme.svg": "baa7d99a745e2642325b64767c246caae6de26f01a55081355b98e7159b585f7",
+    "assets/authored/fighter_rhyme.svg.import": "4e64b8e2c9c3abb80b6174caf181a03cc42f4f55da0d095f16cd6d0549067950",
+    "assets/authored/fighter_velvet.svg": "4db5dae3394bbfdb1631aa917c29011335ded23aee5c19e8fd7eb4a399b0b2e4",
+    "assets/authored/fighter_velvet.svg.import": "e57f1e01fe53f198ce87896dfd0cfd04d8678b41495cd8a095b6718832b1692a",
+    "assets/authored/fighter_volt.svg": "69dcaaf3fdc2e9f20849d3886988cbefecfcae32ecdee7b6a270a9e00ca798ee",
+    "assets/authored/fighter_volt.svg.import": "d66aa8191cabc3582a12ec7e0678e438a28674db8898233e2212b56dc8e2c9a5",
+    "assets/authored/stage.svg": "c922222b5e1df4dd042d701125a2baf55aa1df5152b126b8a0280263db333f12",
+    "assets/authored/stage.svg.import": "396a3771cc1f21ea841d9c0270e33a7d227e8e0476274166cd1c25c5efd24fd4",
+    "demo_outputs/arcade_ladder.json": "31ea0ad3686d44967cc218adde259928f1db894209d081f84d08fbb0c6f26053",
+    "demo_outputs/battle_combat.json": "2c537e5d9c8a5d6221a816b4830d7a5e31a3411aea5f7056126a177b5be2450c",
+    "demo_outputs/title_flow.json": "583d6ce98e5e9104084cac06414a72edfbe4197bedb3e5ece0ff643652b843d9",
+    "Main.gd": "9ca3580fffbf56427821895dff7d43fd4b1daec945cadb374a93c4abbf33f816",
+    "Main.gd.uid": "e810fdb8a78c88a3dd093ae7f33ba7eb3d444292845b62488b5fcde43f094767",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "650609f8db0141c9a644df784eb01b19c6e499ba3eb7253e70bd0d29e3a9f907"
+  },
+  "traces": [
+    "arcade_ladder.json",
+    "battle_combat.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "arcade_ladder.json",
+      "battle_combat.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

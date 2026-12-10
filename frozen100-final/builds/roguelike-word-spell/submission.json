@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "roguelike-word-spell",
+  "files": {
+    "assets/authored/dungeon_bg.svg": "a05e3d02359868c9711f34eb0ae2ff59820476022b76d544167d93248fe8e693",
+    "assets/authored/dungeon_bg.svg.import": "d94188fa028fa1938a136184a78fe41c2a98b8b16de6a46fe2b0259c66a0c127",
+    "assets/authored/enemy.svg": "00e4d808f26f6544aef5e332958fb535b1e9f82f8842b71305c38fedb2cbf621",
+    "assets/authored/enemy.svg.import": "4df46d1ae76dab731ca84544936b8098ece2384c73380ac4ad5960109d255a52",
+    "assets/authored/tile_frame.svg": "c9327bb92ca2903f9cfe989fabc7fc16b30fe543b0dc4d59da1a2c8366883b23",
+    "assets/authored/tile_frame.svg.import": "8d798e4aa96aa9457a4bb331df0a11869fa396e290a7d1eb3ea2ff2c5f308a88",
+    "assets/authored/wizard.svg": "3aa4a9e5665096960901993f7efce97d0c5e2267c86f65c3b0a47cfb78fd9f51",
+    "assets/authored/wizard.svg.import": "075e3699f9b25334cf4c3b530e081604ca3b546bc123290903190f6898db993c",
+    "demo_outputs/combat_drag.json": "f30b25c798b38a012f5ae20f562f5c2a445da849317bf52d3c7a17b9435e76d9",
+    "demo_outputs/reward_flow.json": "96af0376415a50dabc5d3d691d78f97a12a3557c371a4497468d2d56fe2fcd6d",
+    "demo_outputs/title_flow.json": "cb1973b5fbff197f24226a332c1f660b16e0f4015e52a1ba7475c747b6b1934f",
+    "Main.gd": "4dfc2eb76562a194b6887948baaae92ad384d1a22aa83a15999a4d7926be0a86",
+    "Main.gd.uid": "df16d3be26d48e74e3d9c84913bd9384f25d03b29317104ee8950b6a14fc4492",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "f2cad246bd247e9b360107c5b69aadd06b543a0f29ada6a08d7a9bf851d22cf7"
+  },
+  "traces": [
+    "combat_drag.json",
+    "reward_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_drag.json",
+      "reward_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

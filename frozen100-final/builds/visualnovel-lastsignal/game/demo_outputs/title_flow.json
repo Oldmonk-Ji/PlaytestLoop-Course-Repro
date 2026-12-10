@@ -1,0 +1,54 @@
+{
+  "scenario": "title_flow",
+  "duration_frames": 540,
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 60,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "2"
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 480,
+      "type": "key_press",
+      "keycode": "1"
+    },
+    {
+      "frame": 530,
+      "type": "wait"
+    }
+  ]
+}

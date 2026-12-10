@@ -1,0 +1,50 @@
+{
+  "duration_frames": 600,
+  "scenario": "results",
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 180,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 240,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 300,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 360,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 420,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 480,
+      "type": "key_press",
+      "keycode": "ENTER"
+    },
+    {
+      "frame": 540,
+      "type": "key_press",
+      "keycode": "ENTER"
+    }
+  ]
+}

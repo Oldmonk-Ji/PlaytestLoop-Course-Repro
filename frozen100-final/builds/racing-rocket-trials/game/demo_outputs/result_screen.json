@@ -1,0 +1,31 @@
+{
+  "duration_frames": 240,
+  "scenario": "result",
+  "events": [
+    {
+      "frame": 30,
+      "type": "wait"
+    },
+    {
+      "frame": 90,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 500,
+      "y": 592
+    },
+    {
+      "frame": 150,
+      "type": "key_down",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 200,
+      "type": "key_up",
+      "keycode": "RIGHT"
+    },
+    {
+      "frame": 230,
+      "type": "wait"
+    }
+  ]
+}

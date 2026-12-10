@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <radialGradient id="neb" cx="0.7" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#2a3f6b"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </radialGradient>
+    <radialGradient id="neb2" cx="0.2" cy="0.8" r="0.6">
+      <stop offset="0" stop-color="#3d2350"/>
+      <stop offset="1" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#neb)"/>
+  <rect width="1280" height="720" fill="url(#neb2)"/>
+  <g fill="#ffffff">
+    <circle cx="120" cy="90" r="2.5" opacity="0.9"/>
+    <circle cx="300" cy="160" r="1.8" opacity="0.7"/>
+    <circle cx="480" cy="60" r="2.2" opacity="0.8"/>
+    <circle cx="700" cy="120" r="1.6" opacity="0.6"/>
+    <circle cx="900" cy="70" r="2.6" opacity="0.9"/>
+    <circle cx="1100" cy="150" r="2" opacity="0.75"/>
+    <circle cx="200" cy="320" r="1.8" opacity="0.6"/>
+    <circle cx="420" cy="420" r="2.4" opacity="0.85"/>
+    <circle cx="640" cy="360" r="1.6" opacity="0.55"/>
+    <circle cx="860" cy="440" r="2.2" opacity="0.8"/>
+    <circle cx="1080" cy="380" r="1.8" opacity="0.65"/>
+    <circle cx="160" cy="560" r="2.4" opacity="0.85"/>
+    <circle cx="380" cy="640" r="1.8" opacity="0.6"/>
+    <circle cx="600" cy="580" r="2.2" opacity="0.8"/>
+    <circle cx="820" cy="660" r="1.6" opacity="0.55"/>
+    <circle cx="1040" cy="600" r="2.6" opacity="0.9"/>
+    <circle cx="1220" cy="520" r="2" opacity="0.7"/>
+    <circle cx="60" cy="440" r="1.6" opacity="0.5"/>
+    <circle cx="1240" cy="260" r="1.8" opacity="0.6"/>
+    <circle cx="540" cy="240" r="2" opacity="0.7"/>
+  </g>
+</svg>

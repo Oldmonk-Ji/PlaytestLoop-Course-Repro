@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "platformer-dig-descent",
+  "files": {
+    "assets/authored/diver.svg": "3e6400c2166a1ce1eca27d0f3dd9b7449fa40b2fe1217d8aa581e521e800669a",
+    "assets/authored/diver.svg.import": "9fb16929173605234024578d722c90ebf175672f3378a1147f2a86fe9ca8190f",
+    "assets/authored/enemy.svg": "eb9f716be40b1d2b7c58b7a809850dd101adb13bc6174544d7c472a031bed4ef",
+    "assets/authored/enemy.svg.import": "61f19f69a1618778ea3ecc9a95fcd6925e19559468b61d120005b9bfda713761",
+    "assets/authored/gem.svg": "bc5cfda4f20d20d4632eacd32bd4fab09b1f37ffc4abd4bad459879a3037e798",
+    "assets/authored/gem.svg.import": "c9db5a862b10d24d37b152d6dbd9e6727055535b1855edb478f359944aeef1de",
+    "assets/authored/gun.svg": "1a98f01806c934c5ce376e49f1a737e2b773b66e453e695f226112de3eb57c59",
+    "assets/authored/gun.svg.import": "309fe63eb5edf9323c9b7de4a06584179af1d47db8dbe5d0046e6eddd9ef1b76",
+    "assets/authored/spike.svg": "7b4014b845b3518313b9c9a731dde3f0372f9ea2458d186707ab0c1ae5ed5fa0",
+    "assets/authored/spike.svg.import": "32f846ec8251dcad28feb60fdf7b97531b57246679973f5b53656f02f83434b0",
+    "demo_outputs/combat_combo.json": "066baa533acf37f6852ba2db6feee6a34893221dea367be9192214d32dfae02c",
+    "demo_outputs/shop_flow.json": "5da4f078b748b86e44670b2081a4b04049ebf36c79f7a0501d6bf450e69928f1",
+    "demo_outputs/title_flow.json": "6716d372810c13e522c19e6d1f3fd765bb84a237a4011bfdc844bcf8e63daeee",
+    "Main.gd": "0338d659269c2fd204ab363856e7119410232349e7f4b604a615efbfe969710c",
+    "Main.gd.uid": "e80eea902e5f49571535b732b65f9fb6ef212c07abcd7fab9b44d3a9b68c1f20",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "9c23486385c120983bd6758049d8bab2ed8a6898fd8d36b03ee4299fd7a3389e"
+  },
+  "traces": [
+    "combat_combo.json",
+    "shop_flow.json",
+    "title_flow.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "combat_combo.json",
+      "shop_flow.json",
+      "title_flow.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

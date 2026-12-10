@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200">
+<defs>
+<linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3fd0c9"/>
+<stop offset="1" stop-color="#1f8f8a"/>
+</linearGradient>
+<linearGradient id="portal" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7ef0e6"/>
+<stop offset="1" stop-color="#16324a"/>
+</linearGradient>
+</defs>
+<rect x="10" y="10" width="140" height="180" rx="16" fill="url(#frame)" stroke="#0d1b2a" stroke-width="6"/>
+<rect x="30" y="30" width="100" height="140" rx="10" fill="url(#portal)"/>
+<rect x="30" y="30" width="100" height="140" rx="10" fill="none" stroke="#0d1b2a" stroke-width="4"/>
+<circle cx="110" cy="100" r="8" fill="#f2b134" stroke="#7a4f08" stroke-width="3"/>
+<g opacity="0.6">
+<line x1="50" y1="60" x2="110" y2="60" stroke="#7ef0e6" stroke-width="4"/>
+<line x1="50" y1="90" x2="110" y2="90" stroke="#7ef0e6" stroke-width="4"/>
+<line x1="50" y1="120" x2="110" y2="120" stroke="#7ef0e6" stroke-width="4"/>
+</g>
+</svg>

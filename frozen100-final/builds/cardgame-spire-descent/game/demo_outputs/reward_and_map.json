@@ -1,0 +1,53 @@
+{
+  "scenario": "reward",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 40,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 120,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 620
+    },
+    {
+      "frame": 200,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 300
+    },
+    {
+      "frame": 280,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 400
+    },
+    {
+      "frame": 360,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 400,
+      "y": 400
+    },
+    {
+      "frame": 440,
+      "type": "mouse_click",
+      "button": "left",
+      "x": 640,
+      "y": 620
+    },
+    {
+      "frame": 520,
+      "type": "key_press",
+      "keycode": "SPACE"
+    }
+  ]
+}

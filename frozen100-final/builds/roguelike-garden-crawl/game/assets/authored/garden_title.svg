@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1b2a3a"/>
+<stop offset="1" stop-color="#2f4a3a"/>
+</linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6b6f78"/>
+<stop offset="1" stop-color="#3d4149"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ffe9a8" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="640" cy="300" r="260" fill="url(#glow)"/>
+<g opacity="0.9">
+<rect x="120" y="420" width="1040" height="260" fill="url(#stone)"/>
+<g fill="#2b2f36">
+<rect x="140" y="440" width="180" height="90" rx="8"/>
+<rect x="340" y="440" width="180" height="90" rx="8"/>
+<rect x="540" y="440" width="180" height="90" rx="8"/>
+<rect x="740" y="440" width="180" height="90" rx="8"/>
+<rect x="940" y="440" width="180" height="90" rx="8"/>
+<rect x="240" y="550" width="180" height="90" rx="8"/>
+<rect x="440" y="550" width="180" height="90" rx="8"/>
+<rect x="640" y="550" width="180" height="90" rx="8"/>
+<rect x="840" y="550" width="180" height="90" rx="8"/>
+</g>
+</g>
+<g>
+<path d="M640 420 C 600 340 560 300 520 260 C 560 300 600 320 640 360 C 680 320 720 300 760 260 C 720 300 680 340 640 420 Z" fill="#4caf50"/>
+<path d="M640 420 C 620 360 600 330 580 300 C 610 330 630 360 640 400 C 650 360 670 330 700 300 C 680 330 660 360 640 420 Z" fill="#7ed957"/>
+<circle cx="640" cy="250" r="46" fill="#ffd23f"/>
+<circle cx="640" cy="250" r="30" fill="#ffb703"/>
+<g fill="#ffd23f">
+<ellipse cx="640" cy="190" rx="14" ry="26"/>
+<ellipse cx="640" cy="310" rx="14" ry="26"/>
+<ellipse cx="580" cy="250" rx="26" ry="14"/>
+<ellipse cx="700" cy="250" rx="26" ry="14"/>
+<ellipse cx="598" cy="208" rx="20" ry="12" transform="rotate(-45 598 208)"/>
+<ellipse cx="682" cy="208" rx="20" ry="12" transform="rotate(45 682 208)"/>
+<ellipse cx="598" cy="292" rx="20" ry="12" transform="rotate(45 598 292)"/>
+<ellipse cx="682" cy="292" rx="20" ry="12" transform="rotate(-45 682 292)"/>
+</g>
+</g>
+<g fill="#2e7d32">
+<path d="M200 420 C 180 380 160 360 140 340 C 170 360 190 380 200 400 C 210 380 230 360 260 340 C 240 360 220 380 200 420 Z"/>
+<path d="M1080 420 C 1060 380 1040 360 1020 340 C 1050 360 1070 380 1080 400 C 1090 380 1110 360 1140 340 C 1120 360 1100 380 1080 420 Z"/>
+</g>
+</svg>

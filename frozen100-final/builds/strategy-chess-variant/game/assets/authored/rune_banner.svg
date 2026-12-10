@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160">
+<defs>
+<linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a4a7a"/>
+<stop offset="1" stop-color="#122a4a"/>
+</linearGradient>
+<linearGradient id="trim" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8a6a24"/>
+<stop offset="0.5" stop-color="#f2d27a"/>
+<stop offset="1" stop-color="#8a6a24"/>
+</linearGradient>
+</defs>
+<path d="M20 20 L620 20 L620 120 L320 150 L20 120 Z" fill="url(#cloth)" stroke="url(#trim)" stroke-width="6"/>
+<path d="M40 40 L600 40" stroke="url(#trim)" stroke-width="3" opacity="0.6"/>
+<g fill="#7fe0c0" opacity="0.9">
+<circle cx="80" cy="80" r="10"/>
+<path d="M80 60 L90 80 L80 100 L70 80 Z" fill="#f2d27a"/>
+<circle cx="560" cy="80" r="10"/>
+<path d="M560 60 L570 80 L560 100 L550 80 Z" fill="#f2d27a"/>
+</g>
+<path d="M300 55 L340 55 L340 95 L320 110 L300 95 Z" fill="none" stroke="#f2d27a" stroke-width="4"/>
+<circle cx="320" cy="78" r="8" fill="#7fe0c0"/>
+</svg>

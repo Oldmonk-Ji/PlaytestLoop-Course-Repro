@@ -1,0 +1,93 @@
+{
+  "scenario": "boss",
+  "duration_frames": 600,
+  "events": [
+    {
+      "frame": 10,
+      "type": "mouse_move",
+      "x": 640,
+      "y": 200
+    },
+    {
+      "frame": 20,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 640,
+      "y": 200
+    },
+    {
+      "frame": 100,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 640,
+      "y": 200
+    },
+    {
+      "frame": 120,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 160,
+      "type": "key_down",
+      "keycode": "A"
+    },
+    {
+      "frame": 200,
+      "type": "key_up",
+      "keycode": "A"
+    },
+    {
+      "frame": 220,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 900,
+      "y": 400
+    },
+    {
+      "frame": 300,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 900,
+      "y": 400
+    },
+    {
+      "frame": 320,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 360,
+      "type": "key_down",
+      "keycode": "W"
+    },
+    {
+      "frame": 400,
+      "type": "key_up",
+      "keycode": "W"
+    },
+    {
+      "frame": 420,
+      "type": "mouse_down",
+      "button": "left",
+      "x": 400,
+      "y": 300
+    },
+    {
+      "frame": 500,
+      "type": "mouse_up",
+      "button": "left",
+      "x": 400,
+      "y": 300
+    },
+    {
+      "frame": 540,
+      "type": "key_press",
+      "keycode": "SPACE"
+    },
+    {
+      "frame": 580,
+      "type": "wait"
+    }
+  ]
+}

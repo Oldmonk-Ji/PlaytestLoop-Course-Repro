@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "shooter-sky-duel",
+  "files": {
+    "assets/authored/boss_gunship.svg": "986df6a8fe6f97232fbe28d291d895e450db0d25bb84d4f1313464fe05ba263b",
+    "assets/authored/boss_gunship.svg.import": "910b6f33c3e214c016a507902768c72a9382fb4c3d2bd9fb9095e8f230eb9e57",
+    "assets/authored/enemy_ace.svg": "61dad77c809c13acda9989fc653baad3ce0d22e7948fac4670e18756b4b623c2",
+    "assets/authored/enemy_ace.svg.import": "297d38134858a818e10a0536cec81a99a28fa8661acb87bd35594a54f3505843",
+    "assets/authored/fighter_plane.svg": "6d0daf58359293f4a9c7ae621df1bb5906401c13550f0a4468ef576776e7eaad",
+    "assets/authored/fighter_plane.svg.import": "ee777b44f62ccd06ded3c1ae7fac0faa4ae3cf9addd5578e48a99de03dc65cf8",
+    "assets/authored/sky_backdrop.svg": "3ceaf1205a8473d08615fa1a27b61ef6b77255ef724fa255aa35d21f667e1cee",
+    "assets/authored/sky_backdrop.svg.import": "af42a07bca84d58966691bc208296fee441ac7a19f17647f87d54ca83eda1066",
+    "demo_outputs/boss_fight.json": "07e087d4d62f764e96b8e802a29e432e8a0fee2f5b2e2c650f8fec971f4a60be",
+    "demo_outputs/hangar_equip.json": "382c8d2800310a0b60424f6b70f2d64a2db34f8ba7b69c175143720a9ff1dd80",
+    "demo_outputs/title_to_sortie.json": "909b47b84f1ee9acc873737b02b82bf4fe4fee4a30b43296adbea23727d5f165",
+    "Main.gd": "7ae68adf68b29a316bcd3452db1ec25c9ffa6319b68bbe32de23426e76d71295",
+    "Main.gd.uid": "6f7c9e72352a45dcbb3b5837e8845ebba311d071190a1662fd847b114ac80a03",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "e3b78fb3201988c361eadc32614388f21389544a6b3e41ee96480b26076562d9"
+  },
+  "traces": [
+    "boss_fight.json",
+    "hangar_equip.json",
+    "title_to_sortie.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "boss_fight.json",
+      "hangar_equip.json",
+      "title_to_sortie.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

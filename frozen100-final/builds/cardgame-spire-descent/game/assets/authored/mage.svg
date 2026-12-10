@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="360" viewBox="0 0 300 360">
+<defs>
+<linearGradient id="robe" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#8e44ad"/>
+<stop offset="1" stop-color="#4a235a"/>
+</linearGradient>
+<radialGradient id="orb" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#aed6f1"/>
+<stop offset="1" stop-color="#2980b9"/>
+</radialGradient>
+</defs>
+<rect width="300" height="360" fill="#1a1428"/>
+<circle cx="150" cy="150" r="120" fill="#2e2440"/>
+<path d="M150 60 Q210 90 220 180 L210 320 L90 320 L80 180 Q90 90 150 60 Z" fill="url(#robe)"/>
+<circle cx="150" cy="130" r="38" fill="#e8c39e"/>
+<path d="M100 100 L150 40 L200 100 L180 110 L150 70 L120 110 Z" fill="#4a235a"/>
+<circle cx="150" cy="60" r="10" fill="#f1c40f"/>
+<rect x="132" y="122" width="10" height="8" fill="#2c3e50"/>
+<rect x="158" y="122" width="10" height="8" fill="#2c3e50"/>
+<path d="M138 152 Q150 158 162 152" stroke="#4a235a" stroke-width="3" fill="none"/>
+<path d="M60 200 L100 180 L100 300 L60 320 Z" fill="url(#robe)"/>
+<path d="M240 200 L200 180 L200 300 L240 320 Z" fill="url(#robe)"/>
+<circle cx="150" cy="260" r="24" fill="url(#orb)"/>
+<circle cx="150" cy="260" r="12" fill="#aed6f1" opacity="0.8"/>
+<path d="M40 160 L70 140 L80 180 L50 200 Z" fill="#8e44ad"/>
+<path d="M260 160 L230 140 L220 180 L250 200 Z" fill="#8e44ad"/>
+</svg>

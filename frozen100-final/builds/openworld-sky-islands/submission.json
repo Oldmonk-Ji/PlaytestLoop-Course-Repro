@@ -1,0 +1,37 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "openworld-sky-islands",
+  "files": {
+    "assets/authored/boss_guardian.svg": "f6149ff7ddb2795812534072f9865501a1951197fdf21faeb4e7d7a5142ce9f9",
+    "assets/authored/boss_guardian.svg.import": "e9d0b440d2d7e5a48556bec56a1a53de5b9af3ef2bd397058079fd9e99f3bab1",
+    "assets/authored/glider_hero.svg": "68e03f4040d56298e201df742f822b8bb860da3c7280085a2f0c91071eeacd16",
+    "assets/authored/glider_hero.svg.import": "d6c85889b778b0e264df0006384ea265a763b6f9fba7c7c5670cd88477164a75",
+    "assets/authored/sky_backdrop.svg": "28464b6fa1afd60b903718b9f12699e3e4cfe01872a135761e84a6d4c7cd79e4",
+    "assets/authored/sky_backdrop.svg.import": "066d9f5d4ee0d50b656284ee506b4f0d2156cb472c102d7181d8691b165636ff",
+    "assets/authored/wind_crystal.svg": "3d1e21e35bdb0fd90b8b6c885b297d72748b26e240f27580c8497c59aef9a226",
+    "assets/authored/wind_crystal.svg.import": "e10f52868490d76ba3cb989426d57c157f69e01290351688b392457d0734c7d2",
+    "demo_outputs/boss_fight.json": "f20e732391fb5d7b92ff3d0bfb537b1e0f9967b9fa62c608e47d7dcf1059ee9d",
+    "demo_outputs/dungeon_crystal.json": "512d73f01128e9e2318cb07878a055f18302f3ed833d0333fe4b504aa17b4754",
+    "demo_outputs/title_to_glide.json": "9c088c50b37b1451571259206aaecb95fb156edcdc269ff40c2ca0e401c85c65",
+    "Main.gd": "b27152ab9b1c6126b270863b90804d3f8cdba81772685fa6c04b3b0437f4a961",
+    "Main.gd.uid": "e1e7929ae8a5f3181238196e9c57134dba565e91fa5cd7cb737b3435db01f7cd",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "151ba9cd13fce1b666ef2bab4e2fb33af9585b3e1607892861073dd196786eab"
+  },
+  "traces": [
+    "boss_fight.json",
+    "dungeon_crystal.json",
+    "title_to_glide.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "boss_fight.json",
+      "dungeon_crystal.json",
+      "title_to_glide.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "rsi-gamecraft-submission-v1",
+  "task_id": "visualnovel-pactbound",
+  "files": {
+    "assets/authored/beast.svg": "26d346a615a8d06ed5d6db6aa0ecbe584e913331c4b5491bc88821da25bc3d45",
+    "assets/authored/beast.svg.import": "bf67b7a0b3993c32eb8ae521203f6813e7f0aaf647555b37ebeb81531b39ed59",
+    "assets/authored/demon.svg": "bee4f399f92c5e362fb740e8edd68be0d50f354df35267db5b276b2e56878695",
+    "assets/authored/demon.svg.import": "ccc21574f9f1ec72c363839d7c7d4c87ef5d6306b8d557eb359addd9b0dae616",
+    "assets/authored/hearth.svg": "7b8ef7e491e5ab22d553d235fb53033bb2800b2fb5ffe653450162bf1d620114",
+    "assets/authored/hearth.svg.import": "0576f7f998bdc6cf8644d1c2d4cefd58f9d73ff060d56027d86106fbe4a40057",
+    "assets/authored/road.svg": "bd49d53fd0660544950bafa0ecc6829cf1cf0d5096116dd7a5e5c34be349b7dd",
+    "assets/authored/road.svg.import": "968e8bd7417180209479ce9a8c25b2de4ced3a04ad43d98e5c30447f848898cb",
+    "assets/authored/seal.svg": "a712b94b8b55a104c7da89c6dc4e9bce77272ee8c238ad8f63bc33e9327b5b69",
+    "assets/authored/seal.svg.import": "381375cab2527985b2e8e6fd4dba58f72484ecb5372ff11e643152f2eef01edb",
+    "demo_outputs/monarch_ending.json": "c8e657fefb8cfb7e75fd800b8f6b23f0c32db19061bca34c1aa032382d40b842",
+    "demo_outputs/title_flow.json": "1b1f451e7893482b71fa86a77cdd11184a5eee29dae29a67ea0fa3afb0f5837a",
+    "demo_outputs/unbound_ending.json": "c9cd47324976f951462a7d7aadd9a871aba6d9208f79e9983410830e3c866726",
+    "Main.gd": "1accc0ddc4642294480d16e7a43fcdeb4c028a2ad1b5a3d13040966fa4eb02cb",
+    "Main.gd.uid": "426cbd8ac7fb4e1def1baa8b2b362feea21a8fb7d7c58371a2308ac8627dd880",
+    "Main.tscn": "a02d9cb6f6696577f7a95d93394229951f0bf166e8e1b8458f57c1f44ebfa312",
+    "project.godot": "211a599a4c6c64b7b63a9a8867f04f2412ebb74467ade6309cfe991c4c93175b"
+  },
+  "traces": [
+    "monarch_ending.json",
+    "title_flow.json",
+    "unbound_ending.json"
+  ],
+  "scoring_protocol": {
+    "all_authored_demos": true,
+    "max_demos": 10,
+    "all_source_traces": [
+      "monarch_ending.json",
+      "title_flow.json",
+      "unbound_ending.json"
+    ],
+    "skipped_source_traces": [],
+    "one_trace": false
+  }
+}
