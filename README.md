@@ -68,6 +68,10 @@ reported 100-task first round. This test verifies engine startup and input
 delivery. It does not capture benchmark video, test whether the marker is
 visually legible, dispatch an agent, regenerate a patch, or call the judge.
 The two main score tables are reproduced by the offline commands above.
+For an optional fresh assessment, the vendored verifier has an OpenAI judge
+adapter accepting `--judge openai --judge-model gpt-6-sol`; see
+`FULL-RUN-GAPS.md` for the recording and access requirements. Fresh API
+scores are new results and are kept separate from the sealed paper scores.
 
 The additional `verify_components.py` command recomputes the paper's
 narrative, retrieval, and visual-review component results from public

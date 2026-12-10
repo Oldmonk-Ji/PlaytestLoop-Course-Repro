@@ -14,14 +14,18 @@ record a benchmark MP4, and obtain the same independent model scores.
 | 100 original Godot builds, traces, instructions and rubric | Exact bytes and hash-checked lock | Godot 4.6.2 executable for game execution |
 | One authentic candidate | Archived patch, exact candidate manifest, deterministic regeneration | Fresh Builder inference needs the experiment's short-run adapter and its authorized model account |
 | Benchmark recorder | Apache-2.0 GameCraft-Bench verifier source | Linux Xvfb, xdotool, FFmpeg, Godot; exact prior deployment also used a private isolated recording route |
-| Rubric aggregation | Public rubric and offline arithmetic audit | Fresh visual judgments need an independent multimodal model; original GPT-6 Sol subscription judge is not a publicly runnable API checkpoint |
+| Rubric aggregation | Public rubric, offline arithmetic audit, and an OpenAI judge adapter with a selectable model ID | A fresh visual judgment can use the documented `gpt-6-sol` image-input API with the grader's own API access. The original subscription responses, sampled frames, and exact provider snapshot are not public, so new API judgments are a separate run rather than byte-identical historical scores. |
 | Full 100-task rerun | Task lock, source builds and score exports | Original routing/ledger/claims, model identities and permitted accounts; sealed videos and raw subscription requests are not public |
 
 The upstream verifier is pinned to GameCraft-Bench commit
 `d64cc5d817bd331a840a378e6e42c873b1139055`. Its built-in Linux
 recording and judge CLI can be inspected under `vendor/gamecraft_bench/verifier`.
-Using its stub judge or a different public model is useful for plumbing tests,
-but is **not** a reproduction of the reported independent scores. Its frozen
+Using its stub judge is useful for plumbing tests, but is **not** a
+reproduction of the reported independent scores. The OpenAI adapter supports
+`--judge openai --judge-model gpt-6-sol` with separately provisioned API
+access. This enables a fresh Sol assessment when the game, trace, rubric,
+recording tools, and sampled frames are supplied; it does not recover the
+original subscription response. Its frozen
 rubric build command uses `/workspace/game`; an operator must bind that path
 or prepare an equivalent local-path copy of the rubric while retaining the
 published original hash. The private production adapter did the latter.
