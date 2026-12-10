@@ -6,6 +6,7 @@ beyond Python. From a clean clone run:
 
     python -B verify_formal25.py
     python -B verify.py evidence/round-01.json
+python -B verify_components.py
     python -B -m unittest discover -s tests -v
 
 Expected formal means on the 23 common scored tasks, in rounds 1–4:
@@ -67,6 +68,11 @@ reported 100-task first round. This test verifies engine startup and input
 delivery. It does not capture benchmark video, test whether the marker is
 visually legible, dispatch an agent, regenerate a patch, or call the judge.
 The two main score tables are reproduced by the offline commands above.
+
+The additional `verify_components.py` command recomputes the paper's
+narrative, retrieval, and visual-review component results from public
+row-level checkpoints under `components/`. The standalone 140-task Builder
+aggregate is author-reported; its task-level scoring export is unavailable.
 
 ## Dependencies for a full new benchmark run
 
